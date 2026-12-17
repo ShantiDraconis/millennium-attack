@@ -1,0 +1,43 @@
+{
+  "scope": "largest closed-count certificate per lane",
+  "stats": {
+    "riemann": {
+      "records": 680,
+      "closed": 292,
+      "exact_statement_present": 680
+    },
+    "p_vs_np": {
+      "records": 2133,
+      "closed": 1896,
+      "exact_statement_present": 2133
+    },
+    "navier_stokes": {
+      "records": 273,
+      "closed": 187,
+      "exact_statement_present": 273
+    },
+    "bsd": {
+      "records": 259,
+      "closed": 259,
+      "exact_statement_present": 259
+    },
+    "hodge": {
+      "records": 77,
+      "closed": 70,
+      "exact_statement_present": 77
+    },
+    "yang_mills": {
+      "records": 324,
+      "closed": 324,
+      "exact_statement_present": 324
+    },
+    "beal": {
+      "records": 457,
+      "closed": 304,
+      "exact_statement_present": 457
+    }
+  },
+  "remaining_branch_certificates": 200,
+  "terminal_promotions": 0,
+  "deduplication": "pending across all branches"
+}
