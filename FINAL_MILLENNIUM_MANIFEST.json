@@ -37,5 +37,19 @@
     "index/OPERATOR_LAW_INDEX.json",
     "index/REPOSITORY_COVERAGE.json"
   ],
-  "kernel": "NOT_RUN"
+  "kernel": "NOT_RUN",
+  "terminal_candidate_recovery": {
+    "count": 34,
+    "by_lane": {
+      "riemann": 5,
+      "beal": 6,
+      "navier_stokes": 5,
+      "p_vs_np": 6,
+      "bsd": 6,
+      "hodge": 5,
+      "yang_mills": 1
+    },
+    "verified": 0,
+    "source": "index/WITNESS_REGISTRY.json"
+  }
 }

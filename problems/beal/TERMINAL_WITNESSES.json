@@ -1,0 +1,237 @@
+{
+  "lane": "beal",
+  "status": "OPEN_MATH",
+  "proof": null,
+  "certificate": null,
+  "candidate_count": 6,
+  "candidates": [
+    {
+      "id": "beal-MVEI-01-142",
+      "declaration": "MCore.OpenMath.BealQ10.sixFamilyMinCut_closes_Q10",
+      "statement": "MCore.OpenMath.BealQ10.SixFamilyMinCut → MCore.OpenMath.BealProbe.MaterialPrimitiveExclusion",
+      "file": "lean/MCore/OpenMath/BealQ10SixFamilyMinCut.lean",
+      "line": 66,
+      "source_file_sha256": "5e3280a405afbd366f30919be88bed3d566b6be42a4cd471ae71bcc549a2d443",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/beal/MVEI_DECLARATIONS_001.json",
+        "blob": "27fb2a2e4e7a1b8dd132fbaed4800d4ae3b17565"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-beal-public",
+        "commit": null,
+        "path": "mvei/branches/m-core-beal/atk_beal-full-toolchain-20261006/certificate.json",
+        "blob": "596f130afa3405510d69ca8dc8610cd15ed66ccc",
+        "original_commit": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+        "certificate_sha256": "17ca8c6b5590b198972d24b702230e784c312a8f7db6f93081e407624fd8cfca",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.33.1"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    },
+    {
+      "id": "beal-MVEI-01-387",
+      "declaration": "MCore.T35_all_gaps_to_global_elimination",
+      "statement": "∀ {G : MCore.T35GapLedger}, MCore.T35AllGapContracts G → MCore.T35GlobalEliminationBridge",
+      "file": "lean/MCore/T35.lean",
+      "line": 72,
+      "source_file_sha256": "6876cb2d19609753152a919ef041f7b35fc1be85007ac142985aca0a40317bf3",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/beal/MVEI_DECLARATIONS_001.json",
+        "blob": "27fb2a2e4e7a1b8dd132fbaed4800d4ae3b17565"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-beal-public",
+        "commit": null,
+        "path": "mvei/branches/m-core-beal/atk_beal-full-toolchain-20261006/certificate.json",
+        "blob": "596f130afa3405510d69ca8dc8610cd15ed66ccc",
+        "original_commit": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+        "certificate_sha256": "17ca8c6b5590b198972d24b702230e784c312a8f7db6f93081e407624fd8cfca",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.33.1"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    },
+    {
+      "id": "beal-MVEI-01-388",
+      "declaration": "MCore.T35_beal_iff_global_elimination_bridge",
+      "statement": "MCore.BealConjecture ↔ MCore.T35GlobalEliminationBridge",
+      "file": "lean/MCore/T35.lean",
+      "line": 82,
+      "source_file_sha256": "6876cb2d19609753152a919ef041f7b35fc1be85007ac142985aca0a40317bf3",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/beal/MVEI_DECLARATIONS_001.json",
+        "blob": "27fb2a2e4e7a1b8dd132fbaed4800d4ae3b17565"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-beal-public",
+        "commit": null,
+        "path": "mvei/branches/m-core-beal/atk_beal-full-toolchain-20261006/certificate.json",
+        "blob": "596f130afa3405510d69ca8dc8610cd15ed66ccc",
+        "original_commit": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+        "certificate_sha256": "17ca8c6b5590b198972d24b702230e784c312a8f7db6f93081e407624fd8cfca",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.33.1"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    },
+    {
+      "id": "beal-MVEI-01-394",
+      "declaration": "MCore.T3_closes_beal",
+      "statement": "MCore.T3RawEquationDivisorBridge → MCore.BealConjecture",
+      "file": "lean/MCore/V012.lean",
+      "line": 182,
+      "source_file_sha256": "7a89da38a61abb05bc5c0b774a4e1d7317d4234bedd2bcb005d9d4c34f39a188",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/beal/MVEI_DECLARATIONS_001.json",
+        "blob": "27fb2a2e4e7a1b8dd132fbaed4800d4ae3b17565"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-beal-public",
+        "commit": null,
+        "path": "mvei/branches/m-core-beal/atk_beal-full-toolchain-20261006/certificate.json",
+        "blob": "596f130afa3405510d69ca8dc8610cd15ed66ccc",
+        "original_commit": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+        "certificate_sha256": "17ca8c6b5590b198972d24b702230e784c312a8f7db6f93081e407624fd8cfca",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.33.1"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    },
+    {
+      "id": "beal-MVEI-01-400",
+      "declaration": "MCore.T42_final_bundle_exports_beal",
+      "statement": "∀ {G : MCore.T35GapLedger}, MCore.T42FinalProofBundle G → MCore.BealConjecture",
+      "file": "lean/MCore/T42.lean",
+      "line": 42,
+      "source_file_sha256": "f3ab16282d5acf7a6b6ec3221ccf966ab35dae8f7bc34c80464a6509b76e0475",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/beal/MVEI_DECLARATIONS_001.json",
+        "blob": "27fb2a2e4e7a1b8dd132fbaed4800d4ae3b17565"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-beal-public",
+        "commit": null,
+        "path": "mvei/branches/m-core-beal/atk_beal-full-toolchain-20261006/certificate.json",
+        "blob": "596f130afa3405510d69ca8dc8610cd15ed66ccc",
+        "original_commit": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+        "certificate_sha256": "17ca8c6b5590b198972d24b702230e784c312a8f7db6f93081e407624fd8cfca",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.33.1"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    },
+    {
+      "id": "beal-MVEI-01-407",
+      "declaration": "MCore.T44_level_two_endgame_closes_if_coverage_is_proved",
+      "statement": "∀ {Survives : MCore.T44LoweredNewformCase → Prop},   MCore.T44AllSurvivorsLowerToTwo Survives →     MCore.T44LevelTwoNewformElimination Survives → MCore.T44AllNewformsEliminated Survives",
+      "file": "lean/MCore/T44.lean",
+      "line": 61,
+      "source_file_sha256": "7fb59e5bb7f0b3f6b0e77f0b05075a923523e3f1cc30d802eafdfe1b4279edfd",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/beal/MVEI_DECLARATIONS_001.json",
+        "blob": "27fb2a2e4e7a1b8dd132fbaed4800d4ae3b17565"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-beal-public",
+        "commit": null,
+        "path": "mvei/branches/m-core-beal/atk_beal-full-toolchain-20261006/certificate.json",
+        "blob": "596f130afa3405510d69ca8dc8610cd15ed66ccc",
+        "original_commit": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+        "certificate_sha256": "17ca8c6b5590b198972d24b702230e784c312a8f7db6f93081e407624fd8cfca",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.33.1"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    }
+  ],
+  "unresolved": [
+    "Inhabitant of primitive exclusion or complete residual elimination bridge",
+    "Coverage of all positive base/exponent tuples"
+  ],
+  "acceptance": [
+    "exact official proposition",
+    "closed proof term with no unresolved hypotheses",
+    "faithful mathematical model",
+    "transitive axioms limited to propext Classical.choice Quot.sound",
+    "reproducible kernel execution"
+  ],
+  "terminal_verified": false
+}

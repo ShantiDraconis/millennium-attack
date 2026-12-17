@@ -1,0 +1,57 @@
+{
+  "lane": "yang_mills",
+  "status": "OPEN_MATH",
+  "proof": null,
+  "certificate": null,
+  "candidate_count": 1,
+  "candidates": [
+    {
+      "id": "yang_mills-MVEI-01-9",
+      "declaration": "MCore.YangMills.A1.Final.B60FieldBundle.closes_FINAL_ROOT",
+      "statement": "∀ {C : MCore.YangMills.A1.RegulatedYM4Construction} {F : MCore.K20ScientificFrontier} {D : MCore.K14PhysicalHilbertData}   {H : MCore.K14HamiltonianOperator D} {G : MCore.K14GapScale D} {O : MCore.K30SpectralTransferObligations F D H G},   MCore.YangMills.A1.Final.B60FieldBundle C F D H G O → MCore.YangMills.A1.Final.FINAL_ROOT D H G",
+      "file": "lean/MCore/YangMills/A1/B60FieldBundle.lean",
+      "line": 90,
+      "source_file_sha256": "07491f1dd383891270696ffe449ee6ce6facbbc8b09479e04113ada2c4c783ce",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/yang_mills/MVEI_DECLARATIONS_001.json",
+        "blob": "2be72f1f31032a9c1fe814d7621e426e3ee7efa0"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-yang-mills-public",
+        "commit": null,
+        "path": "mvei/branches/m-core-yang-mills/atk_ym-material-promotion-v13-20261007/certificate.json",
+        "blob": "74c5de58e1fcd7385fee32e00de90e4b8ca1d120",
+        "original_commit": "a916f6ce03b305f61040fd3dd08e6c6cd98c84f6",
+        "certificate_sha256": "de077dd800308f0100aadb0321f9bbe098649d8395df171e0fd1072a0925cc21",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    }
+  ],
+  "unresolved": [
+    "Nontrivial continuum construction",
+    "Independent positive spectral gap and spectral transfer"
+  ],
+  "acceptance": [
+    "exact official proposition",
+    "closed proof term with no unresolved hypotheses",
+    "faithful mathematical model",
+    "transitive axioms limited to propext Classical.choice Quot.sound",
+    "reproducible kernel execution"
+  ],
+  "terminal_verified": false
+}

@@ -1,0 +1,237 @@
+{
+  "lane": "p_vs_np",
+  "status": "OPEN_MATH",
+  "proof": null,
+  "certificate": null,
+  "candidate_count": 6,
+  "candidates": [
+    {
+      "id": "p_vs_np-MVEI-01-11",
+      "declaration": "MCore.Real.CanonicalFinalProof.pvsnp_producer_certifies_terminal",
+      "statement": "MCore.Real.CanonicalFinalProof.PvsNPProducer → MCore.Real.CanonicalFinalProof.PvsNPTerminalCertifies",
+      "file": "lean/MCore/Real/PvsNPTerminalLaw.lean",
+      "line": 15,
+      "source_file_sha256": "ba4988f9fbd34980b652c0843f6d84dec04a0a51ceb584c79e8da37859dee8ce",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/p_vs_np/MVEI_DECLARATIONS_001.json",
+        "blob": "0835d659dbd4b36115488fd1afc62f71d6d4e671"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-p-vs-np-public",
+        "commit": "d9998d98c7af32ba113765c0093a177473114a4c",
+        "path": "mvei/branches/m-core-p-vs-np/atk_p03-closure-repair-20261025/certificate.json",
+        "blob": "25f975e6b6f088dc7aada350c80f2c93e9c32ecf",
+        "original_commit": "da7569c16f4d06c66ccc308085c613dfa2ee4d91",
+        "certificate_sha256": "8dfe5ac8445310245bdec9a6a7ed3eaf852cf2791300ad30f254a8288f9da519",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    },
+    {
+      "id": "p_vs_np-MVEI-01-13",
+      "declaration": "MCore.Real.CanonicalFinalProof.universalFailure_plus_np_certifies_terminal",
+      "statement": "∀ {language : MCore.Real.CanonicalFinalProof.BitLanguage},   MCore.Real.CanonicalFinalProof.InNP language →     MCore.Real.CanonicalFinalProof.UniversalFailure language → MCore.Real.CanonicalFinalProof.PvsNPTerminalCertifies",
+      "file": "lean/MCore/Real/PvsNPTerminalLaw.lean",
+      "line": 30,
+      "source_file_sha256": "ba4988f9fbd34980b652c0843f6d84dec04a0a51ceb584c79e8da37859dee8ce",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/p_vs_np/MVEI_DECLARATIONS_001.json",
+        "blob": "0835d659dbd4b36115488fd1afc62f71d6d4e671"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-p-vs-np-public",
+        "commit": "d9998d98c7af32ba113765c0093a177473114a4c",
+        "path": "mvei/branches/m-core-p-vs-np/atk_p03-closure-repair-20261025/certificate.json",
+        "blob": "25f975e6b6f088dc7aada350c80f2c93e9c32ecf",
+        "original_commit": "da7569c16f4d06c66ccc308085c613dfa2ee4d91",
+        "certificate_sha256": "8dfe5ac8445310245bdec9a6a7ed3eaf852cf2791300ad30f254a8288f9da519",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    },
+    {
+      "id": "p_vs_np-MVEI-01-154",
+      "declaration": "MCore.Real.P01CheckedVerifierGlobalBudget.checkedVerifierGlobalTimeBound_poly",
+      "statement": "MCore.Real.CanonicalFinalProof.PolynomialTimeBound   MCore.Real.P01CheckedVerifierGlobalBudget.checkedVerifierGlobalTimeBound",
+      "file": "lean/MCore/Real/P01CheckedVerifierGlobalBudget.lean",
+      "line": 29,
+      "source_file_sha256": "91f0ae95ff42b042fc702bb7d4b7d9109d55d704d974bfd74195fa070aa01022",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/p_vs_np/MVEI_DECLARATIONS_001.json",
+        "blob": "0835d659dbd4b36115488fd1afc62f71d6d4e671"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-p-vs-np-public",
+        "commit": "d9998d98c7af32ba113765c0093a177473114a4c",
+        "path": "mvei/branches/m-core-p-vs-np/atk_p03-closure-repair-20261025/certificate.json",
+        "blob": "25f975e6b6f088dc7aada350c80f2c93e9c32ecf",
+        "original_commit": "da7569c16f4d06c66ccc308085c613dfa2ee4d91",
+        "certificate_sha256": "8dfe5ac8445310245bdec9a6a7ed3eaf852cf2791300ad30f254a8288f9da519",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    },
+    {
+      "id": "p_vs_np-MVEI-01-157",
+      "declaration": "MCore.Real.P01CheckedVerifierGlobalCoreV2.mechanical_gap_closes_p01",
+      "statement": "MCore.Real.P01CheckedVerifierGlobalCoreV2.P01MechanicalGlobalExecutionGap →   MCore.Real.P01FinalCertificate.P01ConstructionGap",
+      "file": "lean/MCore/Real/P01CheckedVerifierGlobalCoreV2.lean",
+      "line": 86,
+      "source_file_sha256": "eddced8268e8ead948ed12c26de8852708c54c76991c3dc5ef8fa227855f2ffe",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/p_vs_np/MVEI_DECLARATIONS_001.json",
+        "blob": "0835d659dbd4b36115488fd1afc62f71d6d4e671"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-p-vs-np-public",
+        "commit": "d9998d98c7af32ba113765c0093a177473114a4c",
+        "path": "mvei/branches/m-core-p-vs-np/atk_p03-closure-repair-20261025/certificate.json",
+        "blob": "25f975e6b6f088dc7aada350c80f2c93e9c32ecf",
+        "original_commit": "da7569c16f4d06c66ccc308085c613dfa2ee4d91",
+        "certificate_sha256": "8dfe5ac8445310245bdec9a6a7ed3eaf852cf2791300ad30f254a8288f9da519",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    },
+    {
+      "id": "p_vs_np-MVEI-01-158",
+      "declaration": "MCore.Real.P01CheckedVerifierGlobalCoreV2.p01ConstructionGap_of_core",
+      "statement": "MCore.Real.P01CheckedVerifierGlobalCoreV2.CheckedVerifierGlobalCore → MCore.Real.P01FinalCertificate.P01ConstructionGap",
+      "file": "lean/MCore/Real/P01CheckedVerifierGlobalCoreV2.lean",
+      "line": 77,
+      "source_file_sha256": "eddced8268e8ead948ed12c26de8852708c54c76991c3dc5ef8fa227855f2ffe",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/p_vs_np/MVEI_DECLARATIONS_001.json",
+        "blob": "0835d659dbd4b36115488fd1afc62f71d6d4e671"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-p-vs-np-public",
+        "commit": "d9998d98c7af32ba113765c0093a177473114a4c",
+        "path": "mvei/branches/m-core-p-vs-np/atk_p03-closure-repair-20261025/certificate.json",
+        "blob": "25f975e6b6f088dc7aada350c80f2c93e9c32ecf",
+        "original_commit": "da7569c16f4d06c66ccc308085c613dfa2ee4d91",
+        "certificate_sha256": "8dfe5ac8445310245bdec9a6a7ed3eaf852cf2791300ad30f254a8288f9da519",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    },
+    {
+      "id": "p_vs_np-MVEI-01-176",
+      "declaration": "MCore.Real.P01CheckedVerifierRun.canonical_witness_reaches_accepting_iff_eval_true",
+      "statement": "∀ (phi : MCore.CircuitK1.Circuit) (w : MCore.Real.CanonicalSATWitness.SATWitness phi),   MCore.Real.isCNFBool phi = true →     ∃ m tape,       {             state :=               MCore.Real.P01CheckedVerifierCompositeNTM.CheckedVerifierState.eval                 (MCore.Real.P01CheckedEvalRunLoopNTM.CheckedEvalRunState.final                   (MCore.Real.evalCircuit (MCore.Real.CanonicalSATWitness",
+      "file": "lean/MCore/Real/P01CheckedVerifierRun.lean",
+      "line": 174,
+      "source_file_sha256": "e7474cf1fc1af1a5d10011f9a2ac1ed7d224573fde0ebec13cfb29e71ffa3b2d",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/p_vs_np/MVEI_DECLARATIONS_001.json",
+        "blob": "0835d659dbd4b36115488fd1afc62f71d6d4e671"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-p-vs-np-public",
+        "commit": "d9998d98c7af32ba113765c0093a177473114a4c",
+        "path": "mvei/branches/m-core-p-vs-np/atk_p03-closure-repair-20261025/certificate.json",
+        "blob": "25f975e6b6f088dc7aada350c80f2c93e9c32ecf",
+        "original_commit": "da7569c16f4d06c66ccc308085c613dfa2ee4d91",
+        "certificate_sha256": "8dfe5ac8445310245bdec9a6a7ed3eaf852cf2791300ad30f254a8288f9da519",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    }
+  ],
+  "unresolved": [
+    "InNP realization in faithful standard machine model",
+    "UniversalFailure for a genuine NP language, or a complete equality proof"
+  ],
+  "acceptance": [
+    "exact official proposition",
+    "closed proof term with no unresolved hypotheses",
+    "faithful mathematical model",
+    "transitive axioms limited to propext Classical.choice Quot.sound",
+    "reproducible kernel execution"
+  ],
+  "terminal_verified": false
+}

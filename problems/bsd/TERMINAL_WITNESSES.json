@@ -1,0 +1,238 @@
+{
+  "lane": "bsd",
+  "status": "OPEN_MATH",
+  "proof": null,
+  "certificate": null,
+  "candidate_count": 6,
+  "candidates": [
+    {
+      "id": "bsd-MVEI-01-12",
+      "declaration": "MCore.BSD.RealizableBSDProducer.refined",
+      "statement": "∀ {D : MCore.BSD.RealizableEllipticCurveDomain},   MCore.BSD.RealizableBSDProducer D → ∀ (E : D.Curve), D.Realizable E → D.RefinedFormula E",
+      "file": "lean/MCore/BSD/RealizableProducer.lean",
+      "line": 90,
+      "source_file_sha256": "feebc1c18cec92303034952df07f8555407ad9c9f1eea675b93c4965333958e9",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/bsd/MVEI_DECLARATIONS_001.json",
+        "blob": "4380c8d189f959b7bf78196842bbccd86c456b7f"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-bsd-public",
+        "commit": "372009b8d981f7193c07a3ec7a3908fd1a79a13b",
+        "path": "mvei/branches/m-core-bsd/atk_bsd-local-order-20261006/certificate.json",
+        "blob": "ac57f73ffe5aa68fe457e29e665402db667e43c2",
+        "original_commit": "54116374061e1671d1c5605bb4340467224cd699",
+        "certificate_sha256": "b88f279ae6458a8e5161ddfb1bfcb50470266eb1d18a1936bc9cae91404eac90",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    },
+    {
+      "id": "bsd-MVEI-01-16",
+      "declaration": "MCore.BSD.RealizableBSDProducer.toK8RankEquality",
+      "statement": "∀ {D : MCore.BSD.RealizableEllipticCurveDomain},   MCore.BSD.RealizableBSDProducer D →     ∀ (E : D.Curve), D.Realizable E → MCore.BSDRankEquality (D.toArithmeticAnalyticData E).toRankData",
+      "file": "lean/MCore/BSD/RealizableProducer.lean",
+      "line": 50,
+      "source_file_sha256": "feebc1c18cec92303034952df07f8555407ad9c9f1eea675b93c4965333958e9",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/bsd/MVEI_DECLARATIONS_001.json",
+        "blob": "4380c8d189f959b7bf78196842bbccd86c456b7f"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-bsd-public",
+        "commit": "372009b8d981f7193c07a3ec7a3908fd1a79a13b",
+        "path": "mvei/branches/m-core-bsd/atk_bsd-local-order-20261006/certificate.json",
+        "blob": "ac57f73ffe5aa68fe457e29e665402db667e43c2",
+        "original_commit": "54116374061e1671d1c5605bb4340467224cd699",
+        "certificate_sha256": "b88f279ae6458a8e5161ddfb1bfcb50470266eb1d18a1936bc9cae91404eac90",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    },
+    {
+      "id": "bsd-MVEI-01-28",
+      "declaration": "MCore.BSD.concrete_terminal_kernel_iff_atomic",
+      "statement": "∀ {M : MCore.BSD.ConcreteBSDModel},   Nonempty (MCore.BSD.ConcreteBSDProducer M) ↔     Nonempty (MCore.BSD.ConcreteBSDRankProducer M) ∧ Nonempty (MCore.BSD.ConcreteBSDRefinedProducer M)",
+      "file": "lean/MCore/BSD/TerminalKernel.lean",
+      "line": 14,
+      "source_file_sha256": "628b53974aca8afebfbdbfcbd4ec3e812303e00f0d51ff344a4bd345e000bc64",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/bsd/MVEI_DECLARATIONS_001.json",
+        "blob": "4380c8d189f959b7bf78196842bbccd86c456b7f"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-bsd-public",
+        "commit": "372009b8d981f7193c07a3ec7a3908fd1a79a13b",
+        "path": "mvei/branches/m-core-bsd/atk_bsd-local-order-20261006/certificate.json",
+        "blob": "ac57f73ffe5aa68fe457e29e665402db667e43c2",
+        "original_commit": "54116374061e1671d1c5605bb4340467224cd699",
+        "certificate_sha256": "b88f279ae6458a8e5161ddfb1bfcb50470266eb1d18a1936bc9cae91404eac90",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    },
+    {
+      "id": "bsd-MVEI-01-30",
+      "declaration": "MCore.BSD.exhaustive_cover_closes_kernel",
+      "statement": "∀ {M : MCore.BSD.ConcreteBSDModel} {C : MCore.BSD.CurveDomainCover},   Nonempty (MCore.BSD.PiecewiseRankProducer M C) →     Nonempty (MCore.BSD.PiecewiseRefinedProducer M C) → Nonempty (MCore.BSD.ConcreteBSDProducer M)",
+      "file": "lean/MCore/BSD/TerminalKernel.lean",
+      "line": 32,
+      "source_file_sha256": "628b53974aca8afebfbdbfcbd4ec3e812303e00f0d51ff344a4bd345e000bc64",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/bsd/MVEI_DECLARATIONS_001.json",
+        "blob": "4380c8d189f959b7bf78196842bbccd86c456b7f"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-bsd-public",
+        "commit": "372009b8d981f7193c07a3ec7a3908fd1a79a13b",
+        "path": "mvei/branches/m-core-bsd/atk_bsd-local-order-20261006/certificate.json",
+        "blob": "ac57f73ffe5aa68fe457e29e665402db667e43c2",
+        "original_commit": "54116374061e1671d1c5605bb4340467224cd699",
+        "certificate_sha256": "b88f279ae6458a8e5161ddfb1bfcb50470266eb1d18a1936bc9cae91404eac90",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    },
+    {
+      "id": "bsd-MVEI-01-37",
+      "declaration": "MCore.BSD.nonempty_producer_iff_rank_and_refined",
+      "statement": "∀ {D : MCore.BSD.RealizableEllipticCurveDomain},   Nonempty (MCore.BSD.RealizableBSDProducer D) ↔     Nonempty (MCore.BSD.RealizableBSDRankProducer D) ∧ Nonempty (MCore.BSD.RealizableBSDRefinedProducer D)",
+      "file": "lean/MCore/BSD/TerminalAssembly.lean",
+      "line": 63,
+      "source_file_sha256": "d1e003abe20d399fc845c5d91a8544e9b9881f889c487863e912f4542aa20f8b",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/bsd/MVEI_DECLARATIONS_001.json",
+        "blob": "4380c8d189f959b7bf78196842bbccd86c456b7f"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-bsd-public",
+        "commit": "372009b8d981f7193c07a3ec7a3908fd1a79a13b",
+        "path": "mvei/branches/m-core-bsd/atk_bsd-local-order-20261006/certificate.json",
+        "blob": "ac57f73ffe5aa68fe457e29e665402db667e43c2",
+        "original_commit": "54116374061e1671d1c5605bb4340467224cd699",
+        "certificate_sha256": "b88f279ae6458a8e5161ddfb1bfcb50470266eb1d18a1936bc9cae91404eac90",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    },
+    {
+      "id": "bsd-MVEI-01-75",
+      "declaration": "P06.BSD.OpenMath.bsd_terminal_from_open_math",
+      "statement": "(hP1 : BSDP1OpenMath M) (hP2 : BSDP2OpenMath M) : P06.BSD.BSDTerminal M",
+      "file": "open_math/P06_BSD_P1_P2.lean",
+      "line": 20,
+      "source_file_sha256": "2c3992783fe10a602d17e31faccd4d10b5085e3e01af564caf91e253545075cd",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/bsd/MVEI_DECLARATIONS_001.json",
+        "blob": "4380c8d189f959b7bf78196842bbccd86c456b7f"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-bsd-public",
+        "commit": "372009b8d981f7193c07a3ec7a3908fd1a79a13b",
+        "path": "mvei/branches/m-core-bsd/atk_bsd-local-order-20261006/certificate.json",
+        "blob": "ac57f73ffe5aa68fe457e29e665402db667e43c2",
+        "original_commit": "54116374061e1671d1c5605bb4340467224cd699",
+        "certificate_sha256": "b88f279ae6458a8e5161ddfb1bfcb50470266eb1d18a1936bc9cae91404eac90",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    }
+  ],
+  "unresolved": [
+    "Unconditional rank producer on all rational elliptic curves",
+    "Faithful L-function and rational-point semantics",
+    "Refined producer only for extended BSD target"
+  ],
+  "acceptance": [
+    "exact official proposition",
+    "closed proof term with no unresolved hypotheses",
+    "faithful mathematical model",
+    "transitive axioms limited to propext Classical.choice Quot.sound",
+    "reproducible kernel execution"
+  ],
+  "terminal_verified": false
+}

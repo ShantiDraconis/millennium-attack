@@ -1,0 +1,201 @@
+{
+  "lane": "hodge",
+  "status": "OPEN_MATH",
+  "proof": null,
+  "certificate": null,
+  "candidate_count": 5,
+  "candidates": [
+    {
+      "id": "hodge-MVEI-01-8",
+      "declaration": "P05.Hodge.OpenMath.H2H3HilbertProducer.closesR2",
+      "statement": "{G : GradedRationalHodgeData} {M : CycleSpanMechanics G} {X : G.Variety} {p : Nat} {α : G.CohomologyQ X (2 * p)} {hX : G.isSmoothProjective X} {hα : G.isTypePP p α} {S : SpreadData G X p α hX hα} (H : H2H3HilbertProducer M S) : R2FiberAlgebraicityTarget M H.h2a.useful.toDescentPoint",
+      "file": "open_math/Hodge_H2_H3_Forcing.lean",
+      "line": 346,
+      "source_file_sha256": "4656c7b007ac9514502c3811821bc6382a3bc3667ea00dad1053c97419dfa826",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/hodge/MVEI_DECLARATIONS_001.json",
+        "blob": "c5d54ec3682f1145aac6b887e577fcacde3633d2"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-hodge-public",
+        "commit": "40809145b2203f12027d92167894c0752a04c28a",
+        "path": "mvei/branches/m-core-hodge/open-math_hodge-gap-20261004/certificate.json",
+        "blob": "b7392f6e9eb17fc067a3940c1787211fc86c5d9c",
+        "original_commit": "59f3ab6bdf3a1b60ec43550660228c2860f639ad",
+        "certificate_sha256": "c612474a5d7325d7ed4882c08231d636f206669a717e9cffaed23b475c2d3a14",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    },
+    {
+      "id": "hodge-MVEI-01-50",
+      "declaration": "P05.Hodge.divisorCorrespondenceKernelProducer_closes_R2_target",
+      "statement": "∀ {G : MCore.GradedRationalHodgeData} {M : MCore.CycleSpanMechanics G} {X : G.Variety} {p : Nat}   {α : G.CohomologyQ X (2 * p)} {hX : G.isSmoothProjective X} {hα : G.isTypePP p α}   {S : MCore.BackwardAudit.SpreadData G X p α hX hα} {D : MCore.BackwardAudit.R1DescentPointContract S},   P05.Hodge.DivisorCorrespondenceKernelProducer M D → MCore.BackwardAudit.R2FiberAlgebraicityTarget M D",
+      "file": "lean/MCore/P05/Hodge/DivisorCorrespondenceKernelPressure.lean",
+      "line": 50,
+      "source_file_sha256": "d8beb42437a0e26a6c813c60284e3163a1724481415894d0be2a773e0b3a1396",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/hodge/MVEI_DECLARATIONS_001.json",
+        "blob": "c5d54ec3682f1145aac6b887e577fcacde3633d2"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-hodge-public",
+        "commit": "40809145b2203f12027d92167894c0752a04c28a",
+        "path": "mvei/branches/m-core-hodge/open-math_hodge-gap-20261004/certificate.json",
+        "blob": "b7392f6e9eb17fc067a3940c1787211fc86c5d9c",
+        "original_commit": "59f3ab6bdf3a1b60ec43550660228c2860f639ad",
+        "certificate_sha256": "c612474a5d7325d7ed4882c08231d636f206669a717e9cffaed23b475c2d3a14",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    },
+    {
+      "id": "hodge-MVEI-01-52",
+      "declaration": "P05.Hodge.divisorCorrespondenceKernelProducer_source_algebraic",
+      "statement": "∀ {G : MCore.GradedRationalHodgeData} {M : MCore.CycleSpanMechanics G} {X : G.Variety} {p : Nat}   {α : G.CohomologyQ X (2 * p)} {hX : G.isSmoothProjective X} {hα : G.isTypePP p α}   {S : MCore.BackwardAudit.SpreadData G X p α hX hα} {D : MCore.BackwardAudit.R1DescentPointContract S}   (K : P05.Hodge.DivisorCorrespondenceKernelProducer M D),   MCore.Lefschetz11DivisorBackend G M →     ∀ (β : G.Coh",
+      "file": "lean/MCore/P05/Hodge/DivisorCorrespondenceKernelPressure.lean",
+      "line": 116,
+      "source_file_sha256": "d8beb42437a0e26a6c813c60284e3163a1724481415894d0be2a773e0b3a1396",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/hodge/MVEI_DECLARATIONS_001.json",
+        "blob": "c5d54ec3682f1145aac6b887e577fcacde3633d2"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-hodge-public",
+        "commit": "40809145b2203f12027d92167894c0752a04c28a",
+        "path": "mvei/branches/m-core-hodge/open-math_hodge-gap-20261004/certificate.json",
+        "blob": "b7392f6e9eb17fc067a3940c1787211fc86c5d9c",
+        "original_commit": "59f3ab6bdf3a1b60ec43550660228c2860f639ad",
+        "certificate_sha256": "c612474a5d7325d7ed4882c08231d636f206669a717e9cffaed23b475c2d3a14",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    },
+    {
+      "id": "hodge-MVEI-01-58",
+      "declaration": "P05.Hodge.hodgeKernelQ3_closes_R2",
+      "statement": "∀ {G : MCore.GradedRationalHodgeData} {M : MCore.CycleSpanMechanics G} {X : G.Variety} {p : Nat}   {α : G.CohomologyQ X (2 * p)} {hX : G.isSmoothProjective X} {hα : G.isTypePP p α}   {S : MCore.BackwardAudit.SpreadData G X p α hX hα} {D : MCore.BackwardAudit.R1DescentPointContract S}   (Q2 : P05.Hodge.HodgeKernelQ2 M D), P05.Hodge.HodgeKernelQ3 M D Q2 → MCore.BackwardAudit.R2FiberAlgebraicityTarge",
+      "file": "lean/MCore/P05/Hodge/KernelQuestions.lean",
+      "line": 93,
+      "source_file_sha256": "df7c16d7af32fe9bd2aab89910c92f0d91b0ee891f9db1aa3a5efc02be32f848",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/hodge/MVEI_DECLARATIONS_001.json",
+        "blob": "c5d54ec3682f1145aac6b887e577fcacde3633d2"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-hodge-public",
+        "commit": "40809145b2203f12027d92167894c0752a04c28a",
+        "path": "mvei/branches/m-core-hodge/open-math_hodge-gap-20261004/certificate.json",
+        "blob": "b7392f6e9eb17fc067a3940c1787211fc86c5d9c",
+        "original_commit": "59f3ab6bdf3a1b60ec43550660228c2860f639ad",
+        "certificate_sha256": "c612474a5d7325d7ed4882c08231d636f206669a717e9cffaed23b475c2d3a14",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    },
+    {
+      "id": "hodge-MVEI-01-72",
+      "declaration": "P05.Hodge.r3_action_closes_original_span",
+      "statement": "∀ {G : MCore.GradedRationalHodgeData} {M : MCore.CycleSpanMechanics G} {X : G.Variety} {p : Nat}   {α : G.CohomologyQ X (2 * p)} {hX : G.isSmoothProjective X} {hα : G.isTypePP p α}   {S : MCore.BackwardAudit.SpreadData G X p α hX hα} (P : MCore.BackwardAudit.AlgebraicPointData M S),   P05.Hodge.R3SpecializationAction M { y := P.y, path := P.path, y_is_hodge := ⋯, y_is_defined_over_Qbar := ⋯ } →",
+      "file": "lean/MCore/P05/Hodge/R3SpecializationMincut.lean",
+      "line": 118,
+      "source_file_sha256": "586f9b94da19d20f920278bfce9227d53502f4e7c5c06c14472bd39ba47952ed",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/hodge/MVEI_DECLARATIONS_001.json",
+        "blob": "c5d54ec3682f1145aac6b887e577fcacde3633d2"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-hodge-public",
+        "commit": "40809145b2203f12027d92167894c0752a04c28a",
+        "path": "mvei/branches/m-core-hodge/open-math_hodge-gap-20261004/certificate.json",
+        "blob": "b7392f6e9eb17fc067a3940c1787211fc86c5d9c",
+        "original_commit": "59f3ab6bdf3a1b60ec43550660228c2860f639ad",
+        "certificate_sha256": "c612474a5d7325d7ed4882c08231d636f206669a717e9cffaed23b475c2d3a14",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    }
+  ],
+  "unresolved": [
+    "Faithful cohomology and cycle construction",
+    "Independent universal fiber algebraicity and descent producer"
+  ],
+  "acceptance": [
+    "exact official proposition",
+    "closed proof term with no unresolved hypotheses",
+    "faithful mathematical model",
+    "transitive axioms limited to propext Classical.choice Quot.sound",
+    "reproducible kernel execution"
+  ],
+  "terminal_verified": false
+}

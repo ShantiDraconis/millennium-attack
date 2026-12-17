@@ -1,0 +1,201 @@
+{
+  "lane": "riemann",
+  "status": "OPEN_MATH",
+  "proof": null,
+  "certificate": null,
+  "candidate_count": 5,
+  "candidates": [
+    {
+      "id": "riemann-MVEI-01-36",
+      "declaration": "MCore.RH.NB.Final.FINAL_ROOT_of_logMajorant",
+      "statement": "∀ (D : MCore.RH.NB.NBHilbertData) (rho : D.GeneratorFamily),   MCore.RH.NB.Final.LogMajorantCertificate D rho → MCore.RH.NB.Final.FINAL_ROOT D rho",
+      "file": "lean/MCore/RH/NB/LogMajorantFinalProducer.lean",
+      "line": 53,
+      "source_file_sha256": "3c44c9c4be9d050aa2c74d67048c22afd546d148969ac3168fbd74e764334684",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/riemann/MVEI_DECLARATIONS_001.json",
+        "blob": "009e1c3cf588cafb3661190194205ddc1317b399"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-riemann-public",
+        "commit": "fe83a2cc3b1106a0f0851c8844ef2e0bf25e29db",
+        "path": "mvei/branches/m-core-riemann/atk_terminal-parameter-law-20261003/certificate.json",
+        "blob": "d4253594421ac8b4ba184e5fc10f265adbf69ddc",
+        "original_commit": "c114452706e06317fbb46a46eda14747cfc0cf2d",
+        "certificate_sha256": "48ae3f0f0eef9cacdb32dff342e81a17e5dd609167c96db036eb2dfeb5b81fb1",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    },
+    {
+      "id": "riemann-MVEI-01-39",
+      "declaration": "MCore.RH.NB.Final.finalExternal_of_normal_equation_energy",
+      "statement": "∀ (D : MCore.RH.NB.NBHilbertData) (rho : D.GeneratorFamily),   (∀ (ε : ℝ),       0 < ε →         ∃ N c,           (∀ (j : Fin N), ∑ i, c i * D.gramEntry rho i j = D.targetEntry rho j) ∧             ‖D.chi‖ ^ 2 - ∑ i, c i * D.targetEntry rho i < ε ^ 2) →     MCore.RH.NB.Final.FinalExternalCertificate D rho",
+      "file": "lean/MCore/RH/NB/ExactFinalProducer.lean",
+      "line": 25,
+      "source_file_sha256": "d22680dfb222477e46929edd39097cdb30e3a59b53ddd0a431433aae356bc96a",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/riemann/MVEI_DECLARATIONS_001.json",
+        "blob": "009e1c3cf588cafb3661190194205ddc1317b399"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-riemann-public",
+        "commit": "fe83a2cc3b1106a0f0851c8844ef2e0bf25e29db",
+        "path": "mvei/branches/m-core-riemann/atk_terminal-parameter-law-20261003/certificate.json",
+        "blob": "d4253594421ac8b4ba184e5fc10f265adbf69ddc",
+        "original_commit": "c114452706e06317fbb46a46eda14747cfc0cf2d",
+        "certificate_sha256": "48ae3f0f0eef9cacdb32dff342e81a17e5dd609167c96db036eb2dfeb5b81fb1",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    },
+    {
+      "id": "riemann-MVEI-01-40",
+      "declaration": "MCore.RH.NB.Final.finalExternal_of_vanishingUpperBound",
+      "statement": "∀ (D : MCore.RH.NB.NBHilbertData) (rho : D.GeneratorFamily),   D.VanishingUpperBound rho → MCore.RH.NB.Final.FinalExternalCertificate D rho",
+      "file": "lean/MCore/RH/NB/ExactFinalProducer.lean",
+      "line": 7,
+      "source_file_sha256": "d22680dfb222477e46929edd39097cdb30e3a59b53ddd0a431433aae356bc96a",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/riemann/MVEI_DECLARATIONS_001.json",
+        "blob": "009e1c3cf588cafb3661190194205ddc1317b399"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-riemann-public",
+        "commit": "fe83a2cc3b1106a0f0851c8844ef2e0bf25e29db",
+        "path": "mvei/branches/m-core-riemann/atk_terminal-parameter-law-20261003/certificate.json",
+        "blob": "d4253594421ac8b4ba184e5fc10f265adbf69ddc",
+        "original_commit": "c114452706e06317fbb46a46eda14747cfc0cf2d",
+        "certificate_sha256": "48ae3f0f0eef9cacdb32dff342e81a17e5dd609167c96db036eb2dfeb5b81fb1",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    },
+    {
+      "id": "riemann-MVEI-01-44",
+      "declaration": "MCore.RH.NB.Final.logMajorant_tendsto_zero",
+      "statement": "∀ (K : ℝ), Filter.Tendsto (MCore.RH.NB.Final.logMajorant K) Filter.atTop (nhds 0)",
+      "file": "lean/MCore/RH/NB/LogMajorantFinalProducer.lean",
+      "line": 19,
+      "source_file_sha256": "3c44c9c4be9d050aa2c74d67048c22afd546d148969ac3168fbd74e764334684",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/riemann/MVEI_DECLARATIONS_001.json",
+        "blob": "009e1c3cf588cafb3661190194205ddc1317b399"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-riemann-public",
+        "commit": "fe83a2cc3b1106a0f0851c8844ef2e0bf25e29db",
+        "path": "mvei/branches/m-core-riemann/atk_terminal-parameter-law-20261003/certificate.json",
+        "blob": "d4253594421ac8b4ba184e5fc10f265adbf69ddc",
+        "original_commit": "c114452706e06317fbb46a46eda14747cfc0cf2d",
+        "certificate_sha256": "48ae3f0f0eef9cacdb32dff342e81a17e5dd609167c96db036eb2dfeb5b81fb1",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    },
+    {
+      "id": "riemann-MVEI-01-221",
+      "declaration": "MCore.RH.R0.concreteCoefficientResidual_to_FINAL_ROOT",
+      "statement": "MCore.RH.R0.ConcreteCoefficientResidual →   MCore.RH.NB.Final.FINAL_ROOT MCore.RH.R0.concreteNBData MCore.RH.R0.concreteGeneratorFamily",
+      "file": "lean/MCore/RH/R0/ConcreteFinalProducer.lean",
+      "line": 26,
+      "source_file_sha256": "5ecd01f26c660e36013475b4f626221499e18c5603daeed54983bf3b6690e628",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/riemann/MVEI_DECLARATIONS_001.json",
+        "blob": "009e1c3cf588cafb3661190194205ddc1317b399"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-riemann-public",
+        "commit": "fe83a2cc3b1106a0f0851c8844ef2e0bf25e29db",
+        "path": "mvei/branches/m-core-riemann/atk_terminal-parameter-law-20261003/certificate.json",
+        "blob": "d4253594421ac8b4ba184e5fc10f265adbf69ddc",
+        "original_commit": "c114452706e06317fbb46a46eda14747cfc0cf2d",
+        "certificate_sha256": "48ae3f0f0eef9cacdb32dff342e81a17e5dd609167c96db036eb2dfeb5b81fb1",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    }
+  ],
+  "unresolved": [
+    "Uniform bound for concrete Gram residual or independent zero-residual producer",
+    "Faithful transport to RiemannHypothesis"
+  ],
+  "acceptance": [
+    "exact official proposition",
+    "closed proof term with no unresolved hypotheses",
+    "faithful mathematical model",
+    "transitive axioms limited to propext Classical.choice Quot.sound",
+    "reproducible kernel execution"
+  ],
+  "terminal_verified": false
+}

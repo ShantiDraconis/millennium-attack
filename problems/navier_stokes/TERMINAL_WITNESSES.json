@@ -1,0 +1,206 @@
+{
+  "lane": "navier_stokes",
+  "status": "OPEN_MATH",
+  "proof": null,
+  "certificate": null,
+  "candidate_count": 5,
+  "candidates": [
+    {
+      "id": "navier_stokes-MVEI-01-29",
+      "declaration": "NSMaterialPrizeGate.finalClosure_implies_smoothness",
+      "statement": "{State : Type} {ActualNS SmoothGlobal NoBlowup EnergyControlled CriticalRegular : State → Prop} {ν : ℝ} {data : State → EnstrophyData} (h : NSFinalClosureMaterial State ActualNS SmoothGlobal NoBlowup EnergyControlled CriticalRegular ν data) : NSSmoothnessGate State ActualNS SmoothGlobal",
+      "file": "open_math/NS_MaterialPrizeGate.lean",
+      "line": 72,
+      "source_file_sha256": "9b9f87ebb28b8381f1a80cddc8cc82bd611384a4c57c622bb88646e61dffe26e",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/navier_stokes/MVEI_DECLARATIONS_001.json",
+        "blob": "0d74286e46c04fe29a16a9680dfefd2549ec29d9"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-navier-stokes-public",
+        "commit": "9bc9e9074a9b6d7a786e2cb28a694e5ad1406257",
+        "path": "mvei/branches/navier-stokes-critical-barrier-audit/atk_ns-forcing-001/certificate.json",
+        "blob": "0634ba974cf0fbe00fb4df3369f34a7f022926c8",
+        "original_commit": "c406517f22858a51f66ca76a385f8ca97f45bf7e",
+        "certificate_sha256": "efef0c79f8709e04380bff81d72ecb2347a799982209cef3308fd030435071a7",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:stable",
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    },
+    {
+      "id": "navier_stokes-MVEI-01-43",
+      "declaration": "NSProducerFirst.P1Concrete.CompactSupportSobolevSlice.sobolev",
+      "statement": "∀ {u : NSProducerFirst.P1Concrete.VelocityField} {t : ℝ},   NSProducerFirst.P1Concrete.CompactSupportSobolevSlice u t →     MeasureTheory.eLpNorm (NSProducerFirst.P1Concrete.vorticity u t) 6 MeasureTheory.volume ≤       ↑(MeasureTheory.eLpNormLESNormFDerivOfEqInnerConst MeasureTheory.volume 2) *         MeasureTheory.eLpNorm (fderiv ℝ (NSProducerFirst.P1Concrete.vorticity u t)) 2 MeasureTheory.vol",
+      "file": "open_math/ActualNSToSignedGainCore/P1_SobolevCompactSupport.lean",
+      "line": 44,
+      "source_file_sha256": "49311d226d6568358fd2be54d74d69a5de497be43ac0b82170971c3245571fc1",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/navier_stokes/MVEI_DECLARATIONS_001.json",
+        "blob": "0d74286e46c04fe29a16a9680dfefd2549ec29d9"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-navier-stokes-public",
+        "commit": "9bc9e9074a9b6d7a786e2cb28a694e5ad1406257",
+        "path": "mvei/branches/navier-stokes-critical-barrier-audit/atk_ns-forcing-001/certificate.json",
+        "blob": "0634ba974cf0fbe00fb4df3369f34a7f022926c8",
+        "original_commit": "c406517f22858a51f66ca76a385f8ca97f45bf7e",
+        "certificate_sha256": "efef0c79f8709e04380bff81d72ecb2347a799982209cef3308fd030435071a7",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:stable",
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    },
+    {
+      "id": "navier_stokes-MVEI-01-46",
+      "declaration": "NSProducerFirst.P1Concrete.abs_stretchingDensity_le",
+      "statement": "∀ (u : NSProducerFirst.P1Concrete.VelocityField) (t : ℝ) (x : NSProducerFirst.P1Concrete.Space),   |NSProducerFirst.P1Concrete.stretchingDensity u t x| ≤     ‖NSProducerFirst.P1Concrete.vorticity u t x‖ ^ 2 * ‖NSProducerFirst.P1Concrete.spatialDerivative u t x‖",
+      "file": "open_math/ActualNSToSignedGainCore/P1_StretchingPointwise.lean",
+      "line": 12,
+      "source_file_sha256": "76c897d71c92cafafcc79ed2aa204911a242f596ca17c85cead81d59b9a81a8a",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/navier_stokes/MVEI_DECLARATIONS_001.json",
+        "blob": "0d74286e46c04fe29a16a9680dfefd2549ec29d9"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-navier-stokes-public",
+        "commit": "9bc9e9074a9b6d7a786e2cb28a694e5ad1406257",
+        "path": "mvei/branches/navier-stokes-critical-barrier-audit/atk_ns-forcing-001/certificate.json",
+        "blob": "0634ba974cf0fbe00fb4df3369f34a7f022926c8",
+        "original_commit": "c406517f22858a51f66ca76a385f8ca97f45bf7e",
+        "certificate_sha256": "efef0c79f8709e04380bff81d72ecb2347a799982209cef3308fd030435071a7",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:stable",
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    },
+    {
+      "id": "navier_stokes-MVEI-01-47",
+      "declaration": "NSProducerFirst.P1Concrete.analyticSlice_exposes_H1_inputs",
+      "statement": "{u : VelocityField} {t : ℝ} (h : NSAnalyticSliceData u t) : MemLp (vorticity u t) 2 (volume : Measure Space) ∧ MemLp (fderiv ℝ (vorticity u t)) 2 (volume : Measure Space) ∧ MemLp (vorticity u t) 3 (volume : Measure Space)",
+      "file": "open_math/ActualNSToSignedGainCore/P1_NSAnalyticSliceData.lean",
+      "line": 56,
+      "source_file_sha256": "7f793e8577a962e4b72880c145fcd16402bc00a5a8159d19b224ba799e9b3ca7",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/navier_stokes/MVEI_DECLARATIONS_001.json",
+        "blob": "0d74286e46c04fe29a16a9680dfefd2549ec29d9"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-navier-stokes-public",
+        "commit": "9bc9e9074a9b6d7a786e2cb28a694e5ad1406257",
+        "path": "mvei/branches/navier-stokes-critical-barrier-audit/atk_ns-forcing-001/certificate.json",
+        "blob": "0634ba974cf0fbe00fb4df3369f34a7f022926c8",
+        "original_commit": "c406517f22858a51f66ca76a385f8ca97f45bf7e",
+        "certificate_sha256": "efef0c79f8709e04380bff81d72ecb2347a799982209cef3308fd030435071a7",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:stable",
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    },
+    {
+      "id": "navier_stokes-MVEI-01-51",
+      "declaration": "NSProducerFirst.P1Concrete.compact_sobolev_L6",
+      "statement": "{w : Space → Space} (hw : ContDiff ℝ 1 w) (hcompact : HasCompactSupport w) : eLpNorm w 6 (volume : Measure Space) ≤ (eLpNormLESNormFDerivOfEqInnerConst (volume : Measure Space) (2 : ℝ≥0) : ℝ≥0∞) * eLpNorm (fderiv ℝ w) 2 (volume : Measure Space)",
+      "file": "open_math/ActualNSToSignedGainCore/P1_SobolevL6.lean",
+      "line": 29,
+      "source_file_sha256": "18ddbae665b6f2ec33cff57edea5f7432c375b7f5b8e8aff3fb528323dd0cf56",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "commit": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "path": "problems/navier_stokes/MVEI_DECLARATIONS_001.json",
+        "blob": "0d74286e46c04fe29a16a9680dfefd2549ec29d9"
+      },
+      "historical_source": {
+        "repository": "ShantiDraconis/atk-navier-stokes-public",
+        "commit": "9bc9e9074a9b6d7a786e2cb28a694e5ad1406257",
+        "path": "mvei/branches/navier-stokes-critical-barrier-audit/atk_ns-forcing-001/certificate.json",
+        "blob": "0634ba974cf0fbe00fb4df3369f34a7f022926c8",
+        "original_commit": "c406517f22858a51f66ca76a385f8ca97f45bf7e",
+        "certificate_sha256": "efef0c79f8709e04380bff81d72ecb2347a799982209cef3308fd030435071a7",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:stable",
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
+      "terminal": false
+    }
+  ],
+  "unresolved": [
+    "Uniform temporal budget on actual solutions",
+    "Faithful continuation and official statement transport"
+  ],
+  "acceptance": [
+    "exact official proposition",
+    "closed proof term with no unresolved hypotheses",
+    "faithful mathematical model",
+    "transitive axioms limited to propext Classical.choice Quot.sound",
+    "reproducible kernel execution"
+  ],
+  "terminal_verified": false
+}

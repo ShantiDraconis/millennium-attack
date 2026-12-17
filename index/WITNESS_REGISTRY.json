@@ -4,43 +4,86 @@
       "lane": "riemann",
       "status": "OPEN_MATH",
       "proof": null,
-      "certificate": null
+      "certificate": null,
+      "candidate_count": 5,
+      "path": "problems/riemann/TERMINAL_WITNESSES.json",
+      "unresolved": [
+        "Uniform bound for concrete Gram residual or independent zero-residual producer",
+        "Faithful transport to RiemannHypothesis"
+      ]
     },
     {
       "lane": "beal",
       "status": "OPEN_MATH",
       "proof": null,
-      "certificate": null
+      "certificate": null,
+      "candidate_count": 6,
+      "path": "problems/beal/TERMINAL_WITNESSES.json",
+      "unresolved": [
+        "Inhabitant of primitive exclusion or complete residual elimination bridge",
+        "Coverage of all positive base/exponent tuples"
+      ]
     },
     {
       "lane": "navier_stokes",
       "status": "OPEN_MATH",
       "proof": null,
-      "certificate": null
+      "certificate": null,
+      "candidate_count": 5,
+      "path": "problems/navier_stokes/TERMINAL_WITNESSES.json",
+      "unresolved": [
+        "Uniform temporal budget on actual solutions",
+        "Faithful continuation and official statement transport"
+      ]
     },
     {
       "lane": "p_vs_np",
       "status": "OPEN_MATH",
       "proof": null,
-      "certificate": null
+      "certificate": null,
+      "candidate_count": 6,
+      "path": "problems/p_vs_np/TERMINAL_WITNESSES.json",
+      "unresolved": [
+        "InNP realization in faithful standard machine model",
+        "UniversalFailure for a genuine NP language, or a complete equality proof"
+      ]
     },
     {
       "lane": "bsd",
       "status": "OPEN_MATH",
       "proof": null,
-      "certificate": null
+      "certificate": null,
+      "candidate_count": 6,
+      "path": "problems/bsd/TERMINAL_WITNESSES.json",
+      "unresolved": [
+        "Unconditional rank producer on all rational elliptic curves",
+        "Faithful L-function and rational-point semantics",
+        "Refined producer only for extended BSD target"
+      ]
     },
     {
       "lane": "hodge",
       "status": "OPEN_MATH",
       "proof": null,
-      "certificate": null
+      "certificate": null,
+      "candidate_count": 5,
+      "path": "problems/hodge/TERMINAL_WITNESSES.json",
+      "unresolved": [
+        "Faithful cohomology and cycle construction",
+        "Independent universal fiber algebraicity and descent producer"
+      ]
     },
     {
       "lane": "yang_mills",
       "status": "OPEN_MATH",
       "proof": null,
-      "certificate": null
+      "certificate": null,
+      "candidate_count": 1,
+      "path": "problems/yang_mills/TERMINAL_WITNESSES.json",
+      "unresolved": [
+        "Nontrivial continuum construction",
+        "Independent positive spectral gap and spectral transfer"
+      ]
     }
   ],
   "verified": 0
