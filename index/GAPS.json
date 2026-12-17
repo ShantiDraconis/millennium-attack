@@ -1,0 +1,20 @@
+{
+  "per_problem": {
+    "riemann": "Independent cumulative capture divergence or zero residual on actual generator family; finite bounds do not imply asymptotic convergence.",
+    "beal": "Exclude every residual primitive solution or provide another complete common-prime proof.",
+    "navier_stokes": "Uniform temporal budget for genuine solutions and actual balance; no assumed regularity.",
+    "p_vs_np": "General polynomial algorithm separation or equality; no restricted circuit surrogate.",
+    "bsd": "Genuine modularity and rank models, known bridges, higher-rank equality; refined formula separate.",
+    "hodge": "Faithful cohomology and cycle classes; known cases and general algebraicity.",
+    "yang_mills": "Genuine nontrivial continuum construction, reconstruction and positive spectral gap."
+  },
+  "global": [
+    "Complete all-repository and branch inventory; private audit must stay private",
+    "Recover exact Lean propositions for each selected leaf",
+    "Validate proof dependency DAG and semantic equivalences",
+    "Replay historical certificates in original toolchains",
+    "Prove missing leaf results and parent compositions",
+    "Audit exact official target statements and terminal proof terms"
+  ],
+  "exact_remaining_proof_count": null
+}

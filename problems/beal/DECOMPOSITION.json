@@ -1,0 +1,179 @@
+{
+  "lane": "beal",
+  "target_summary": "Positive natural bases and exponents >2 satisfying a^x+b^y=c^z have a common prime divisor.",
+  "official_statement_audit": "PENDING",
+  "terminal_status": "OPEN_MATH",
+  "historical_parents": [
+    {
+      "id": "OBL-02",
+      "field": "beal",
+      "original_type": "Beal.produtor",
+      "source": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "aad4b178c72f450ab7b9b4ed93f947027d41fa06",
+        "path": "research/historical-obligations/DECOMPOSITION.json",
+        "blob": "64fc8b831833f690f0045e39282a5034d41c07f1"
+      },
+      "exact_location": {
+        "root": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/ClosedMathReal.lean",
+          "blob": "aff242a17049e0eab5fb4e8b0001e78440512eb4",
+          "lines": [
+            57,
+            57
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/ClosedMathReal.lean#L57-L57"
+        },
+        "term": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/Termos.lean",
+          "blob": "43dba4ff6212f970baf8c632b2bc3844d11c6b44",
+          "lines": [
+            76,
+            76
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/Termos.lean#L76-L76"
+        },
+        "definition_or_bridge": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/BealFermatDescent.lean",
+          "blob": "a2486cbcc0662f953873215f6baa85cc1a0a7f20",
+          "lines": [
+            57,
+            61
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/BealFermatDescent.lean#L57-L61",
+          "declaration": "ExclusaoResidualDescida"
+        },
+        "classification": "PROOF_REQUIRED"
+      },
+      "composition_status": "NOT_PROVEN",
+      "composition_proof": null
+    }
+  ],
+  "components": [
+    {
+      "id": "OBL-02.01",
+      "parent": "OBL-02",
+      "task": "Encode positive primitive Beal tuple with exponents >2",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.PrimitiveReduction.prime_dvd_third",
+        "MCore.PrimitiveReduction.signature_transport",
+        "MCore.PrimitiveReduction.no_common_prime_pair"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-02.02",
+      "parent": "OBL-02",
+      "task": "Derive valid local valuation constraints",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.PrimitiveReduction.prime_dvd_third",
+        "MCore.PrimitiveReduction.signature_transport",
+        "MCore.PrimitiveReduction.no_common_prime_pair"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-02.03",
+      "parent": "OBL-02",
+      "task": "Prove global exclusion of all coprime tuples or common prime witness",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.PrimitiveReduction.prime_dvd_third",
+        "MCore.PrimitiveReduction.signature_transport",
+        "MCore.PrimitiveReduction.no_common_prime_pair"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-02.04",
+      "parent": "OBL-02",
+      "task": "Transport to exact Beal quantifiers",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.PrimitiveReduction.prime_dvd_third",
+        "MCore.PrimitiveReduction.signature_transport",
+        "MCore.PrimitiveReduction.no_common_prime_pair"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    }
+  ],
+  "frontier": "Exclude every residual primitive solution or provide another complete common-prime proof.",
+  "core_candidates": [
+    "MCore.PrimitiveReduction.prime_dvd_third",
+    "MCore.PrimitiveReduction.signature_transport",
+    "MCore.PrimitiveReduction.no_common_prime_pair"
+  ],
+  "route_optional": true
+}

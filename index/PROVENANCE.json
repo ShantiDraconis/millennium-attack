@@ -1,0 +1,29 @@
+{
+  "sources": [
+    {
+      "repository": "ShantiDraconis/M-Core",
+      "commit": "aad4b178c72f450ab7b9b4ed93f947027d41fa06",
+      "path": "research/historical-obligations/DECOMPOSITION.json",
+      "blob": "64fc8b831833f690f0045e39282a5034d41c07f1"
+    },
+    {
+      "repository": "ShantiDraconis/M-Core",
+      "commit": "e97378b91067494837fc2c03858910a4cfd07106",
+      "path": "docs/FINAL_ROOT_RESIDUAL_WORK_QUEUE.json",
+      "blob": "6144a77675b1fc7e00e8d268f60f87283aed9d06"
+    },
+    {
+      "repository": "ShantiDraconis/M-Core",
+      "commit": "8e651225550301a6a21210252dd4a36d726c686c",
+      "path": "docs/UMRF_KERNEL_CERTIFICATES_20261215.json",
+      "blob": "cca0d8fb9263b09179656eee22dfcec95588f857"
+    },
+    {
+      "repository": "ShantiDraconis/M-Core",
+      "commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "path": "universal/UNIVERSAL_MASTER_INDEX.json",
+      "blob": "edc5ecde9e4167e0fb8b11f9c01f15ce24566a6a"
+    }
+  ],
+  "no_source_copy": true
+}

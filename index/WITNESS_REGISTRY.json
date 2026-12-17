@@ -1,0 +1,47 @@
+{
+  "records": [
+    {
+      "lane": "riemann",
+      "status": "OPEN_MATH",
+      "proof": null,
+      "certificate": null
+    },
+    {
+      "lane": "beal",
+      "status": "OPEN_MATH",
+      "proof": null,
+      "certificate": null
+    },
+    {
+      "lane": "navier_stokes",
+      "status": "OPEN_MATH",
+      "proof": null,
+      "certificate": null
+    },
+    {
+      "lane": "p_vs_np",
+      "status": "OPEN_MATH",
+      "proof": null,
+      "certificate": null
+    },
+    {
+      "lane": "bsd",
+      "status": "OPEN_MATH",
+      "proof": null,
+      "certificate": null
+    },
+    {
+      "lane": "hodge",
+      "status": "OPEN_MATH",
+      "proof": null,
+      "certificate": null
+    },
+    {
+      "lane": "yang_mills",
+      "status": "OPEN_MATH",
+      "proof": null,
+      "certificate": null
+    }
+  ],
+  "verified": 0
+}

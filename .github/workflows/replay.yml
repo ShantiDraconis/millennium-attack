@@ -1,0 +1,17 @@
+name: Independent research preflight
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/check-index.py
+  lean419:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/install-lean.sh
+      - run: echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - run: lake update && lake exe cache get && lake build

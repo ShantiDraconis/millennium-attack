@@ -1,0 +1,825 @@
+{
+  "records": [
+    {
+      "declaration": "ATK.UMRFBSDAttack.modularity_from_directions",
+      "source_commit": "d997af441e282e18e217687491d4c86a7fba4d5a",
+      "source_path": "atk-kernel/ATK/UMRFBSDAttack.lean",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "8e651225550301a6a21210252dd4a36d726c686c",
+        "path": "docs/UMRF_KERNEL_CERTIFICATES_20261215.json",
+        "blob": "cca0d8fb9263b09179656eee22dfcec95588f857"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.UMRFBSDAttack.classical_rank_iff_directions",
+      "source_commit": "d997af441e282e18e217687491d4c86a7fba4d5a",
+      "source_path": "atk-kernel/ATK/UMRFBSDAttack.lean",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "8e651225550301a6a21210252dd4a36d726c686c",
+        "path": "docs/UMRF_KERNEL_CERTIFICATES_20261215.json",
+        "blob": "cca0d8fb9263b09179656eee22dfcec95588f857"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.UMRFRealBinding.producers_of_root",
+      "source_commit": "d997af441e282e18e217687491d4c86a7fba4d5a",
+      "source_path": "atk-kernel/ATK/UMRFRealBinding.lean",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "8e651225550301a6a21210252dd4a36d726c686c",
+        "path": "docs/UMRF_KERNEL_CERTIFICATES_20261215.json",
+        "blob": "cca0d8fb9263b09179656eee22dfcec95588f857"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.UMRFRealBinding.producers_of_real",
+      "source_commit": "d997af441e282e18e217687491d4c86a7fba4d5a",
+      "source_path": "atk-kernel/ATK/UMRFRealBinding.lean",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "8e651225550301a6a21210252dd4a36d726c686c",
+        "path": "docs/UMRF_KERNEL_CERTIFICATES_20261215.json",
+        "blob": "cca0d8fb9263b09179656eee22dfcec95588f857"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.UMRFFinalRootGate.obstruction",
+      "source_commit": "d997af441e282e18e217687491d4c86a7fba4d5a",
+      "source_path": "atk-kernel/ATK/UMRFFinalRootGate.lean",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "8e651225550301a6a21210252dd4a36d726c686c",
+        "path": "docs/UMRF_KERNEL_CERTIFICATES_20261215.json",
+        "blob": "cca0d8fb9263b09179656eee22dfcec95588f857"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.UMRFFinalRootGate.projections",
+      "source_commit": "d997af441e282e18e217687491d4c86a7fba4d5a",
+      "source_path": "atk-kernel/ATK/UMRFFinalRootGate.lean",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "8e651225550301a6a21210252dd4a36d726c686c",
+        "path": "docs/UMRF_KERNEL_CERTIFICATES_20261215.json",
+        "blob": "cca0d8fb9263b09179656eee22dfcec95588f857"
+      },
+      "axioms": [],
+      "status": "HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.UMRFFinalRootGate.reject_missing_gap",
+      "source_commit": "d997af441e282e18e217687491d4c86a7fba4d5a",
+      "source_path": "atk-kernel/ATK/UMRFFinalRootGate.lean",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "8e651225550301a6a21210252dd4a36d726c686c",
+        "path": "docs/UMRF_KERNEL_CERTIFICATES_20261215.json",
+        "blob": "cca0d8fb9263b09179656eee22dfcec95588f857"
+      },
+      "axioms": [],
+      "status": "HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.UMRFFinalRootGate.reject_missing_rank",
+      "source_commit": "d997af441e282e18e217687491d4c86a7fba4d5a",
+      "source_path": "atk-kernel/ATK/UMRFFinalRootGate.lean",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "8e651225550301a6a21210252dd4a36d726c686c",
+        "path": "docs/UMRF_KERNEL_CERTIFICATES_20261215.json",
+        "blob": "cca0d8fb9263b09179656eee22dfcec95588f857"
+      },
+      "axioms": [],
+      "status": "HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.UMRFFinalRootGate.assemble",
+      "source_commit": "d997af441e282e18e217687491d4c86a7fba4d5a",
+      "source_path": "atk-kernel/ATK/UMRFFinalRootGate.lean",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "8e651225550301a6a21210252dd4a36d726c686c",
+        "path": "docs/UMRF_KERNEL_CERTIFICATES_20261215.json",
+        "blob": "cca0d8fb9263b09179656eee22dfcec95588f857"
+      },
+      "axioms": [],
+      "status": "HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.UCTF.exact_rank_from_bounds",
+      "source_commit": "d997af441e282e18e217687491d4c86a7fba4d5a",
+      "source_path": "atk-kernel/ATK/UCTF.lean",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "8e651225550301a6a21210252dd4a36d726c686c",
+        "path": "docs/UMRF_KERNEL_CERTIFICATES_20261215.json",
+        "blob": "cca0d8fb9263b09179656eee22dfcec95588f857"
+      },
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.UCTF.reconstruction_unique",
+      "source_commit": "d997af441e282e18e217687491d4c86a7fba4d5a",
+      "source_path": "atk-kernel/ATK/UCTF.lean",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "8e651225550301a6a21210252dd4a36d726c686c",
+        "path": "docs/UMRF_KERNEL_CERTIFICATES_20261215.json",
+        "blob": "cca0d8fb9263b09179656eee22dfcec95588f857"
+      },
+      "axioms": [],
+      "status": "HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.UCTF.quadratic_separation",
+      "source_commit": "d997af441e282e18e217687491d4c86a7fba4d5a",
+      "source_path": "atk-kernel/ATK/UCTF.lean",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "8e651225550301a6a21210252dd4a36d726c686c",
+        "path": "docs/UMRF_KERNEL_CERTIFICATES_20261215.json",
+        "blob": "cca0d8fb9263b09179656eee22dfcec95588f857"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.UCTF.energy_contraction",
+      "source_commit": "d997af441e282e18e217687491d4c86a7fba4d5a",
+      "source_path": "atk-kernel/ATK/UCTF.lean",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "8e651225550301a6a21210252dd4a36d726c686c",
+        "path": "docs/UMRF_KERNEL_CERTIFICATES_20261215.json",
+        "blob": "cca0d8fb9263b09179656eee22dfcec95588f857"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.UCTF.invariant_transport",
+      "source_commit": "d997af441e282e18e217687491d4c86a7fba4d5a",
+      "source_path": "atk-kernel/ATK/UCTF.lean",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "8e651225550301a6a21210252dd4a36d726c686c",
+        "path": "docs/UMRF_KERNEL_CERTIFICATES_20261215.json",
+        "blob": "cca0d8fb9263b09179656eee22dfcec95588f857"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.CrossDomainCoercivity.positive_not_uniform",
+      "source_commit": "d997af441e282e18e217687491d4c86a7fba4d5a",
+      "source_path": "atk-kernel/ATK/CrossDomainCoercivity.lean",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "8e651225550301a6a21210252dd4a36d726c686c",
+        "path": "docs/UMRF_KERNEL_CERTIFICATES_20261215.json",
+        "blob": "cca0d8fb9263b09179656eee22dfcec95588f857"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.CrossDomainCoercivity.transfer_bound",
+      "source_commit": "d997af441e282e18e217687491d4c86a7fba4d5a",
+      "source_path": "atk-kernel/ATK/CrossDomainCoercivity.lean",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "8e651225550301a6a21210252dd4a36d726c686c",
+        "path": "docs/UMRF_KERNEL_CERTIFICATES_20261215.json",
+        "blob": "cca0d8fb9263b09179656eee22dfcec95588f857"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.CrossDomainCoercivity.coercive_zero",
+      "source_commit": "d997af441e282e18e217687491d4c86a7fba4d5a",
+      "source_path": "atk-kernel/ATK/CrossDomainCoercivity.lean",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "8e651225550301a6a21210252dd4a36d726c686c",
+        "path": "docs/UMRF_KERNEL_CERTIFICATES_20261215.json",
+        "blob": "cca0d8fb9263b09179656eee22dfcec95588f857"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.TransversalSaturation.equivalence_not_producer",
+      "source_commit": "d997af441e282e18e217687491d4c86a7fba4d5a",
+      "source_path": "atk-kernel/ATK/TransversalSaturation.lean",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "8e651225550301a6a21210252dd4a36d726c686c",
+        "path": "docs/UMRF_KERNEL_CERTIFICATES_20261215.json",
+        "blob": "cca0d8fb9263b09179656eee22dfcec95588f857"
+      },
+      "axioms": [],
+      "status": "HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.TransversalSaturation.reject_route",
+      "source_commit": "d997af441e282e18e217687491d4c86a7fba4d5a",
+      "source_path": "atk-kernel/ATK/TransversalSaturation.lean",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "8e651225550301a6a21210252dd4a36d726c686c",
+        "path": "docs/UMRF_KERNEL_CERTIFICATES_20261215.json",
+        "blob": "cca0d8fb9263b09179656eee22dfcec95588f857"
+      },
+      "axioms": [],
+      "status": "HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.TransversalSaturation.transport",
+      "source_commit": "d997af441e282e18e217687491d4c86a7fba4d5a",
+      "source_path": "atk-kernel/ATK/TransversalSaturation.lean",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "8e651225550301a6a21210252dd4a36d726c686c",
+        "path": "docs/UMRF_KERNEL_CERTIFICATES_20261215.json",
+        "blob": "cca0d8fb9263b09179656eee22dfcec95588f857"
+      },
+      "axioms": [],
+      "status": "HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.TransversalSaturation.exclusion",
+      "source_commit": "d997af441e282e18e217687491d4c86a7fba4d5a",
+      "source_path": "atk-kernel/ATK/TransversalSaturation.lean",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "8e651225550301a6a21210252dd4a36d726c686c",
+        "path": "docs/UMRF_KERNEL_CERTIFICATES_20261215.json",
+        "blob": "cca0d8fb9263b09179656eee22dfcec95588f857"
+      },
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.TransversalSaturation.strict_width",
+      "source_commit": "d997af441e282e18e217687491d4c86a7fba4d5a",
+      "source_path": "atk-kernel/ATK/TransversalSaturation.lean",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "8e651225550301a6a21210252dd4a36d726c686c",
+        "path": "docs/UMRF_KERNEL_CERTIFICATES_20261215.json",
+        "blob": "cca0d8fb9263b09179656eee22dfcec95588f857"
+      },
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.TransversalSaturation.close_bounds",
+      "source_commit": "d997af441e282e18e217687491d4c86a7fba4d5a",
+      "source_path": "atk-kernel/ATK/TransversalSaturation.lean",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "8e651225550301a6a21210252dd4a36d726c686c",
+        "path": "docs/UMRF_KERNEL_CERTIFICATES_20261215.json",
+        "blob": "cca0d8fb9263b09179656eee22dfcec95588f857"
+      },
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.TransversalSaturation.intersect_bounds",
+      "source_commit": "d997af441e282e18e217687491d4c86a7fba4d5a",
+      "source_path": "atk-kernel/ATK/TransversalSaturation.lean",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "8e651225550301a6a21210252dd4a36d726c686c",
+        "path": "docs/UMRF_KERNEL_CERTIFICATES_20261215.json",
+        "blob": "cca0d8fb9263b09179656eee22dfcec95588f857"
+      },
+      "axioms": [
+        "propext"
+      ],
+      "status": "HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.RHCaptureAlgebra.quadratic_capture",
+      "source_commit": "03af6064ac29351c968ca05b9374e9b383a2df1b",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+        "path": "universal/UNIVERSAL_MASTER_INDEX.json",
+        "blob": "edc5ecde9e4167e0fb8b11f9c01f15ce24566a6a"
+      },
+      "axioms": null,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "HISTORICAL_AUDIT_REPORTED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.RHCaptureAlgebra.quadratic_capture_attained",
+      "source_commit": "03af6064ac29351c968ca05b9374e9b383a2df1b",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+        "path": "universal/UNIVERSAL_MASTER_INDEX.json",
+        "blob": "edc5ecde9e4167e0fb8b11f9c01f15ce24566a6a"
+      },
+      "axioms": null,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "HISTORICAL_AUDIT_REPORTED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.RHCaptureAlgebra.relative_capture_step",
+      "source_commit": "03af6064ac29351c968ca05b9374e9b383a2df1b",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+        "path": "universal/UNIVERSAL_MASTER_INDEX.json",
+        "blob": "edc5ecde9e4167e0fb8b11f9c01f15ce24566a6a"
+      },
+      "axioms": null,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "HISTORICAL_AUDIT_REPORTED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.RHCaptureAlgebra.finite_capture_bound",
+      "source_commit": "03af6064ac29351c968ca05b9374e9b383a2df1b",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+        "path": "universal/UNIVERSAL_MASTER_INDEX.json",
+        "blob": "edc5ecde9e4167e0fb8b11f9c01f15ce24566a6a"
+      },
+      "axioms": null,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "HISTORICAL_AUDIT_REPORTED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.RHThresholdGain.gain_iff_zero",
+      "source_commit": "03af6064ac29351c968ca05b9374e9b383a2df1b",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+        "path": "universal/UNIVERSAL_MASTER_INDEX.json",
+        "blob": "edc5ecde9e4167e0fb8b11f9c01f15ce24566a6a"
+      },
+      "axioms": null,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "HISTORICAL_AUDIT_REPORTED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.RHThresholdGain.rh_of_gain",
+      "source_commit": "03af6064ac29351c968ca05b9374e9b383a2df1b",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+        "path": "universal/UNIVERSAL_MASTER_INDEX.json",
+        "blob": "edc5ecde9e4167e0fb8b11f9c01f15ce24566a6a"
+      },
+      "axioms": null,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "HISTORICAL_AUDIT_REPORTED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.RHThresholdGain.gain_iff_dissipation",
+      "source_commit": "03af6064ac29351c968ca05b9374e9b383a2df1b",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+        "path": "universal/UNIVERSAL_MASTER_INDEX.json",
+        "blob": "edc5ecde9e4167e0fb8b11f9c01f15ce24566a6a"
+      },
+      "axioms": null,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "HISTORICAL_AUDIT_REPORTED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.MordellWeilGeral.mordellWeil",
+      "source_commit": "03af6064ac29351c968ca05b9374e9b383a2df1b",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+        "path": "universal/UNIVERSAL_MASTER_INDEX.json",
+        "blob": "edc5ecde9e4167e0fb8b11f9c01f15ce24566a6a"
+      },
+      "axioms": null,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "HISTORICAL_AUDIT_REPORTED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.NSCriterio.criterio",
+      "source_commit": "03af6064ac29351c968ca05b9374e9b383a2df1b",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+        "path": "universal/UNIVERSAL_MASTER_INDEX.json",
+        "blob": "edc5ecde9e4167e0fb8b11f9c01f15ce24566a6a"
+      },
+      "axioms": null,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "HISTORICAL_AUDIT_REPORTED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.LCDU.excess_nonneg",
+      "source_commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "e97378b91067494837fc2c03858910a4cfd07106",
+        "path": "docs/FINAL_ROOT_RESIDUAL_WORK_QUEUE.json",
+        "blob": "6144a77675b1fc7e00e8d268f60f87283aed9d06"
+      },
+      "axioms": null,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "HISTORICAL_AUDIT_REPORTED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.LCDU.excess_bound",
+      "source_commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "e97378b91067494837fc2c03858910a4cfd07106",
+        "path": "docs/FINAL_ROOT_RESIDUAL_WORK_QUEUE.json",
+        "blob": "6144a77675b1fc7e00e8d268f60f87283aed9d06"
+      },
+      "axioms": null,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "HISTORICAL_AUDIT_REPORTED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.LCDU.excess_minimal",
+      "source_commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "e97378b91067494837fc2c03858910a4cfd07106",
+        "path": "docs/FINAL_ROOT_RESIDUAL_WORK_QUEUE.json",
+        "blob": "6144a77675b1fc7e00e8d268f60f87283aed9d06"
+      },
+      "axioms": null,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "HISTORICAL_AUDIT_REPORTED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.LCDU.excess_bound_zero",
+      "source_commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "e97378b91067494837fc2c03858910a4cfd07106",
+        "path": "docs/FINAL_ROOT_RESIDUAL_WORK_QUEUE.json",
+        "blob": "6144a77675b1fc7e00e8d268f60f87283aed9d06"
+      },
+      "axioms": null,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "HISTORICAL_AUDIT_REPORTED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.LCDU.balance_absorption",
+      "source_commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "e97378b91067494837fc2c03858910a4cfd07106",
+        "path": "docs/FINAL_ROOT_RESIDUAL_WORK_QUEUE.json",
+        "blob": "6144a77675b1fc7e00e8d268f60f87283aed9d06"
+      },
+      "axioms": null,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "HISTORICAL_AUDIT_REPORTED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.LCDUTerminalComposition.b3",
+      "source_commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "e97378b91067494837fc2c03858910a4cfd07106",
+        "path": "docs/FINAL_ROOT_RESIDUAL_WORK_QUEUE.json",
+        "blob": "6144a77675b1fc7e00e8d268f60f87283aed9d06"
+      },
+      "axioms": null,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "HISTORICAL_AUDIT_REPORTED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.LCDUTerminalComposition.clay_of_lcdu",
+      "source_commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "e97378b91067494837fc2c03858910a4cfd07106",
+        "path": "docs/FINAL_ROOT_RESIDUAL_WORK_QUEUE.json",
+        "blob": "6144a77675b1fc7e00e8d268f60f87283aed9d06"
+      },
+      "axioms": null,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "HISTORICAL_AUDIT_REPORTED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.LCDUTerminalComposition.clay_official_of_lcdu",
+      "source_commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "e97378b91067494837fc2c03858910a4cfd07106",
+        "path": "docs/FINAL_ROOT_RESIDUAL_WORK_QUEUE.json",
+        "blob": "6144a77675b1fc7e00e8d268f60f87283aed9d06"
+      },
+      "axioms": null,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "HISTORICAL_AUDIT_REPORTED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ATK.LCDUTerminalComposition.not_lcdu_of_not_clay",
+      "source_commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "e97378b91067494837fc2c03858910a4cfd07106",
+        "path": "docs/FINAL_ROOT_RESIDUAL_WORK_QUEUE.json",
+        "blob": "6144a77675b1fc7e00e8d268f60f87283aed9d06"
+      },
+      "axioms": null,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "HISTORICAL_AUDIT_REPORTED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ShantiDraconis.W02.factor_bound",
+      "source_commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "e97378b91067494837fc2c03858910a4cfd07106",
+        "path": "docs/FINAL_ROOT_RESIDUAL_WORK_QUEUE.json",
+        "blob": "6144a77675b1fc7e00e8d268f60f87283aed9d06"
+      },
+      "axioms": null,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "HISTORICAL_AUDIT_REPORTED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ShantiDraconis.W02.uniform_bound",
+      "source_commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "e97378b91067494837fc2c03858910a4cfd07106",
+        "path": "docs/FINAL_ROOT_RESIDUAL_WORK_QUEUE.json",
+        "blob": "6144a77675b1fc7e00e8d268f60f87283aed9d06"
+      },
+      "axioms": null,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "HISTORICAL_AUDIT_REPORTED",
+      "replay": "PENDING",
+      "terminal": false
+    },
+    {
+      "declaration": "ShantiDraconis.W02.of_enstrophy_balance",
+      "source_commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+      "evidence": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "e97378b91067494837fc2c03858910a4cfd07106",
+        "path": "docs/FINAL_ROOT_RESIDUAL_WORK_QUEUE.json",
+        "blob": "6144a77675b1fc7e00e8d268f60f87283aed9d06"
+      },
+      "axioms": null,
+      "allowed_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "status": "HISTORICAL_AUDIT_REPORTED",
+      "replay": "PENDING",
+      "terminal": false
+    }
+  ],
+  "record_count": 45,
+  "distinct_declarations": 45,
+  "new_certificates": 0,
+  "terminal_certificates": 0
+}

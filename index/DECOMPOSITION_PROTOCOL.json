@@ -1,0 +1,29 @@
+{
+  "statuses": [
+    "PLAN",
+    "SPECIFIED",
+    "PROOF_WRITTEN",
+    "KERNEL_VERIFIED",
+    "AUDITED"
+  ],
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "stop_rule": [
+    "exact Lean proposition",
+    "explicit premises and quantifiers",
+    "faithful semantics",
+    "acyclic dependency graph",
+    "actual proof term",
+    "transitive axiom audit",
+    "reproducible kernel build",
+    "proved composition when used"
+  ],
+  "recursive": true,
+  "composition": "A proof of (conjunction of selected components) -> parent statement is necessary for that route; independent parent proof can bypass it.",
+  "count_policy": "Count unique exact typed leaf declarations only; planned tasks are not theorem counts; unknown total remains null.",
+  "no_circularity": true,
+  "never_blocks_mcore": true
+}

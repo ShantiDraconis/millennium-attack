@@ -1,0 +1,332 @@
+{
+  "lane": "hodge",
+  "target_summary": "Every rational (p,p) Hodge class of a smooth complex projective variety is a rational linear combination of algebraic cycle classes.",
+  "official_statement_audit": "PENDING",
+  "terminal_status": "OPEN_MATH",
+  "historical_parents": [
+    {
+      "id": "OBL-11",
+      "field": "hodgeB5",
+      "original_type": "Hodge.ponteB5 H",
+      "source": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "aad4b178c72f450ab7b9b4ed93f947027d41fa06",
+        "path": "research/historical-obligations/DECOMPOSITION.json",
+        "blob": "64fc8b831833f690f0045e39282a5034d41c07f1"
+      },
+      "exact_location": {
+        "root": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/ClosedMathReal.lean",
+          "blob": "aff242a17049e0eab5fb4e8b0001e78440512eb4",
+          "lines": [
+            75,
+            75
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/ClosedMathReal.lean#L75-L75"
+        },
+        "term": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/Termos.lean",
+          "blob": "43dba4ff6212f970baf8c632b2bc3844d11c6b44",
+          "lines": [
+            265,
+            265
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/Termos.lean#L265-L265"
+        },
+        "definition_or_bridge": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/Conditional/Hodge.lean",
+          "blob": "f26c3869bf176a917901f6718a01cb6512016e25",
+          "lines": [
+            41,
+            43
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/Conditional/Hodge.lean#L41-L43",
+          "declaration": "KnownCases"
+        },
+        "classification": "PROOF_REQUIRED"
+      },
+      "composition_status": "NOT_PROVEN",
+      "composition_proof": null
+    },
+    {
+      "id": "OBL-12",
+      "field": "hodgeO5",
+      "original_type": "Hodge.produtorO5 H",
+      "source": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "aad4b178c72f450ab7b9b4ed93f947027d41fa06",
+        "path": "research/historical-obligations/DECOMPOSITION.json",
+        "blob": "64fc8b831833f690f0045e39282a5034d41c07f1"
+      },
+      "exact_location": {
+        "root": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/ClosedMathReal.lean",
+          "blob": "aff242a17049e0eab5fb4e8b0001e78440512eb4",
+          "lines": [
+            76,
+            76
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/ClosedMathReal.lean#L76-L76"
+        },
+        "term": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/Termos.lean",
+          "blob": "43dba4ff6212f970baf8c632b2bc3844d11c6b44",
+          "lines": [
+            268,
+            268
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/Termos.lean#L268-L268"
+        },
+        "definition_or_bridge": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/Conditional/Hodge.lean",
+          "blob": "f26c3869bf176a917901f6718a01cb6512016e25",
+          "lines": [
+            46,
+            48
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/Conditional/Hodge.lean#L46-L48",
+          "declaration": "MiddleCodimension"
+        },
+        "classification": "PROOF_REQUIRED"
+      },
+      "composition_status": "NOT_PROVEN",
+      "composition_proof": null
+    }
+  ],
+  "components": [
+    {
+      "id": "OBL-11.01",
+      "parent": "OBL-11",
+      "task": "Specify smooth projective complex variety and rational Hodge classes",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.ClosureCalculus.transport",
+        "MCore.ClosureCalculus.witness"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-11.02",
+      "parent": "OBL-11",
+      "task": "Recover exact B5 map and domain",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.ClosureCalculus.transport",
+        "MCore.ClosureCalculus.witness"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-11.03",
+      "parent": "OBL-11",
+      "task": "Prove faithful geometric/cohomological bridge",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.ClosureCalculus.transport",
+        "MCore.ClosureCalculus.witness"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-11.04",
+      "parent": "OBL-11",
+      "task": "Audit all hypotheses",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.ClosureCalculus.transport",
+        "MCore.ClosureCalculus.witness"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-12.01",
+      "parent": "OBL-12",
+      "task": "Define algebraic cycle class map",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.ClosureCalculus.transport",
+        "MCore.ClosureCalculus.witness"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-12.02",
+      "parent": "OBL-12",
+      "task": "Prove rational Hodge class realization for required cases",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.ClosureCalculus.transport",
+        "MCore.ClosureCalculus.witness"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-12.03",
+      "parent": "OBL-12",
+      "task": "Establish general surjectivity on rational Hodge classes or identify obstruction",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.ClosureCalculus.transport",
+        "MCore.ClosureCalculus.witness"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-12.04",
+      "parent": "OBL-12",
+      "task": "Audit universal quantifiers",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.ClosureCalculus.transport",
+        "MCore.ClosureCalculus.witness"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    }
+  ],
+  "frontier": "Faithful cohomology and cycle classes; known cases and general algebraicity.",
+  "core_candidates": [
+    "MCore.ClosureCalculus.transport",
+    "MCore.ClosureCalculus.witness"
+  ],
+  "route_optional": true
+}

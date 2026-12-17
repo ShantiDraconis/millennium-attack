@@ -1,0 +1,27 @@
+{
+  "accessible_observed": 277,
+  "public": 55,
+  "private": 222,
+  "complete": false,
+  "private_policy": "No private sources or metadata are published without authorization. Inventory and semantic audit pending.",
+  "public_candidate_repositories": [
+    "M-Core",
+    "atk-math-core-public",
+    "atk-riemann-public",
+    "atk-p-vs-np-public",
+    "atk-navier-stokes-public",
+    "atk-bsd-public",
+    "atk-hodge-public",
+    "atk-yang-mills-public",
+    "atk-beal-public",
+    "m-core-riemann",
+    "m-core-p-vs-np",
+    "m-core-beal",
+    "m-core-yang-mills",
+    "M-Navier-Stokes",
+    "Elyon-Public-Proof",
+    "-m-core-mathematical-core",
+    "atk-certified-priority-record"
+  ],
+  "candidate_status": "DISCOVERED_NOT_FULLY_AUDITED"
+}

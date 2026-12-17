@@ -1,0 +1,765 @@
+{
+  "lane": "bsd",
+  "target_summary": "For every elliptic curve over Q, analytic order at s=1 equals algebraic rank; refined leading coefficient separately.",
+  "official_statement_audit": "PENDING",
+  "terminal_status": "OPEN_MATH",
+  "historical_parents": [
+    {
+      "id": "OBL-06",
+      "field": "modularidade",
+      "original_type": "ATK.LigacaoBSD.Modularidade",
+      "source": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "aad4b178c72f450ab7b9b4ed93f947027d41fa06",
+        "path": "research/historical-obligations/DECOMPOSITION.json",
+        "blob": "64fc8b831833f690f0045e39282a5034d41c07f1"
+      },
+      "exact_location": {
+        "root": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/ClosedMathReal.lean",
+          "blob": "aff242a17049e0eab5fb4e8b0001e78440512eb4",
+          "lines": [
+            65,
+            65
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/ClosedMathReal.lean#L65-L65"
+        },
+        "term": null,
+        "definition_or_bridge": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/LigacaoBSD.lean",
+          "blob": "483dcaa51021440a2631c42bfe4065806bc8a99e",
+          "lines": [
+            85,
+            86
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/LigacaoBSD.lean#L85-L86",
+          "declaration": "Modularidade"
+        },
+        "classification": "PROOF_REQUIRED"
+      },
+      "composition_status": "NOT_PROVEN",
+      "composition_proof": null
+    },
+    {
+      "id": "OBL-07",
+      "field": "mordellWeil",
+      "original_type": "ATK.LigacaoBSD.MordellWeil",
+      "source": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "aad4b178c72f450ab7b9b4ed93f947027d41fa06",
+        "path": "research/historical-obligations/DECOMPOSITION.json",
+        "blob": "64fc8b831833f690f0045e39282a5034d41c07f1"
+      },
+      "exact_location": {
+        "root": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/ClosedMathReal.lean",
+          "blob": "aff242a17049e0eab5fb4e8b0001e78440512eb4",
+          "lines": [
+            67,
+            67
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/ClosedMathReal.lean#L67-L67"
+        },
+        "term": null,
+        "definition_or_bridge": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/LigacaoBSD.lean",
+          "blob": "483dcaa51021440a2631c42bfe4065806bc8a99e",
+          "lines": [
+            89,
+            90
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/LigacaoBSD.lean#L89-L90",
+          "declaration": "MordellWeil"
+        },
+        "classification": "BRIDGE_REPRODUCED_ISOLATED"
+      },
+      "composition_status": "NOT_PROVEN",
+      "composition_proof": null
+    },
+    {
+      "id": "OBL-08",
+      "field": "bsdB6",
+      "original_type": "BSD.ponteB6 ATK.BSDRefinada.modeloCompleto",
+      "source": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "aad4b178c72f450ab7b9b4ed93f947027d41fa06",
+        "path": "research/historical-obligations/DECOMPOSITION.json",
+        "blob": "64fc8b831833f690f0045e39282a5034d41c07f1"
+      },
+      "exact_location": {
+        "root": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/ClosedMathReal.lean",
+          "blob": "aff242a17049e0eab5fb4e8b0001e78440512eb4",
+          "lines": [
+            69,
+            69
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/ClosedMathReal.lean#L69-L69"
+        },
+        "term": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/Termos.lean",
+          "blob": "43dba4ff6212f970baf8c632b2bc3844d11c6b44",
+          "lines": [
+            316,
+            316
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/Termos.lean#L316-L316"
+        },
+        "definition_or_bridge": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/Conditional/BSD.lean",
+          "blob": "16ef2aa8c7d6a807f9d710b63aecb1d82ee58d1c",
+          "lines": [
+            46,
+            47
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/Conditional/BSD.lean#L46-L47",
+          "declaration": "GrossZagierKolyvagin"
+        },
+        "classification": "PROOF_REQUIRED"
+      },
+      "composition_status": "NOT_PROVEN",
+      "composition_proof": null
+    },
+    {
+      "id": "OBL-09",
+      "field": "bsdO6",
+      "original_type": "BSD.produtorO6 ATK.BSDRefinada.modeloCompleto",
+      "source": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "aad4b178c72f450ab7b9b4ed93f947027d41fa06",
+        "path": "research/historical-obligations/DECOMPOSITION.json",
+        "blob": "64fc8b831833f690f0045e39282a5034d41c07f1"
+      },
+      "exact_location": {
+        "root": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/ClosedMathReal.lean",
+          "blob": "aff242a17049e0eab5fb4e8b0001e78440512eb4",
+          "lines": [
+            71,
+            71
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/ClosedMathReal.lean#L71-L71"
+        },
+        "term": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/Termos.lean",
+          "blob": "43dba4ff6212f970baf8c632b2bc3844d11c6b44",
+          "lines": [
+            319,
+            319
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/Termos.lean#L319-L319"
+        },
+        "definition_or_bridge": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/Conditional/BSD.lean",
+          "blob": "16ef2aa8c7d6a807f9d710b63aecb1d82ee58d1c",
+          "lines": [
+            50,
+            51
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/Conditional/BSD.lean#L50-L51",
+          "declaration": "RankOpen"
+        },
+        "classification": "PROOF_REQUIRED"
+      },
+      "composition_status": "NOT_PROVEN",
+      "composition_proof": null
+    },
+    {
+      "id": "OBL-10",
+      "field": "bsdO7",
+      "original_type": "BSD.produtorO7 ATK.BSDRefinada.modeloCompleto",
+      "source": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "aad4b178c72f450ab7b9b4ed93f947027d41fa06",
+        "path": "research/historical-obligations/DECOMPOSITION.json",
+        "blob": "64fc8b831833f690f0045e39282a5034d41c07f1"
+      },
+      "exact_location": {
+        "root": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/ClosedMathReal.lean",
+          "blob": "aff242a17049e0eab5fb4e8b0001e78440512eb4",
+          "lines": [
+            73,
+            73
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/ClosedMathReal.lean#L73-L73"
+        },
+        "term": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/Termos.lean",
+          "blob": "43dba4ff6212f970baf8c632b2bc3844d11c6b44",
+          "lines": [
+            322,
+            322
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/Termos.lean#L322-L322"
+        },
+        "definition_or_bridge": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/Conditional/BSD.lean",
+          "blob": "16ef2aa8c7d6a807f9d710b63aecb1d82ee58d1c",
+          "lines": [
+            54,
+            55
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/Conditional/BSD.lean#L54-L55",
+          "declaration": "RefinedOpen"
+        },
+        "classification": "PROOF_REQUIRED"
+      },
+      "composition_status": "NOT_PROVEN",
+      "composition_proof": null
+    }
+  ],
+  "components": [
+    {
+      "id": "OBL-06.01",
+      "parent": "OBL-06",
+      "task": "Specify elliptic curve over Q and associated modular form",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.rank_two_sided"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-06.02",
+      "parent": "OBL-06",
+      "task": "Recover modularity theorem with exact hypotheses",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.rank_two_sided"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-06.03",
+      "parent": "OBL-06",
+      "task": "Formalize or import validated modularity proof",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.rank_two_sided"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-06.04",
+      "parent": "OBL-06",
+      "task": "Identify genuine L-function equality",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.rank_two_sided"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-07.01",
+      "parent": "OBL-07",
+      "task": "Specify rational points and group law",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.rank_two_sided"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-07.02",
+      "parent": "OBL-07",
+      "task": "Recover finite generation theorem",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.rank_two_sided"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-07.03",
+      "parent": "OBL-07",
+      "task": "Replay isolated proof and audit model fidelity",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.rank_two_sided"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-07.04",
+      "parent": "OBL-07",
+      "task": "Transport rank definition to genuine curve",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.rank_two_sided"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-08.01",
+      "parent": "OBL-08",
+      "task": "Specify BSD model and analytic/algebraic ranks",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.rank_two_sided"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-08.02",
+      "parent": "OBL-08",
+      "task": "Recover exact B6 bridge and hypotheses",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.rank_two_sided"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-08.03",
+      "parent": "OBL-08",
+      "task": "Prove bridge with faithful semantics",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.rank_two_sided"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-08.04",
+      "parent": "OBL-08",
+      "task": "Audit scope and transport",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.rank_two_sided"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-09.01",
+      "parent": "OBL-09",
+      "task": "Define genuine L-function and analytic order",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.rank_two_sided"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-09.02",
+      "parent": "OBL-09",
+      "task": "Establish required nonvanishing or rank relation for relevant cases",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.rank_two_sided"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-09.03",
+      "parent": "OBL-09",
+      "task": "Extend to full quantified scope or identify missing theorem",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.rank_two_sided"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-09.04",
+      "parent": "OBL-09",
+      "task": "Audit terminal transport",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.rank_two_sided"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-10.01",
+      "parent": "OBL-10",
+      "task": "Recover exact O7 statement and arithmetic invariants",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.rank_two_sided"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-10.02",
+      "parent": "OBL-10",
+      "task": "Establish requisite arithmetic identities",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.rank_two_sided"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-10.03",
+      "parent": "OBL-10",
+      "task": "Prove missing general theorem with exact hypotheses",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.rank_two_sided"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-10.04",
+      "parent": "OBL-10",
+      "task": "Audit scope and terminal transport",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.rank_two_sided"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    }
+  ],
+  "frontier": "Genuine modularity and rank models, known bridges, higher-rank equality; refined formula separate.",
+  "core_candidates": [
+    "MCore.AnalyticReductions.rank_two_sided"
+  ],
+  "route_optional": true
+}

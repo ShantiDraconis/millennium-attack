@@ -1,0 +1,332 @@
+{
+  "lane": "yang_mills",
+  "target_summary": "Construct nontrivial quantum Yang–Mills theory on R^4 for each compact simple gauge group with required axioms and positive mass gap.",
+  "official_statement_audit": "PENDING",
+  "terminal_status": "OPEN_MATH",
+  "historical_parents": [
+    {
+      "id": "OBL-13",
+      "field": "ymB7",
+      "original_type": "YM.ponteB7 Y",
+      "source": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "aad4b178c72f450ab7b9b4ed93f947027d41fa06",
+        "path": "research/historical-obligations/DECOMPOSITION.json",
+        "blob": "64fc8b831833f690f0045e39282a5034d41c07f1"
+      },
+      "exact_location": {
+        "root": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/ClosedMathReal.lean",
+          "blob": "aff242a17049e0eab5fb4e8b0001e78440512eb4",
+          "lines": [
+            78,
+            78
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/ClosedMathReal.lean#L78-L78"
+        },
+        "term": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/Termos.lean",
+          "blob": "43dba4ff6212f970baf8c632b2bc3844d11c6b44",
+          "lines": [
+            364,
+            364
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/Termos.lean#L364-L364"
+        },
+        "definition_or_bridge": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/Conditional/YangMills.lean",
+          "blob": "6382f995174e47099c67adcd182d91c37fdbe898",
+          "lines": [
+            47,
+            49
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/Conditional/YangMills.lean#L47-L49",
+          "declaration": "OSReconstruction"
+        },
+        "classification": "PROOF_REQUIRED"
+      },
+      "composition_status": "NOT_PROVEN",
+      "composition_proof": null
+    },
+    {
+      "id": "OBL-14",
+      "field": "ymO8",
+      "original_type": "YM.produtorO8 Y",
+      "source": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "aad4b178c72f450ab7b9b4ed93f947027d41fa06",
+        "path": "research/historical-obligations/DECOMPOSITION.json",
+        "blob": "64fc8b831833f690f0045e39282a5034d41c07f1"
+      },
+      "exact_location": {
+        "root": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/ClosedMathReal.lean",
+          "blob": "aff242a17049e0eab5fb4e8b0001e78440512eb4",
+          "lines": [
+            79,
+            79
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/ClosedMathReal.lean#L79-L79"
+        },
+        "term": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/Termos.lean",
+          "blob": "43dba4ff6212f970baf8c632b2bc3844d11c6b44",
+          "lines": [
+            368,
+            368
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/Termos.lean#L368-L368"
+        },
+        "definition_or_bridge": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/Conditional/YangMills.lean",
+          "blob": "6382f995174e47099c67adcd182d91c37fdbe898",
+          "lines": [
+            52,
+            53
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/Conditional/YangMills.lean#L52-L53",
+          "declaration": "ConstructiveYM4D"
+        },
+        "classification": "PROOF_REQUIRED"
+      },
+      "composition_status": "NOT_PROVEN",
+      "composition_proof": null
+    }
+  ],
+  "components": [
+    {
+      "id": "OBL-13.01",
+      "parent": "OBL-13",
+      "task": "Specify genuine four-dimensional gauge model and B7 signature",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.gram_lower",
+        "MCore.ClosureCalculus.transport"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-13.02",
+      "parent": "OBL-13",
+      "task": "Establish exact reconstruction assumptions and positivity",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.gram_lower",
+        "MCore.ClosureCalculus.transport"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-13.03",
+      "parent": "OBL-13",
+      "task": "Prove faithful bridge to quantum field framework",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.gram_lower",
+        "MCore.ClosureCalculus.transport"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-13.04",
+      "parent": "OBL-13",
+      "task": "Audit continuum and gauge scope",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.gram_lower",
+        "MCore.ClosureCalculus.transport"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-14.01",
+      "parent": "OBL-14",
+      "task": "Specify compact simple gauge group and target mass gap",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.gram_lower",
+        "MCore.ClosureCalculus.transport"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-14.02",
+      "parent": "OBL-14",
+      "task": "Construct continuum quantum Yang–Mills theory with required axioms",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.gram_lower",
+        "MCore.ClosureCalculus.transport"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-14.03",
+      "parent": "OBL-14",
+      "task": "Prove positive spectral gap uniformly in required setting",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.gram_lower",
+        "MCore.ClosureCalculus.transport"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-14.04",
+      "parent": "OBL-14",
+      "task": "Audit infinite-volume limit and terminal statement",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.AnalyticReductions.gram_lower",
+        "MCore.ClosureCalculus.transport"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    }
+  ],
+  "frontier": "Genuine nontrivial continuum construction, reconstruction and positive spectral gap.",
+  "core_candidates": [
+    "MCore.AnalyticReductions.gram_lower",
+    "MCore.ClosureCalculus.transport"
+  ],
+  "route_optional": true
+}

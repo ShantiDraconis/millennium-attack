@@ -1,0 +1,179 @@
+{
+  "lane": "p_vs_np",
+  "target_summary": "Determine equality or inequality of P and NP for standard polynomial-time computation.",
+  "official_statement_audit": "PENDING",
+  "terminal_status": "OPEN_MATH",
+  "historical_parents": [
+    {
+      "id": "OBL-05",
+      "field": "pnp",
+      "original_type": "PNP.produtorO4 ATK.ModeloPNP.modeloPNP ATK.ModeloPNP.SAT",
+      "source": {
+        "repository": "ShantiDraconis/M-Core",
+        "commit": "aad4b178c72f450ab7b9b4ed93f947027d41fa06",
+        "path": "research/historical-obligations/DECOMPOSITION.json",
+        "blob": "64fc8b831833f690f0045e39282a5034d41c07f1"
+      },
+      "exact_location": {
+        "root": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/ClosedMathReal.lean",
+          "blob": "aff242a17049e0eab5fb4e8b0001e78440512eb4",
+          "lines": [
+            63,
+            63
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/ClosedMathReal.lean#L63-L63"
+        },
+        "term": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/Termos.lean",
+          "blob": "43dba4ff6212f970baf8c632b2bc3844d11c6b44",
+          "lines": [
+            193,
+            193
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/Termos.lean#L193-L193"
+        },
+        "definition_or_bridge": {
+          "repository": "ShantiDraconis/M-Core",
+          "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+          "path": "atk-kernel/ATK/Conditional/PvsNP.lean",
+          "blob": "23282eb24253d5e8ce70f41e814d03b3d57d4b77",
+          "lines": [
+            42,
+            43
+          ],
+          "url": "https://github.com/ShantiDraconis/M-Core/blob/33002a01748e476b3db07869dbb1a2ec1825b077/atk-kernel/ATK/Conditional/PvsNP.lean#L42-L43",
+          "declaration": "SATNotInP"
+        },
+        "classification": "PROOF_REQUIRED"
+      },
+      "composition_status": "NOT_PROVEN",
+      "composition_proof": null
+    }
+  ],
+  "components": [
+    {
+      "id": "OBL-05.01",
+      "parent": "OBL-05",
+      "task": "Specify SAT and uniform computational model",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.ClosureCalculus.cover_iff_failure_to_alignment",
+        "MCore.ClosureCalculus.counter_no_cover",
+        "MCore.AnalyticReductions.failure_partition"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-05.02",
+      "parent": "OBL-05",
+      "task": "Prove faithful encoding and resource accounting",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.ClosureCalculus.cover_iff_failure_to_alignment",
+        "MCore.ClosureCalculus.counter_no_cover",
+        "MCore.AnalyticReductions.failure_partition"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-05.03",
+      "parent": "OBL-05",
+      "task": "Establish a lower bound against all polynomial algorithms or another valid separation route",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.ClosureCalculus.cover_iff_failure_to_alignment",
+        "MCore.ClosureCalculus.counter_no_cover",
+        "MCore.AnalyticReductions.failure_partition"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    },
+    {
+      "id": "OBL-05.04",
+      "parent": "OBL-05",
+      "task": "Transport to exact P versus NP target",
+      "statement_lean": null,
+      "status": "PLAN",
+      "dependencies": [],
+      "dependency_status": "UNRESOLVED",
+      "candidate_theorems": [
+        "MCore.ClosureCalculus.cover_iff_failure_to_alignment",
+        "MCore.ClosureCalculus.counter_no_cover",
+        "MCore.AnalyticReductions.failure_partition"
+      ],
+      "acceptance": [
+        "exact Lean proposition",
+        "explicit premises and quantifiers",
+        "faithful semantics",
+        "acyclic dependency graph",
+        "actual proof term",
+        "transitive axiom audit",
+        "reproducible kernel build",
+        "proved composition when used"
+      ],
+      "proof_term": null,
+      "certificate": null,
+      "children": [],
+      "composition": null
+    }
+  ],
+  "frontier": "General polynomial algorithm separation or equality; no restricted circuit surrogate.",
+  "core_candidates": [
+    "MCore.ClosureCalculus.cover_iff_failure_to_alignment",
+    "MCore.ClosureCalculus.counter_no_cover",
+    "MCore.AnalyticReductions.failure_partition"
+  ],
+  "route_optional": true
+}

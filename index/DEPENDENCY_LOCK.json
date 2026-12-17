@@ -1,0 +1,34 @@
+{
+  "mcore": {
+    "repository": "ShantiDraconis/M-Core",
+    "commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+    "toolchain": "leanprover/lean4:v4.19.0"
+  },
+  "isolated_atk": [
+    {
+      "repository": "ShantiDraconis/M-Core",
+      "commit": "d997af441e282e18e217687491d4c86a7fba4d5a",
+      "subdir": "atk-kernel",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "status": "REPLAY_REQUIRED"
+    },
+    {
+      "repository": "ShantiDraconis/M-Core",
+      "commit": "03af6064ac29351c968ca05b9374e9b383a2df1b",
+      "subdir": "atk-kernel",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "status": "REPLAY_REQUIRED"
+    },
+    {
+      "repository": "ShantiDraconis/M-Core",
+      "commit": "33002a01748e476b3db07869dbb1a2ec1825b077",
+      "subdir": "atk-kernel",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "status": "REPLAY_REQUIRED"
+    }
+  ],
+  "policy": "Do not import an unverified external RH proof as a terminal inhabitant. No upstream modifications."
+}

@@ -1,0 +1,296 @@
+{
+  "nodes": [
+    {
+      "id": "OBL-01.01",
+      "lane": "riemann",
+      "path": "problems/riemann/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-01.02",
+      "lane": "riemann",
+      "path": "problems/riemann/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-01.03",
+      "lane": "riemann",
+      "path": "problems/riemann/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-01.04",
+      "lane": "riemann",
+      "path": "problems/riemann/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-01.05",
+      "lane": "riemann",
+      "path": "problems/riemann/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-02.01",
+      "lane": "beal",
+      "path": "problems/beal/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-02.02",
+      "lane": "beal",
+      "path": "problems/beal/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-02.03",
+      "lane": "beal",
+      "path": "problems/beal/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-02.04",
+      "lane": "beal",
+      "path": "problems/beal/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-03.01",
+      "lane": "navier_stokes",
+      "path": "problems/navier_stokes/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-03.02",
+      "lane": "navier_stokes",
+      "path": "problems/navier_stokes/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-03.03",
+      "lane": "navier_stokes",
+      "path": "problems/navier_stokes/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-03.04",
+      "lane": "navier_stokes",
+      "path": "problems/navier_stokes/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-04.01",
+      "lane": "navier_stokes",
+      "path": "problems/navier_stokes/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-04.02",
+      "lane": "navier_stokes",
+      "path": "problems/navier_stokes/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-04.03",
+      "lane": "navier_stokes",
+      "path": "problems/navier_stokes/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-04.04",
+      "lane": "navier_stokes",
+      "path": "problems/navier_stokes/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-04.05",
+      "lane": "navier_stokes",
+      "path": "problems/navier_stokes/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-05.01",
+      "lane": "p_vs_np",
+      "path": "problems/p_vs_np/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-05.02",
+      "lane": "p_vs_np",
+      "path": "problems/p_vs_np/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-05.03",
+      "lane": "p_vs_np",
+      "path": "problems/p_vs_np/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-05.04",
+      "lane": "p_vs_np",
+      "path": "problems/p_vs_np/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-06.01",
+      "lane": "bsd",
+      "path": "problems/bsd/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-06.02",
+      "lane": "bsd",
+      "path": "problems/bsd/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-06.03",
+      "lane": "bsd",
+      "path": "problems/bsd/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-06.04",
+      "lane": "bsd",
+      "path": "problems/bsd/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-07.01",
+      "lane": "bsd",
+      "path": "problems/bsd/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-07.02",
+      "lane": "bsd",
+      "path": "problems/bsd/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-07.03",
+      "lane": "bsd",
+      "path": "problems/bsd/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-07.04",
+      "lane": "bsd",
+      "path": "problems/bsd/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-08.01",
+      "lane": "bsd",
+      "path": "problems/bsd/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-08.02",
+      "lane": "bsd",
+      "path": "problems/bsd/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-08.03",
+      "lane": "bsd",
+      "path": "problems/bsd/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-08.04",
+      "lane": "bsd",
+      "path": "problems/bsd/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-09.01",
+      "lane": "bsd",
+      "path": "problems/bsd/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-09.02",
+      "lane": "bsd",
+      "path": "problems/bsd/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-09.03",
+      "lane": "bsd",
+      "path": "problems/bsd/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-09.04",
+      "lane": "bsd",
+      "path": "problems/bsd/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-10.01",
+      "lane": "bsd",
+      "path": "problems/bsd/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-10.02",
+      "lane": "bsd",
+      "path": "problems/bsd/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-10.03",
+      "lane": "bsd",
+      "path": "problems/bsd/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-10.04",
+      "lane": "bsd",
+      "path": "problems/bsd/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-11.01",
+      "lane": "hodge",
+      "path": "problems/hodge/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-11.02",
+      "lane": "hodge",
+      "path": "problems/hodge/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-11.03",
+      "lane": "hodge",
+      "path": "problems/hodge/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-11.04",
+      "lane": "hodge",
+      "path": "problems/hodge/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-12.01",
+      "lane": "hodge",
+      "path": "problems/hodge/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-12.02",
+      "lane": "hodge",
+      "path": "problems/hodge/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-12.03",
+      "lane": "hodge",
+      "path": "problems/hodge/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-12.04",
+      "lane": "hodge",
+      "path": "problems/hodge/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-13.01",
+      "lane": "yang_mills",
+      "path": "problems/yang_mills/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-13.02",
+      "lane": "yang_mills",
+      "path": "problems/yang_mills/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-13.03",
+      "lane": "yang_mills",
+      "path": "problems/yang_mills/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-13.04",
+      "lane": "yang_mills",
+      "path": "problems/yang_mills/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-14.01",
+      "lane": "yang_mills",
+      "path": "problems/yang_mills/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-14.02",
+      "lane": "yang_mills",
+      "path": "problems/yang_mills/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-14.03",
+      "lane": "yang_mills",
+      "path": "problems/yang_mills/DECOMPOSITION.json"
+    },
+    {
+      "id": "OBL-14.04",
+      "lane": "yang_mills",
+      "path": "problems/yang_mills/DECOMPOSITION.json"
+    }
+  ],
+  "verified_edges": [],
+  "pending": "Recover precise types, dependency edges and compositions; do not assume candidate relevance."
+}
