@@ -1,0 +1,182 @@
+{
+  "source": {
+    "repository": "ShantiDraconis/atk-navier-stokes-public",
+    "commit": "9bc9e9074a9b6d7a786e2cb28a694e5ad1406257",
+    "blob": "f804eb20509dd1ed2fdf34a7aa99c401f595c2e2",
+    "path": "branches/README.md"
+  },
+  "branches": 24,
+  "closed_occurrences": 536,
+  "declaration_occurrences": 657,
+  "records": [
+    {
+      "branch": "chain/219-forward-corrected",
+      "closed_reported": 9,
+      "declarations_reported": 11,
+      "certificate_path": "mvei/branches/M-private/chain_219-forward-corrected/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "cert/L-219-GH311",
+      "closed_reported": 3,
+      "declarations_reported": 3,
+      "certificate_path": "mvei/branches/M-private/cert_L-219-GH311/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "math/low-route",
+      "closed_reported": 2,
+      "declarations_reported": 2,
+      "certificate_path": "mvei/branches/M-private/math_low-route/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/ns-forcing-001",
+      "closed_reported": 187,
+      "declarations_reported": 273,
+      "certificate_path": "mvei/branches/navier-stokes-critical-barrier-audit/atk_ns-forcing-001/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "a2.1-weightedIBP",
+      "closed_reported": 100,
+      "declarations_reported": 100,
+      "certificate_path": "mvei/branches/navier-stokes-critical-barrier-audit/a2.1-weightedIBP/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/kernel-theta-budget-20260928",
+      "closed_reported": 84,
+      "declarations_reported": 85,
+      "certificate_path": "mvei/branches/navier-stokes-critical-barrier-audit/atk_kernel-theta-budget-20260928/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "open-math/ns-final-empty",
+      "closed_reported": 65,
+      "declarations_reported": 74,
+      "certificate_path": "mvei/branches/navier-stokes-critical-barrier-audit/open-math_ns-final-empty/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/axiom-free-targets-20261008",
+      "closed_reported": 15,
+      "declarations_reported": 15,
+      "certificate_path": "mvei/branches/navier-stokes-critical-barrier-audit/atk_axiom-free-targets-20261008/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "attack/ns003-o1-core-v419",
+      "closed_reported": 11,
+      "declarations_reported": 17,
+      "certificate_path": "mvei/branches/navier-stokes-critical-barrier-audit/attack_ns003-o1-core-v419/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "attack/n01-reuse-bulk-tail-20260921",
+      "closed_reported": 10,
+      "declarations_reported": 10,
+      "certificate_path": "mvei/branches/navier-stokes-critical-barrier-audit/attack_n01-reuse-bulk-tail-20260921/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/k1a-xieps-exact-derivative",
+      "closed_reported": 9,
+      "declarations_reported": 12,
+      "certificate_path": "mvei/branches/navier-stokes-critical-barrier-audit/atk_k1a-xieps-exact-derivative/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "audit/g1-beta-multiprover-20260913",
+      "closed_reported": 9,
+      "declarations_reported": 12,
+      "certificate_path": "mvei/branches/navier-stokes-critical-barrier-audit/audit_g1-beta-multiprover-20260913/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/ns-material-inhabitant-interface-20261007",
+      "closed_reported": 9,
+      "declarations_reported": 10,
+      "certificate_path": "mvei/branches/navier-stokes-critical-barrier-audit/atk_ns-material-inhabitant-interface-20261007/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/ns-terminal-parameter-law-20261003",
+      "closed_reported": 5,
+      "declarations_reported": 7,
+      "certificate_path": "mvei/branches/navier-stokes-critical-barrier-audit/atk_ns-terminal-parameter-law-20261003/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/ns-weightedlow-constant-firewall-20261001",
+      "closed_reported": 4,
+      "declarations_reported": 4,
+      "certificate_path": "mvei/branches/navier-stokes-critical-barrier-audit/atk_ns-weightedlow-constant-firewall-20261001/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/ns-direction-coherence-countermodel-20261001",
+      "closed_reported": 3,
+      "declarations_reported": 3,
+      "certificate_path": "mvei/branches/navier-stokes-critical-barrier-audit/atk_ns-direction-coherence-countermodel-20261001/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "copilot/primitive-to-bridge",
+      "closed_reported": 2,
+      "declarations_reported": 4,
+      "certificate_path": "mvei/branches/navier-stokes-critical-barrier-audit/copilot_primitive-to-bridge/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/next-ns-directional-depletion-20260928",
+      "closed_reported": 2,
+      "declarations_reported": 2,
+      "certificate_path": "mvei/branches/navier-stokes-critical-barrier-audit/atk_next-ns-directional-depletion-20260928/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "research/pure-math-final-proof-v1",
+      "closed_reported": 2,
+      "declarations_reported": 2,
+      "certificate_path": "mvei/branches/navier-stokes-critical-barrier-audit/research_pure-math-final-proof-v1/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "copilot/teorema-alvo-hdynamic",
+      "closed_reported": 1,
+      "declarations_reported": 4,
+      "certificate_path": "mvei/branches/navier-stokes-critical-barrier-audit/copilot_teorema-alvo-hdynamic/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "audit/closure-target-tree-v56",
+      "closed_reported": 1,
+      "declarations_reported": 3,
+      "certificate_path": "mvei/branches/navier-stokes-critical-barrier-audit/audit_closure-target-tree-v56/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/falsified-terminal-inhabitants-20260930",
+      "closed_reported": 1,
+      "declarations_reported": 2,
+      "certificate_path": "mvei/branches/navier-stokes-critical-barrier-audit/atk_falsified-terminal-inhabitants-20260930/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/material-unification-v2-20260928",
+      "closed_reported": 1,
+      "declarations_reported": 1,
+      "certificate_path": "mvei/branches/navier-stokes-critical-barrier-audit/atk_material-unification-v2-20260928/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "frozen/ns-conditional-closure-ba79d393",
+      "closed_reported": 1,
+      "declarations_reported": 1,
+      "certificate_path": "mvei/branches/navier-stokes-critical-barrier-audit/frozen_ns-conditional-closure-ba79d393/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    }
+  ],
+  "policy": "Counts overlap across branches. Closed in historical ledger does not mean unconditional terminal proof. Exact declarations and dependencies require extraction and replay."
+}

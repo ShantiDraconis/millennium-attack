@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "scope": "Seven public historical branch ledgers",
+  "stats": {
+    "riemann": {
+      "branches": 26,
+      "closed_occurrences": 650,
+      "declaration_occurrences": 1096
+    },
+    "p_vs_np": {
+      "branches": 80,
+      "closed_occurrences": 4102,
+      "declaration_occurrences": 5070
+    },
+    "navier_stokes": {
+      "branches": 24,
+      "closed_occurrences": 536,
+      "declaration_occurrences": 657
+    },
+    "bsd": {
+      "branches": 19,
+      "closed_occurrences": 484,
+      "declaration_occurrences": 507
+    },
+    "hodge": {
+      "branches": 23,
+      "closed_occurrences": 337,
+      "declaration_occurrences": 350
+    },
+    "yang_mills": {
+      "branches": 13,
+      "closed_occurrences": 407,
+      "declaration_occurrences": 425
+    },
+    "beal": {
+      "branches": 22,
+      "closed_occurrences": 732,
+      "declaration_occurrences": 1098
+    }
+  },
+  "complete": false,
+  "next": "Extract individual certificate declarations and map exact types to leaf statements; deduplicate before certification.",
+  "terminal_promotions": 0
+}

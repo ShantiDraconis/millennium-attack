@@ -1,0 +1,168 @@
+{
+  "source": {
+    "repository": "ShantiDraconis/atk-beal-public",
+    "commit": null,
+    "blob": "89402cffe01166fea91e447c21c1589f3384d2b6",
+    "path": "branches/README.md"
+  },
+  "branches": 22,
+  "closed_occurrences": 732,
+  "declaration_occurrences": 1098,
+  "records": [
+    {
+      "branch": "atk/beal-full-toolchain-20261006",
+      "closed_reported": 304,
+      "declarations_reported": 457,
+      "certificate_path": "mvei/branches/m-core-beal/atk_beal-full-toolchain-20261006/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "work/beal-bilateral-mincut-20261005",
+      "closed_reported": 138,
+      "declarations_reported": 247,
+      "certificate_path": "mvei/branches/m-core-beal/work_beal-bilateral-mincut-20261005/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/beal-two-sided-resolution-20261001",
+      "closed_reported": 106,
+      "declarations_reported": 164,
+      "certificate_path": "mvei/branches/m-core-beal/atk_beal-two-sided-resolution-20261001/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "research/pure-math-final-proof-v1",
+      "closed_reported": 30,
+      "declarations_reported": 34,
+      "certificate_path": "mvei/branches/m-core-beal/research_pure-math-final-proof-v1/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "attack/t31-frey-nodal-arithmetic-20260920",
+      "closed_reported": 29,
+      "declarations_reported": 29,
+      "certificate_path": "mvei/branches/m-core-beal/attack_t31-frey-nodal-arithmetic-20260920/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/beal-parity-to-t59-partition-20261001",
+      "closed_reported": 24,
+      "declarations_reported": 29,
+      "certificate_path": "mvei/branches/m-core-beal/atk_beal-parity-to-t59-partition-20261001/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "attack/t36e2-c4-unit-minimality-20260920",
+      "closed_reported": 19,
+      "declarations_reported": 35,
+      "certificate_path": "mvei/branches/m-core-beal/attack_t36e2-c4-unit-minimality-20260920/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "attack/beal-b01-o1-conductor-bridge-20260926",
+      "closed_reported": 18,
+      "declarations_reported": 19,
+      "certificate_path": "mvei/branches/m-core-beal/attack_beal-b01-o1-conductor-bridge-20260926/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "attack/t61-modern-reduction-port-20260920",
+      "closed_reported": 8,
+      "declarations_reported": 15,
+      "certificate_path": "mvei/branches/m-core-beal/attack_t61-modern-reduction-port-20260920/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "meta/finalproof-frontier-map-v1",
+      "closed_reported": 8,
+      "declarations_reported": 8,
+      "certificate_path": "mvei/branches/m-core-beal/meta_finalproof-frontier-map-v1/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "attack/beal-gcd-endpoint-equivalence-20260927",
+      "closed_reported": 6,
+      "declarations_reported": 8,
+      "certificate_path": "mvei/branches/m-core-beal/attack_beal-gcd-endpoint-equivalence-20260927/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "claim/beal-reuse-green-v1",
+      "closed_reported": 6,
+      "declarations_reported": 7,
+      "certificate_path": "mvei/branches/m-core-beal/claim_beal-reuse-green-v1/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/power-sum-balance-identity-20261008",
+      "closed_reported": 5,
+      "declarations_reported": 10,
+      "certificate_path": "mvei/branches/m-core-beal/atk_power-sum-balance-identity-20261008/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/tristable-eisenstein-research-20261007",
+      "closed_reported": 5,
+      "declarations_reported": 7,
+      "certificate_path": "mvei/branches/m-core-beal/atk_tristable-eisenstein-research-20261007/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "attack/t46-newform-signature-split-20260920",
+      "closed_reported": 5,
+      "declarations_reported": 5,
+      "certificate_path": "mvei/branches/m-core-beal/attack_t46-newform-signature-split-20260920/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "attack/witness-kernel-v1",
+      "closed_reported": 5,
+      "declarations_reported": 5,
+      "certificate_path": "mvei/branches/m-core-beal/attack_witness-kernel-v1/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk-kernel-check",
+      "closed_reported": 4,
+      "declarations_reported": 4,
+      "certificate_path": "mvei/branches/m-core-beal/atk-kernel-check/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/concrete-terminal-law",
+      "closed_reported": 4,
+      "declarations_reported": 4,
+      "certificate_path": "mvei/branches/m-core-beal/atk_concrete-terminal-law/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "k7-BEAL",
+      "closed_reported": 3,
+      "declarations_reported": 3,
+      "certificate_path": "mvei/branches/m-core-beal/k7-BEAL/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "k7-preflight/Beal-OfficialSpec",
+      "closed_reported": 3,
+      "declarations_reported": 3,
+      "certificate_path": "mvei/branches/m-core-beal/k7-preflight_Beal-OfficialSpec/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "attack/post-t36e-conductor-level-20260920",
+      "closed_reported": 1,
+      "declarations_reported": 4,
+      "certificate_path": "mvei/branches/m-core-beal/attack_post-t36e-conductor-level-20260920/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/material-rigid-integration-20261009",
+      "closed_reported": 1,
+      "declarations_reported": 1,
+      "certificate_path": "mvei/branches/m-core-beal/atk_material-rigid-integration-20261009/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    }
+  ],
+  "policy": "Counts overlap across branches. Closed in historical ledger does not mean unconditional terminal proof. Exact declarations and dependencies require extraction and replay."
+}

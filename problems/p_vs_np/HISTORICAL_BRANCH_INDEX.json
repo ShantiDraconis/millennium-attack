@@ -1,0 +1,574 @@
+{
+  "source": {
+    "repository": "ShantiDraconis/atk-p-vs-np-public",
+    "commit": "d9998d98c7af32ba113765c0093a177473114a4c",
+    "blob": "c0c79469833f78c53cfe36dfee870287adf36554",
+    "path": "branches/README.md"
+  },
+  "branches": 80,
+  "closed_occurrences": 4102,
+  "declaration_occurrences": 5070,
+  "records": [
+    {
+      "branch": "atk/p03-closure-repair-20261025",
+      "closed_reported": 1896,
+      "declarations_reported": 2133,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p03-closure-repair-20261025/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p02-a1-completeness-fast-20260925",
+      "closed_reported": 857,
+      "declarations_reported": 927,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p02-a1-completeness-fast-20260925/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p01-post-mincut-advance-20261001",
+      "closed_reported": 169,
+      "declarations_reported": 169,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p01-post-mincut-advance-20261001/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p01-real-neg-macro",
+      "closed_reported": 134,
+      "declarations_reported": 134,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p01-real-neg-macro/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/structural-fixed-point-20261006",
+      "closed_reported": 112,
+      "declarations_reported": 126,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_structural-fixed-point-20261006/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "cert/p012-full-lemma-suite-54b42c0e-run35841388703",
+      "closed_reported": 84,
+      "declarations_reported": 112,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/cert_p012-full-lemma-suite-54b42c0e-run35841388703/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "discovery/pnp-open-math-20261004",
+      "closed_reported": 78,
+      "declarations_reported": 385,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/discovery_pnp-open-math-20261004/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "attack/material-orientation-clean-v2-20260921",
+      "closed_reported": 78,
+      "declarations_reported": 78,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/attack_material-orientation-clean-v2-20260921/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p01-successor-cycle-20261005",
+      "closed_reported": 65,
+      "declarations_reported": 67,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p01-successor-cycle-20261005/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "work/pnp-minimal-sat-search-20261005",
+      "closed_reported": 45,
+      "declarations_reported": 58,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/work_pnp-minimal-sat-search-20261005/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p01-terminal-promotion-candidate-20260930",
+      "closed_reported": 44,
+      "declarations_reported": 116,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p01-terminal-promotion-candidate-20260930/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/next-pnp-finite-clock-explicit-coding-20260928",
+      "closed_reported": 42,
+      "declarations_reported": 43,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_next-pnp-finite-clock-explicit-coding-20260928/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/hardened-final-boundary-20261001",
+      "closed_reported": 36,
+      "declarations_reported": 47,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_hardened-final-boundary-20261001/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p02-only-20261001",
+      "closed_reported": 30,
+      "declarations_reported": 47,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p02-only-20261001/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "work/C12-progress-coverage",
+      "closed_reported": 29,
+      "declarations_reported": 29,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/work_C12-progress-coverage/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "audit/multistate-proof-refutation-v1",
+      "closed_reported": 25,
+      "declarations_reported": 36,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/audit_multistate-proof-refutation-v1/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk-missing-material-types-20260930",
+      "closed_reported": 25,
+      "declarations_reported": 25,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk-missing-material-types-20260930/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p01-exact-rebuild-clean-20260930",
+      "closed_reported": 19,
+      "declarations_reported": 39,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p01-exact-rebuild-clean-20260930/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/pnp-recovery-integration-20261008",
+      "closed_reported": 17,
+      "declarations_reported": 17,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_pnp-recovery-integration-20261008/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p02-g2-counterexample-attack-20261006",
+      "closed_reported": 16,
+      "declarations_reported": 16,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p02-g2-counterexample-attack-20261006/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/next-p01-integrated-machine-20260929",
+      "closed_reported": 15,
+      "declarations_reported": 16,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_next-p01-integrated-machine-20260929/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p02-g2-universal-failure-material-20261005",
+      "closed_reported": 15,
+      "declarations_reported": 15,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p02-g2-universal-failure-material-20261005/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p02-equality-composition-unified",
+      "closed_reported": 15,
+      "declarations_reported": 15,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p02-equality-composition-unified/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "research/pure-math-final-proof-v1",
+      "closed_reported": 14,
+      "declarations_reported": 15,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/research_pure-math-final-proof-v1/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p01-terminal-material-v2",
+      "closed_reported": 13,
+      "declarations_reported": 17,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p01-terminal-material-v2/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p01-exact-runtime-v2-20260930",
+      "closed_reported": 12,
+      "declarations_reported": 19,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p01-exact-runtime-v2-20260930/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/g21-final-integration-clean-20260930",
+      "closed_reported": 12,
+      "declarations_reported": 17,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_g21-final-integration-clean-20260930/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p01-witness-prep-global-44e3327a",
+      "closed_reported": 11,
+      "declarations_reported": 11,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p01-witness-prep-global-44e3327a/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "attack/elyon-v12-failclosed-criticism-20260922",
+      "closed_reported": 11,
+      "declarations_reported": 11,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/attack_elyon-v12-failclosed-criticism-20260922/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p02-bounded-constructive-fix-20260923",
+      "closed_reported": 10,
+      "declarations_reported": 19,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p02-bounded-constructive-fix-20260923/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p02-primitive-semantic-laws-20261001",
+      "closed_reported": 10,
+      "declarations_reported": 16,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p02-primitive-semantic-laws-20261001/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "meta/finalproof-frontier-map-v1",
+      "closed_reported": 10,
+      "declarations_reported": 10,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/meta_finalproof-frontier-map-v1/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/pnp-rigorous-terminal-decomposition-20261001",
+      "closed_reported": 9,
+      "declarations_reported": 14,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_pnp-rigorous-terminal-decomposition-20261001/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p01-source-rewind-global-20260928",
+      "closed_reported": 9,
+      "declarations_reported": 9,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p01-source-rewind-global-20260928/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/g21-same-input-core-close-20260930",
+      "closed_reported": 8,
+      "declarations_reported": 32,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_g21-same-input-core-close-20260930/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "cert/open-math-start-checkpoint-v1",
+      "closed_reported": 7,
+      "declarations_reported": 7,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/cert_open-math-start-checkpoint-v1/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/shared-multistate-signature-20260926",
+      "closed_reported": 7,
+      "declarations_reported": 7,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_shared-multistate-signature-20260926/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "work/C9-two-channel-bridge",
+      "closed_reported": 6,
+      "declarations_reported": 29,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/work_C9-two-channel-bridge/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p01-preserving-reader-20260930",
+      "closed_reported": 6,
+      "declarations_reported": 11,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p01-preserving-reader-20260930/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p01-verifier-decomposition-20261008",
+      "closed_reported": 6,
+      "declarations_reported": 6,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p01-verifier-decomposition-20261008/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p01-raw-closure-unified-20261001",
+      "closed_reported": 5,
+      "declarations_reported": 13,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p01-raw-closure-unified-20261001/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p02-equality-material-atoms-20261005",
+      "closed_reported": 5,
+      "declarations_reported": 7,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p02-equality-material-atoms-20261005/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p01-source-cursor-invariant-20260929",
+      "closed_reported": 5,
+      "declarations_reported": 5,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p01-source-cursor-invariant-20260929/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "audit/p01-post-mincut-materialized-20261001",
+      "closed_reported": 4,
+      "declarations_reported": 8,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/audit_p01-post-mincut-materialized-20261001/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p01-exact-bounded-outcome-20260930",
+      "closed_reported": 4,
+      "declarations_reported": 5,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p01-exact-bounded-outcome-20260930/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p02-lane4-terminal-densify-20261003",
+      "closed_reported": 4,
+      "declarations_reported": 4,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p02-lane4-terminal-densify-20261003/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p02-equality-recover-green-20261005",
+      "closed_reported": 4,
+      "declarations_reported": 4,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p02-equality-recover-green-20261005/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p01-closure-audit-20261013-pnp-reduction",
+      "closed_reported": 4,
+      "declarations_reported": 4,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p01-closure-audit-20261013-pnp-reduction/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p02-after-p01-20261001",
+      "closed_reported": 4,
+      "declarations_reported": 4,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p02-after-p01-20261001/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "brain/ainum-indeterminacy-constant-v1",
+      "closed_reported": 4,
+      "declarations_reported": 4,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/brain_ainum-indeterminacy-constant-v1/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p01-exact-consumption-certificate-20260930",
+      "closed_reported": 3,
+      "declarations_reported": 9,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p01-exact-consumption-certificate-20260930/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p01-seq-runbranches-20260929",
+      "closed_reported": 3,
+      "declarations_reported": 6,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p01-seq-runbranches-20260929/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "attack/final-external-two-gap-attempt-20260922",
+      "closed_reported": 3,
+      "declarations_reported": 3,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/attack_final-external-two-gap-attempt-20260922/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "k7-PNP",
+      "closed_reported": 3,
+      "declarations_reported": 3,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/k7-PNP/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "k7-preflight",
+      "closed_reported": 3,
+      "declarations_reported": 3,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/k7-preflight/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "copilot/worksat-realization-foundations",
+      "closed_reported": 2,
+      "declarations_reported": 22,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/copilot_worksat-realization-foundations/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p01-core-decode-physical-reject-20260930",
+      "closed_reported": 2,
+      "declarations_reported": 9,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p01-core-decode-physical-reject-20260930/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "red/C8-3394f470",
+      "closed_reported": 2,
+      "declarations_reported": 9,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/red_C8-3394f470/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p01-preserving-unary-read-20260930",
+      "closed_reported": 2,
+      "declarations_reported": 6,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p01-preserving-unary-read-20260930/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p02-universal-failure-odd-parity-20261005",
+      "closed_reported": 2,
+      "declarations_reported": 2,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p02-universal-failure-odd-parity-20261005/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/pnp-d3-semantic-selfref-20260926",
+      "closed_reported": 2,
+      "declarations_reported": 2,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_pnp-d3-semantic-selfref-20260926/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/pnp-kleene-sat-bridge-20260926",
+      "closed_reported": 2,
+      "declarations_reported": 2,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_pnp-kleene-sat-bridge-20260926/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "attack/t1d-close-contract-20260922",
+      "closed_reported": 2,
+      "declarations_reported": 2,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/attack_t1d-close-contract-20260922/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/t5-b-clock-failure-20260922",
+      "closed_reported": 2,
+      "declarations_reported": 2,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_t5-b-clock-failure-20260922/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "attack/t5-a2-strength-reduction-20260922",
+      "closed_reported": 2,
+      "declarations_reported": 2,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/attack_t5-a2-strength-reduction-20260922/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "formalize/g21-negative-final-certificate-20260926",
+      "closed_reported": 2,
+      "declarations_reported": 2,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/formalize_g21-negative-final-certificate-20260926/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "attack/g3-model-match-only-20260922",
+      "closed_reported": 2,
+      "declarations_reported": 2,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/attack_g3-model-match-only-20260922/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/pnp-self-theorem-circularity-audit-20260926",
+      "closed_reported": 1,
+      "declarations_reported": 5,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_pnp-self-theorem-circularity-audit-20260926/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p01-raw-mincut-20260930",
+      "closed_reported": 1,
+      "declarations_reported": 4,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p01-raw-mincut-20260930/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/falsified-terminal-inhabitants-20260930",
+      "closed_reported": 1,
+      "declarations_reported": 3,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_falsified-terminal-inhabitants-20260930/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "red/C11-aa8b19a1",
+      "closed_reported": 1,
+      "declarations_reported": 3,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/red_C11-aa8b19a1/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p01-preserving-input-reader-20260930",
+      "closed_reported": 1,
+      "declarations_reported": 2,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p01-preserving-input-reader-20260930/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/composition-holonomy-research-20261007",
+      "closed_reported": 1,
+      "declarations_reported": 2,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_composition-holonomy-research-20261007/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "research/closed-empty-external-20260924",
+      "closed_reported": 1,
+      "declarations_reported": 1,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/research_closed-empty-external-20260924/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/p02-effective-bridge-bidirectional-20261001",
+      "closed_reported": 1,
+      "declarations_reported": 1,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_p02-effective-bridge-bidirectional-20261001/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/meta-formalizer-v1",
+      "closed_reported": 1,
+      "declarations_reported": 1,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_meta-formalizer-v1/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "attack/t1d-construction-close-20260922",
+      "closed_reported": 1,
+      "declarations_reported": 1,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/attack_t1d-construction-close-20260922/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "attack/t5-a3-close-contract-20260922",
+      "closed_reported": 1,
+      "declarations_reported": 1,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/attack_t5-a3-close-contract-20260922/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "cert/final-fail-external-815dfb08-run35722796449",
+      "closed_reported": 1,
+      "declarations_reported": 1,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/cert_final-fail-external-815dfb08-run35722796449/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/first-real-open-math-20261005",
+      "closed_reported": 1,
+      "declarations_reported": 1,
+      "certificate_path": "mvei/branches/m-core-p-vs-np/atk_first-real-open-math-20261005/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    }
+  ],
+  "policy": "Counts overlap across branches. Closed in historical ledger does not mean unconditional terminal proof. Exact declarations and dependencies require extraction and replay."
+}

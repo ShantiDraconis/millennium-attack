@@ -1,0 +1,147 @@
+{
+  "source": {
+    "repository": "ShantiDraconis/atk-bsd-public",
+    "commit": "372009b8d981f7193c07a3ec7a3908fd1a79a13b",
+    "blob": "61b728ef3815686d62741f5bde035477fe6299b2",
+    "path": "branches/README.md"
+  },
+  "branches": 19,
+  "closed_occurrences": 484,
+  "declaration_occurrences": 507,
+  "records": [
+    {
+      "branch": "atk/bsd-local-order-20261006",
+      "closed_reported": 259,
+      "declarations_reported": 259,
+      "certificate_path": "mvei/branches/m-core-bsd/atk_bsd-local-order-20261006/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "attack/bsd-certified-foundation",
+      "closed_reported": 108,
+      "declarations_reported": 115,
+      "certificate_path": "mvei/branches/m-core-bsd/attack_bsd-certified-foundation/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "audit/multistate-proof-refutation-v1",
+      "closed_reported": 27,
+      "declarations_reported": 30,
+      "certificate_path": "mvei/branches/m-core-bsd/audit_multistate-proof-refutation-v1/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/bsd-lowrank-material-bridge-20261007",
+      "closed_reported": 25,
+      "declarations_reported": 25,
+      "certificate_path": "mvei/branches/m-core-bsd/atk_bsd-lowrank-material-bridge-20261007/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/auto-compose-terminal-20260930",
+      "closed_reported": 15,
+      "declarations_reported": 21,
+      "certificate_path": "mvei/branches/m-core-bsd/atk_auto-compose-terminal-20260930/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "h2-archimedean-failclosed",
+      "closed_reported": 14,
+      "declarations_reported": 14,
+      "certificate_path": "mvei/branches/m-core-bsd/h2-archimedean-failclosed/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/next-bsd-concrete-realizable-domain-20260928",
+      "closed_reported": 6,
+      "declarations_reported": 9,
+      "certificate_path": "mvei/branches/m-core-bsd/atk_next-bsd-concrete-realizable-domain-20260928/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "research/pure-math-final-proof-v1",
+      "closed_reported": 6,
+      "declarations_reported": 6,
+      "certificate_path": "mvei/branches/m-core-bsd/research_pure-math-final-proof-v1/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/terminal-parameter-law-20261003",
+      "closed_reported": 4,
+      "declarations_reported": 4,
+      "certificate_path": "mvei/branches/m-core-bsd/atk_terminal-parameter-law-20261003/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/next-bsd-two-descent-finite-quotient-20260929",
+      "closed_reported": 3,
+      "declarations_reported": 3,
+      "certificate_path": "mvei/branches/m-core-bsd/atk_next-bsd-two-descent-finite-quotient-20260929/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "open-math/bsd-gaps-20261004",
+      "closed_reported": 3,
+      "declarations_reported": 3,
+      "certificate_path": "mvei/branches/m-core-bsd/open-math_bsd-gaps-20261004/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "k7-BSD",
+      "closed_reported": 3,
+      "declarations_reported": 3,
+      "certificate_path": "mvei/branches/m-core-bsd/k7-BSD/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "k7-preflight/BSD-OfficialSpec",
+      "closed_reported": 3,
+      "declarations_reported": 3,
+      "certificate_path": "mvei/branches/m-core-bsd/k7-preflight_BSD-OfficialSpec/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/bsd-doubling-descent-20260928",
+      "closed_reported": 2,
+      "declarations_reported": 2,
+      "certificate_path": "mvei/branches/m-core-bsd/atk_bsd-doubling-descent-20260928/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk-kernel-check",
+      "closed_reported": 2,
+      "declarations_reported": 2,
+      "certificate_path": "mvei/branches/m-core-bsd/atk-kernel-check/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/first-real-open-math-bsd-20261005",
+      "closed_reported": 1,
+      "declarations_reported": 5,
+      "certificate_path": "mvei/branches/m-core-bsd/atk_first-real-open-math-bsd-20261005/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk-terminal-forward-20261012",
+      "closed_reported": 1,
+      "declarations_reported": 1,
+      "certificate_path": "mvei/branches/m-core-bsd/atk-terminal-forward-20261012/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "a0-preaudit",
+      "closed_reported": 1,
+      "declarations_reported": 1,
+      "certificate_path": "mvei/branches/m-core-bsd/a0-preaudit/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/material-rigid-integration-20261009",
+      "closed_reported": 1,
+      "declarations_reported": 1,
+      "certificate_path": "mvei/branches/m-core-bsd/atk_material-rigid-integration-20261009/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    }
+  ],
+  "policy": "Counts overlap across branches. Closed in historical ledger does not mean unconditional terminal proof. Exact declarations and dependencies require extraction and replay."
+}

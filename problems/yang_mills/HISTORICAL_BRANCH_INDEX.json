@@ -1,0 +1,105 @@
+{
+  "source": {
+    "repository": "ShantiDraconis/atk-yang-mills-public",
+    "commit": null,
+    "blob": "330b148f851289b5ca1e6d32efaf07193d5afab5",
+    "path": "branches/README.md"
+  },
+  "branches": 13,
+  "closed_occurrences": 407,
+  "declaration_occurrences": 425,
+  "records": [
+    {
+      "branch": "atk/ym-material-promotion-v13-20261007",
+      "closed_reported": 324,
+      "declarations_reported": 324,
+      "certificate_path": "mvei/branches/m-core-yang-mills/atk_ym-material-promotion-v13-20261007/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/delta-habitants-finalize-20260927",
+      "closed_reported": 52,
+      "declarations_reported": 69,
+      "certificate_path": "mvei/branches/m-core-yang-mills/atk_delta-habitants-finalize-20260927/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/proof-inventory-d8a5e95e",
+      "closed_reported": 8,
+      "declarations_reported": 8,
+      "certificate_path": "mvei/branches/m-core-yang-mills/atk_proof-inventory-d8a5e95e/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "audit/multistate-proof-refutation-v1",
+      "closed_reported": 7,
+      "declarations_reported": 8,
+      "certificate_path": "mvei/branches/m-core-yang-mills/audit_multistate-proof-refutation-v1/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/first-real-open-math-20261005",
+      "closed_reported": 3,
+      "declarations_reported": 3,
+      "certificate_path": "mvei/branches/m-core-yang-mills/atk_first-real-open-math-20261005/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "k7-preflight-officialspec",
+      "closed_reported": 3,
+      "declarations_reported": 3,
+      "certificate_path": "mvei/branches/m-core-yang-mills/k7-preflight-officialspec/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/ym-b60-field-bundle-20261001",
+      "closed_reported": 2,
+      "declarations_reported": 2,
+      "certificate_path": "mvei/branches/m-core-yang-mills/atk_ym-b60-field-bundle-20261001/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "attack/B6-k30-concrete-realization-v1",
+      "closed_reported": 2,
+      "declarations_reported": 2,
+      "certificate_path": "mvei/branches/m-core-yang-mills/attack_B6-k30-concrete-realization-v1/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "frozen/inhabitant-arsenal-v1-green-a1a04873",
+      "closed_reported": 2,
+      "declarations_reported": 2,
+      "certificate_path": "mvei/branches/m-core-yang-mills/frozen_inhabitant-arsenal-v1-green-a1a04873/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/b6-ym4-physical-harden",
+      "closed_reported": 1,
+      "declarations_reported": 1,
+      "certificate_path": "mvei/branches/m-core-yang-mills/atk_b6-ym4-physical-harden/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "frozen/first-real-open-math-green-1f0aa029",
+      "closed_reported": 1,
+      "declarations_reported": 1,
+      "certificate_path": "mvei/branches/m-core-yang-mills/frozen_first-real-open-math-green-1f0aa029/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/material-rigid-integration-20261009",
+      "closed_reported": 1,
+      "declarations_reported": 1,
+      "certificate_path": "mvei/branches/m-core-yang-mills/atk_material-rigid-integration-20261009/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "k3-staging",
+      "closed_reported": 1,
+      "declarations_reported": 1,
+      "certificate_path": "mvei/branches/m-core-yang-mills/k3-staging/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    }
+  ],
+  "policy": "Counts overlap across branches. Closed in historical ledger does not mean unconditional terminal proof. Exact declarations and dependencies require extraction and replay."
+}

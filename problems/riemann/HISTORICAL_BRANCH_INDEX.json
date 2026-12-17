@@ -1,0 +1,196 @@
+{
+  "source": {
+    "repository": "ShantiDraconis/atk-riemann-public",
+    "commit": "fe83a2cc3b1106a0f0851c8844ef2e0bf25e29db",
+    "blob": "e0a25f283cfddc7c71948bd564075516b1dfbfb3",
+    "path": "branches/README.md"
+  },
+  "branches": 26,
+  "closed_occurrences": 650,
+  "declaration_occurrences": 1096,
+  "records": [
+    {
+      "branch": "atk/terminal-parameter-law-20261003",
+      "closed_reported": 292,
+      "declarations_reported": 680,
+      "certificate_path": "mvei/branches/m-core-riemann/atk_terminal-parameter-law-20261003/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/rh-rejection-zero-probe-20261006",
+      "closed_reported": 141,
+      "declarations_reported": 166,
+      "certificate_path": "mvei/branches/m-core-riemann/atk_rh-rejection-zero-probe-20261006/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "claude/atk-protocol-setup-wzeajl",
+      "closed_reported": 46,
+      "declarations_reported": 46,
+      "certificate_path": "mvei/branches/m-core-riemann/claude_atk-protocol-setup-wzeajl/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/riemann-li-zeta-v435-20261025",
+      "closed_reported": 39,
+      "declarations_reported": 39,
+      "certificate_path": "mvei/branches/m-core-riemann/atk_riemann-li-zeta-v435-20261025/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/euler-audit-20261016",
+      "closed_reported": 18,
+      "declarations_reported": 24,
+      "certificate_path": "mvei/branches/m-core-riemann/atk_euler-audit-20261016/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/riemann-indeterminate-transform-test-20261011",
+      "closed_reported": 14,
+      "declarations_reported": 14,
+      "certificate_path": "mvei/branches/m-core-riemann/atk_riemann-indeterminate-transform-test-20261011/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "open-math/rh-gap-20261004",
+      "closed_reported": 11,
+      "declarations_reported": 13,
+      "certificate_path": "mvei/branches/m-core-riemann/open-math_rh-gap-20261004/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "attack/r01-quantitative-zero-criterion-20260921",
+      "closed_reported": 11,
+      "declarations_reported": 11,
+      "certificate_path": "mvei/branches/m-core-riemann/attack_r01-quantitative-zero-criterion-20260921/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk-kernel-check",
+      "closed_reported": 9,
+      "declarations_reported": 9,
+      "certificate_path": "mvei/branches/m-core-riemann/atk-kernel-check/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/rh-material-recovery-20261007",
+      "closed_reported": 8,
+      "declarations_reported": 27,
+      "certificate_path": "mvei/branches/m-core-riemann/atk_rh-material-recovery-20261007/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/rh-material-decision-objects-20261001",
+      "closed_reported": 7,
+      "declarations_reported": 7,
+      "certificate_path": "mvei/branches/m-core-riemann/atk_rh-material-decision-objects-20261001/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "audit/multistate-proof-refutation-v1",
+      "closed_reported": 7,
+      "declarations_reported": 7,
+      "certificate_path": "mvei/branches/m-core-riemann/audit_multistate-proof-refutation-v1/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "attack/kfar-weighted-bilinear-decay-20260926",
+      "closed_reported": 6,
+      "declarations_reported": 6,
+      "certificate_path": "mvei/branches/m-core-riemann/attack_kfar-weighted-bilinear-decay-20260926/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/master-rh-gram-repair-20260930",
+      "closed_reported": 6,
+      "declarations_reported": 6,
+      "certificate_path": "mvei/branches/m-core-riemann/atk_master-rh-gram-repair-20260930/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "attack/r2-multistate-sn-gap",
+      "closed_reported": 4,
+      "declarations_reported": 8,
+      "certificate_path": "mvei/branches/m-core-riemann/attack_r2-multistate-sn-gap/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/rh-two-sided-resolution-20261001",
+      "closed_reported": 4,
+      "declarations_reported": 6,
+      "certificate_path": "mvei/branches/m-core-riemann/atk_rh-two-sided-resolution-20261001/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/rh-tristate-material-hardening-20261001",
+      "closed_reported": 4,
+      "declarations_reported": 4,
+      "certificate_path": "mvei/branches/m-core-riemann/atk_rh-tristate-material-hardening-20261001/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "audit/r0-4-chi-memlp",
+      "closed_reported": 4,
+      "declarations_reported": 4,
+      "certificate_path": "mvei/branches/m-core-riemann/audit_r0-4-chi-memlp/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "attack/rh-multistate-sn-gap-20260926",
+      "closed_reported": 4,
+      "declarations_reported": 4,
+      "certificate_path": "mvei/branches/m-core-riemann/attack_rh-multistate-sn-gap-20260926/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "attack/typed-final-endpoint-v1",
+      "closed_reported": 4,
+      "declarations_reported": 4,
+      "certificate_path": "mvei/branches/m-core-riemann/attack_typed-final-endpoint-v1/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "k7-preflight/RH-OfficialSpec",
+      "closed_reported": 3,
+      "declarations_reported": 3,
+      "certificate_path": "mvei/branches/m-core-riemann/k7-preflight_RH-OfficialSpec/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/rh-log-majorant-split-20261001",
+      "closed_reported": 2,
+      "declarations_reported": 2,
+      "certificate_path": "mvei/branches/m-core-riemann/atk_rh-log-majorant-split-20261001/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "research/nb-zero-limit-frontier",
+      "closed_reported": 2,
+      "declarations_reported": 2,
+      "certificate_path": "mvei/branches/m-core-riemann/research_nb-zero-limit-frontier/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/rh-multistate-decay-hardening-20261001",
+      "closed_reported": 2,
+      "declarations_reported": 2,
+      "certificate_path": "mvei/branches/m-core-riemann/atk_rh-multistate-decay-hardening-20261001/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "research/pure-math-final-proof-v1",
+      "closed_reported": 1,
+      "declarations_reported": 1,
+      "certificate_path": "mvei/branches/m-core-riemann/research_pure-math-final-proof-v1/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    },
+    {
+      "branch": "atk/cert-repair-rh-b8077235",
+      "closed_reported": 1,
+      "declarations_reported": 1,
+      "certificate_path": "mvei/branches/m-core-riemann/atk_cert-repair-rh-b8077235/certificate.json",
+      "status": "HISTORICAL_LEDGER_NOT_REPLAYED"
+    }
+  ],
+  "policy": "Counts overlap across branches. Closed in historical ledger does not mean unconditional terminal proof. Exact declarations and dependencies require extraction and replay."
+}
