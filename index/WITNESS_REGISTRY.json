@@ -16,6 +16,12 @@
         "historical_candidate_records_verified": 5,
         "terminal_verified": false,
         "details": "index/TERMINAL_WITNESS_AUDIT_20261220.json"
+      },
+      "kernel_replay": {
+        "status": "PASS_CONDITIONAL_AND_AUXILIARY_DECLARATIONS",
+        "candidate_count": 5,
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "terminal_verified": false
       }
     },
     {
@@ -136,5 +142,17 @@
     "candidate_records_verified": 34,
     "terminal_witnesses_verified": 0,
     "kernel_replay": "NOT_RUN"
+  },
+  "kernel_replay": {
+    "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+    "certificate_id": "TW-LEAN419-REPLAY-20261220",
+    "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+    "project_build": "PASS",
+    "project_declarations": 39,
+    "historical_candidates_replayed": 5,
+    "total_selected_declarations": 44,
+    "terminal_witnesses_verified": 0,
+    "final_root": "NOT_VERIFIED",
+    "toolchain": "leanprover/lean4:v4.19.0"
   }
 }

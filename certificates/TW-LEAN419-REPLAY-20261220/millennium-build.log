@@ -1,0 +1,88 @@
+ℹ [169/230] Built MillenniumAttack.DecompositionCheck
+info: ././././MillenniumAttack/DecompositionCheck.lean:7:0: 'MillenniumAttack.close' does not depend on any axioms
+info: ././././MillenniumAttack/DecompositionCheck.lean:8:0: 'MillenniumAttack.transport' does not depend on any axioms
+ℹ [6655/6661] Built MCore.ClosureCalculus
+info: ././.lake/packages/m-core/./lean/MCore/ClosureCalculus.lean:63:0: 'MCore.ClosureCalculus.align_iff_fail_image' does not depend on any axioms
+info: ././.lake/packages/m-core/./lean/MCore/ClosureCalculus.lean:64:0: 'MCore.ClosureCalculus.cover_iff_failure_to_alignment' does not depend on any axioms
+info: ././.lake/packages/m-core/./lean/MCore/ClosureCalculus.lean:65:0: 'MCore.ClosureCalculus.empty_input_fuel' does not depend on any axioms
+info: ././.lake/packages/m-core/./lean/MCore/ClosureCalculus.lean:66:0: 'MCore.ClosureCalculus.counter_semantics' depends on axioms: [propext, Quot.sound]
+info: ././.lake/packages/m-core/./lean/MCore/ClosureCalculus.lean:67:0: 'MCore.ClosureCalculus.counter_no_cover' depends on axioms: [propext, Quot.sound]
+ℹ [6656/6661] Built MCore.PrimitiveReduction
+info: ././.lake/packages/m-core/./lean/MCore/PrimitiveReduction.lean:28:0: 'MCore.PrimitiveReduction.prime_dvd_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././.lake/packages/m-core/./lean/MCore/PrimitiveReduction.lean:29:0: 'MCore.PrimitiveReduction.signature_transport' depends on axioms: [propext]
+info: ././.lake/packages/m-core/./lean/MCore/PrimitiveReduction.lean:30:0: 'MCore.PrimitiveReduction.no_common_prime_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6657/6661] Built MCore.AnalyticReductions
+warning: ././.lake/packages/m-core/./lean/MCore/AnalyticReductions.lean:9:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././.lake/packages/m-core/./lean/MCore/AnalyticReductions.lean:36:0: 'MCore.AnalyticReductions.gram_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././.lake/packages/m-core/./lean/MCore/AnalyticReductions.lean:37:0: 'MCore.AnalyticReductions.gram_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././.lake/packages/m-core/./lean/MCore/AnalyticReductions.lean:38:0: 'MCore.AnalyticReductions.signed_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././.lake/packages/m-core/./lean/MCore/AnalyticReductions.lean:39:0: 'MCore.AnalyticReductions.failure_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././.lake/packages/m-core/./lean/MCore/AnalyticReductions.lean:40:0: 'MCore.AnalyticReductions.rank_two_sided' does not depend on any axioms
+⚠ [6658/6661] Built MCore.RiemannIsolation
+info: ././.lake/packages/m-core/./lean/MCore/RiemannIsolation.lean:31:0: 'MCore.RiemannIsolation.isolation_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././.lake/packages/m-core/./lean/MCore/RiemannIsolation.lean:32:0: 'MCore.RiemannIsolation.later_generator_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././.lake/packages/m-core/./lean/MCore/RiemannIsolation.lean:55:0: 'MCore.RiemannIsolation.isolated_fract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././.lake/packages/m-core/./lean/MCore/RiemannIsolation.lean:56:0: 'MCore.RiemannIsolation.later_fract' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: ././.lake/packages/m-core/./lean/MCore/RiemannIsolation.lean:70:19: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: ././.lake/packages/m-core/./lean/MCore/RiemannIsolation.lean:77:0: 'MCore.RiemannIsolation.triangular_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././.lake/packages/m-core/./lean/MCore/RiemannIsolation.lean:89:0: 'MCore.RiemannIsolation.triangular_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././.lake/packages/m-core/./lean/MCore/RiemannIsolation.lean:116:0: 'MCore.RiemannIsolation.triangular_all_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././.lake/packages/m-core/./lean/MCore/RiemannIsolation.lean:147:0: 'MCore.RiemannIsolation.endpoint_valid_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././.lake/packages/m-core/./lean/MCore/RiemannIsolation.lean:148:0: 'MCore.RiemannIsolation.endpoint_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././.lake/packages/m-core/./lean/MCore/RiemannIsolation.lean:149:0: 'MCore.RiemannIsolation.endpoint_not_automatically_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././.lake/packages/m-core/./lean/MCore/RiemannIsolation.lean:150:0: 'MCore.RiemannIsolation.endpoint_discrete_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././.lake/packages/m-core/./lean/MCore/RiemannIsolation.lean:200:0: 'MCore.RiemannIsolation.positive_requires_proof' does not depend on any axioms
+info: ././.lake/packages/m-core/./lean/MCore/RiemannIsolation.lean:201:0: 'MCore.RiemannIsolation.negative_requires_refutation' does not depend on any axioms
+info: ././.lake/packages/m-core/./lean/MCore/RiemannIsolation.lean:202:0: 'MCore.RiemannIsolation.unknown_does_not_assert' does not depend on any axioms
+info: ././.lake/packages/m-core/./lean/MCore/RiemannIsolation.lean:203:0: 'MCore.RiemannIsolation.finite_limit_distinct' does not depend on any axioms
+info: ././.lake/packages/m-core/./lean/MCore/RiemannIsolation.lean:204:0: 'MCore.RiemannIsolation.division_points_distinct' does not depend on any axioms
+info: ././.lake/packages/m-core/./lean/MCore/RiemannIsolation.lean:205:0: 'MCore.RiemannIsolation.all_points_close' does not depend on any axioms
+info: ././.lake/packages/m-core/./lean/MCore/RiemannIsolation.lean:256:0: 'MCore.RiemannIsolation.EpistemicValue.neg_involutive' does not depend on any axioms
+info: ././.lake/packages/m-core/./lean/MCore/RiemannIsolation.lean:257:0: 'MCore.RiemannIsolation.EpistemicValue.de_morgan' does not depend on any axioms
+info: ././.lake/packages/m-core/./lean/MCore/RiemannIsolation.lean:258:0: 'MCore.RiemannIsolation.EpistemicValue.conj_assoc' does not depend on any axioms
+info: ././.lake/packages/m-core/./lean/MCore/RiemannIsolation.lean:259:0: 'MCore.RiemannIsolation.EpistemicValue.disj_assoc' does not depend on any axioms
+info: ././.lake/packages/m-core/./lean/MCore/RiemannIsolation.lean:260:0: 'MCore.RiemannIsolation.finite_zero_implies_limit_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6659/6661] Built MillenniumAttack.Reuse
+info: ././././MillenniumAttack/Reuse.lean:5:0: MCore.RiemannIsolation.triangular_all_zero {N : ℕ} (v : Fin N → ℝ) (a r : Fin N → Fin N → ℝ)
+  (hdiag : ∀ (m : Fin N), r m m = a m m - 1) (hlater : ∀ (m k : Fin N), m < k → r m k = a m k)
+  (ha : ∀ (m : Fin N), ∑ k, v k * a m k = 0) (hr : ∀ (m : Fin N), ∑ k, v k * r m k = 0) (m : Fin N) : v m = 0
+info: ././././MillenniumAttack/Reuse.lean:6:0: 'MCore.RiemannIsolation.triangular_all_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././MillenniumAttack/Reuse.lean:7:0: MCore.AnalyticReductions.gram_completion (g b c : ℝ) (hg : g ≠ 0) :
+  1 - 2 * b * c + g * c ^ 2 = 1 - b ^ 2 / g + g * (c - b / g) ^ 2
+info: ././././MillenniumAttack/Reuse.lean:8:0: 'MCore.AnalyticReductions.gram_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././MillenniumAttack/Reuse.lean:9:0: MCore.AnalyticReductions.gram_lower (g b c : ℝ) (hg : 0 < g) : 1 - b ^ 2 / g ≤ 1 - 2 * b * c + g * c ^ 2
+info: ././././MillenniumAttack/Reuse.lean:10:0: 'MCore.AnalyticReductions.gram_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././MillenniumAttack/Reuse.lean:11:0: MCore.PrimitiveReduction.prime_dvd_third {p a b c x y z : ℕ} (hp : Nat.Prime p) (ha : p ∣ a) (hb : p ∣ b) (hx : x ≠ 0)
+  (hy : y ≠ 0) (he : a ^ x + b ^ y = c ^ z) : p ∣ c
+info: ././././MillenniumAttack/Reuse.lean:12:0: 'MCore.PrimitiveReduction.prime_dvd_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././MillenniumAttack/Reuse.lean:13:0: MCore.PrimitiveReduction.signature_transport {a b c x y z d e f r s t : ℕ} (hx : x = r * d) (hy : y = s * e)
+  (hz : z = t * f) (h : a ^ x + b ^ y = c ^ z) : (a ^ r) ^ d + (b ^ s) ^ e = (c ^ t) ^ f
+info: ././././MillenniumAttack/Reuse.lean:14:0: 'MCore.PrimitiveReduction.signature_transport' depends on axioms: [propext]
+info: ././././MillenniumAttack/Reuse.lean:15:0: MCore.PrimitiveReduction.no_common_prime_pair {p a b c x y z : ℕ} (hp : Nat.Prime p) (hx : x ≠ 0) (hy : y ≠ 0)
+  (he : a ^ x + b ^ y = c ^ z) (hprim : ¬(p ∣ a ∧ p ∣ b ∧ p ∣ c)) : ¬(p ∣ a ∧ p ∣ b)
+info: ././././MillenniumAttack/Reuse.lean:16:0: 'MCore.PrimitiveReduction.no_common_prime_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././MillenniumAttack/Reuse.lean:17:0: MCore.AnalyticReductions.signed_gain {y z s nu delta R : ℝ} (h : s ≤ (1 - delta) * nu * z + R * y) :
+  2 * s - 2 * nu * z + 2 * delta * nu * z ≤ 2 * R * y
+info: ././././MillenniumAttack/Reuse.lean:18:0: 'MCore.AnalyticReductions.signed_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././MillenniumAttack/Reuse.lean:19:0: MCore.ClosureCalculus.cover_iff_failure_to_alignment.{u_1} {α : Type u_1} (A S : α → Bool) (r : α → α)
+  (h : ∀ (x : α), S (r x) = !A x) :
+  MCore.ClosureCalculus.Cover A S r ↔ (∃ y, MCore.ClosureCalculus.Fails A S y) → ∃ x, MCore.ClosureCalculus.Aligns A r x
+info: ././././MillenniumAttack/Reuse.lean:20:0: 'MCore.ClosureCalculus.cover_iff_failure_to_alignment' does not depend on any axioms
+info: ././././MillenniumAttack/Reuse.lean:21:0: MCore.ClosureCalculus.counter_no_cover :
+  ¬MCore.ClosureCalculus.Cover MCore.ClosureCalculus.counterA MCore.ClosureCalculus.counterS
+      MCore.ClosureCalculus.counterR
+info: ././././MillenniumAttack/Reuse.lean:22:0: 'MCore.ClosureCalculus.counter_no_cover' depends on axioms: [propext, Quot.sound]
+info: ././././MillenniumAttack/Reuse.lean:23:0: MCore.AnalyticReductions.failure_partition.{u_1} {α : Type u_1} (F I : α → Prop) :
+  (∃ x, F x) ↔ (∃ x, F x ∧ I x) ∨ ∃ x, F x ∧ ¬I x
+info: ././././MillenniumAttack/Reuse.lean:24:0: 'MCore.AnalyticReductions.failure_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././MillenniumAttack/Reuse.lean:25:0: MCore.AnalyticReductions.rank_two_sided (a b : ℕ) (h₁ : a ≤ b) (h₂ : b ≤ a) : a = b
+info: ././././MillenniumAttack/Reuse.lean:26:0: 'MCore.AnalyticReductions.rank_two_sided' does not depend on any axioms
+info: ././././MillenniumAttack/Reuse.lean:27:0: MCore.ClosureCalculus.transport {P Q : Prop} (h : P ↔ Q) (p : P) : Q
+info: ././././MillenniumAttack/Reuse.lean:28:0: 'MCore.ClosureCalculus.transport' does not depend on any axioms
+info: ././././MillenniumAttack/Reuse.lean:29:0: MCore.ClosureCalculus.witness.{u_1} {α : Type u_1} {P : α → Prop} (x : α) (h : P x) : ∃ y, P y
+info: ././././MillenniumAttack/Reuse.lean:30:0: 'MCore.ClosureCalculus.witness' does not depend on any axioms
+✔ [6660/6661] Built MillenniumAttack
+Build completed successfully.
+LAKE_BUILD_EXIT=0

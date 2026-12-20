@@ -1,0 +1,109 @@
+REPLAY_MODULE MCore.RH.NB.HilbertData
+
+REPLAY_MODULE MCore.RH.NB.FiniteSpan
+
+REPLAY_MODULE MCore.RH.NB.Projection
+
+REPLAY_MODULE MCore.RH.NB.Distance
+
+REPLAY_MODULE MCore.RH.NB.Nesting
+
+REPLAY_MODULE MCore.RH.NB.Antitone
+
+REPLAY_MODULE MCore.RH.NB.Limit
+
+REPLAY_MODULE MCore.RH.NB.ZeroLimitFrontier
+
+REPLAY_MODULE MCore.RH.NB.FinalExternal
+
+REPLAY_MODULE MCore.RH.NB.QuantitativeUpperBound
+'MCore.RH.NB.NBHilbertData.DNToZero_of_vanishingUpperBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MCore.RH.NB.NBHilbertData.DNLimit_eq_zero_of_vanishingUpperBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+REPLAY_MODULE MCore.RH.NB.CoefficientRealization
+<replay-workspace>/riemann-historical/lean/MCore/RH/NB/CoefficientRealization.lean:34:4: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'MCore.RH.NB.NBHilbertData.coefficientApproximantAt_mem_V' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MCore.RH.NB.NBHilbertData.exists_coefficients_of_mem_V' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MCore.RH.NB.NBHilbertData.dN_le_coefficient_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MCore.RH.NB.NBHilbertData.exists_optimal_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MCore.RH.NB.NBHilbertData.exists_optimal_coefficients_DN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MCore.RH.NB.NBHilbertData.DN_le_coefficient_error_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+REPLAY_MODULE MCore.RH.NB.CoefficientEndpoint
+'MCore.RH.NB.NBHilbertData.finiteSpanApproximatesChi_iff_exists_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MCore.RH.NB.NBHilbertData.DNLimit_eq_zero_iff_exists_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MCore.RH.NB.NBHilbertData.DNToZero_iff_exists_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+REPLAY_MODULE MCore.RH.NB.GramNormalEquations
+'MCore.RH.NB.NBHilbertData.exists_optimal_coefficients_normal_equations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MCore.RH.NB.NBHilbertData.exists_optimal_coefficients_DN_normal_equations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+REPLAY_MODULE MCore.RH.NB.GramEnergy
+'MCore.RH.NB.NBHilbertData.coefficient_error_sq_eq_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MCore.RH.NB.NBHilbertData.coefficientEnergy_of_normal_equations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MCore.RH.NB.NBHilbertData.exists_optimal_coefficients_reduced_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+REPLAY_MODULE MCore.RH.NB.GramEndpoint
+'MCore.RH.NB.NBHilbertData.DNLimit_eq_zero_iff_normal_equation_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+REPLAY_MODULE MCore.RH.NB.ExactFinalProducer
+'MCore.RH.NB.Final.finalExternal_of_normal_equation_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MCore.RH.NB.Final.finalExternal_of_vanishingUpperBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MCore.RH.NB.Final.finalRoot_of_vanishingUpperBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+REPLAY_MODULE MCore.RH.NB.LogMajorantFinalProducer
+'MCore.RH.NB.Final.logMajorant_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MCore.RH.NB.Final.vanishingUpperBound_of_logMajorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MCore.RH.NB.Final.FINAL_ROOT_of_logMajorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+REPLAY_MODULE MCore.RH.NB.Total
+
+REPLAY_MODULE MCore.RH.R0.Normalization
+
+REPLAY_MODULE MCore.RH.R0.AmbientCarrier
+
+REPLAY_MODULE MCore.RH.R0.ConcreteDomain
+
+REPLAY_MODULE MCore.RH.R0.ChiL2
+
+REPLAY_MODULE MCore.RH.R0.ChiMemLp
+
+REPLAY_MODULE MCore.RH.R0.RhoConcrete
+
+REPLAY_MODULE MCore.RH.R0.ChiNorm
+'MCore.RH.R0.chiLpConcrete_eq_indicatorConstLp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MCore.RH.R0.concreteNBData_chi_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+REPLAY_MODULE MCore.RH.R0.ConcreteGramEndpoint
+'MCore.RH.R0.concrete_DNLimit_eq_zero_iff_gram_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+REPLAY_MODULE MCore.RH.R0.ConcreteFinalProducer
+'MCore.RH.R0.concreteCoefficientResidual_to_FinalExternal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MCore.RH.R0.concreteCoefficientResidual_to_FINAL_ROOT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MCore.RH.R0.concreteGramResidual_to_FINAL_ROOT' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'MCore.RH.NB.Final.FINAL_ROOT_of_logMajorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MCore.RH.NB.Final.finalExternal_of_normal_equation_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MCore.RH.NB.Final.finalExternal_of_vanishingUpperBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MCore.RH.NB.Final.logMajorant_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MCore.RH.R0.concreteCoefficientResidual_to_FINAL_ROOT' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RH_REPLAY_PASS 5 CANDIDATES; NOT A TERMINAL RH CERTIFICATE
+RH_REPLAY_EXIT=0

@@ -816,10 +816,914 @@
       "status": "HISTORICAL_AUDIT_REPORTED",
       "replay": "PENDING",
       "terminal": false
+    },
+    {
+      "declaration": "MillenniumAttack.close",
+      "source_repository": "ShantiDraconis/millennium-attack",
+      "source_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+      "source_path": "MillenniumAttack/DecompositionCheck.lean",
+      "source_sha256": "c1b9e8b5ab548198f407455fa562d8dcb65da44730d26467a376ba7259469059",
+      "source_blob": "b152efe33ec93db229cb5415ad4944a0a7d7fb92",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MillenniumAttack.transport",
+      "source_repository": "ShantiDraconis/millennium-attack",
+      "source_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+      "source_path": "MillenniumAttack/DecompositionCheck.lean",
+      "source_sha256": "c1b9e8b5ab548198f407455fa562d8dcb65da44730d26467a376ba7259469059",
+      "source_blob": "b152efe33ec93db229cb5415ad4944a0a7d7fb92",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.ClosureCalculus.align_iff_fail_image",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/ClosureCalculus.lean",
+      "source_sha256": "367e3ded357cbc55942d8025ab81bc9bbbde58bf25999b3e91986764894c238f",
+      "source_blob": "ff02996f6385dfc60fdbbf4f54e8e90854c42e68",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.ClosureCalculus.cover_iff_failure_to_alignment",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/ClosureCalculus.lean",
+      "source_sha256": "367e3ded357cbc55942d8025ab81bc9bbbde58bf25999b3e91986764894c238f",
+      "source_blob": "ff02996f6385dfc60fdbbf4f54e8e90854c42e68",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.ClosureCalculus.empty_input_fuel",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/ClosureCalculus.lean",
+      "source_sha256": "367e3ded357cbc55942d8025ab81bc9bbbde58bf25999b3e91986764894c238f",
+      "source_blob": "ff02996f6385dfc60fdbbf4f54e8e90854c42e68",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.ClosureCalculus.counter_semantics",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/ClosureCalculus.lean",
+      "source_sha256": "367e3ded357cbc55942d8025ab81bc9bbbde58bf25999b3e91986764894c238f",
+      "source_blob": "ff02996f6385dfc60fdbbf4f54e8e90854c42e68",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.ClosureCalculus.counter_no_cover",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/ClosureCalculus.lean",
+      "source_sha256": "367e3ded357cbc55942d8025ab81bc9bbbde58bf25999b3e91986764894c238f",
+      "source_blob": "ff02996f6385dfc60fdbbf4f54e8e90854c42e68",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.PrimitiveReduction.prime_dvd_third",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/PrimitiveReduction.lean",
+      "source_sha256": "fc2555887f2c6778016b61592b3da7167815539cc33e1de48a334ec2ca338a74",
+      "source_blob": "54ef435c371d3d5a619ded87dfb732777aedc348",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.PrimitiveReduction.signature_transport",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/PrimitiveReduction.lean",
+      "source_sha256": "fc2555887f2c6778016b61592b3da7167815539cc33e1de48a334ec2ca338a74",
+      "source_blob": "54ef435c371d3d5a619ded87dfb732777aedc348",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [
+        "propext"
+      ],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.PrimitiveReduction.no_common_prime_pair",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/PrimitiveReduction.lean",
+      "source_sha256": "fc2555887f2c6778016b61592b3da7167815539cc33e1de48a334ec2ca338a74",
+      "source_blob": "54ef435c371d3d5a619ded87dfb732777aedc348",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.AnalyticReductions.gram_completion",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/AnalyticReductions.lean",
+      "source_sha256": "71e457ff37e66cb845fa5ffa0b187fad60a73c425ce21c69b87444b8a2299629",
+      "source_blob": "93517402c6deeae8e592d9c162acb10797e811c6",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.AnalyticReductions.gram_lower",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/AnalyticReductions.lean",
+      "source_sha256": "71e457ff37e66cb845fa5ffa0b187fad60a73c425ce21c69b87444b8a2299629",
+      "source_blob": "93517402c6deeae8e592d9c162acb10797e811c6",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.AnalyticReductions.signed_gain",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/AnalyticReductions.lean",
+      "source_sha256": "71e457ff37e66cb845fa5ffa0b187fad60a73c425ce21c69b87444b8a2299629",
+      "source_blob": "93517402c6deeae8e592d9c162acb10797e811c6",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.AnalyticReductions.failure_partition",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/AnalyticReductions.lean",
+      "source_sha256": "71e457ff37e66cb845fa5ffa0b187fad60a73c425ce21c69b87444b8a2299629",
+      "source_blob": "93517402c6deeae8e592d9c162acb10797e811c6",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.AnalyticReductions.rank_two_sided",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/AnalyticReductions.lean",
+      "source_sha256": "71e457ff37e66cb845fa5ffa0b187fad60a73c425ce21c69b87444b8a2299629",
+      "source_blob": "93517402c6deeae8e592d9c162acb10797e811c6",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.RiemannIsolation.isolation_bounds",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/RiemannIsolation.lean",
+      "source_sha256": "b71ae9099e6eacdda8a63733040ae05cd68ee629188d01e66f3babbada4b2af2",
+      "source_blob": "aee053e996811ce31197b8d259cf32d4e49f8972",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.RiemannIsolation.later_generator_bound",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/RiemannIsolation.lean",
+      "source_sha256": "b71ae9099e6eacdda8a63733040ae05cd68ee629188d01e66f3babbada4b2af2",
+      "source_blob": "aee053e996811ce31197b8d259cf32d4e49f8972",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.RiemannIsolation.isolated_fract",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/RiemannIsolation.lean",
+      "source_sha256": "b71ae9099e6eacdda8a63733040ae05cd68ee629188d01e66f3babbada4b2af2",
+      "source_blob": "aee053e996811ce31197b8d259cf32d4e49f8972",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.RiemannIsolation.later_fract",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/RiemannIsolation.lean",
+      "source_sha256": "b71ae9099e6eacdda8a63733040ae05cd68ee629188d01e66f3babbada4b2af2",
+      "source_blob": "aee053e996811ce31197b8d259cf32d4e49f8972",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.RiemannIsolation.triangular_sum",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/RiemannIsolation.lean",
+      "source_sha256": "b71ae9099e6eacdda8a63733040ae05cd68ee629188d01e66f3babbada4b2af2",
+      "source_blob": "aee053e996811ce31197b8d259cf32d4e49f8972",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.RiemannIsolation.triangular_zero",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/RiemannIsolation.lean",
+      "source_sha256": "b71ae9099e6eacdda8a63733040ae05cd68ee629188d01e66f3babbada4b2af2",
+      "source_blob": "aee053e996811ce31197b8d259cf32d4e49f8972",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.RiemannIsolation.triangular_all_zero",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/RiemannIsolation.lean",
+      "source_sha256": "b71ae9099e6eacdda8a63733040ae05cd68ee629188d01e66f3babbada4b2af2",
+      "source_blob": "aee053e996811ce31197b8d259cf32d4e49f8972",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.RiemannIsolation.endpoint_valid_iff",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/RiemannIsolation.lean",
+      "source_sha256": "b71ae9099e6eacdda8a63733040ae05cd68ee629188d01e66f3babbada4b2af2",
+      "source_blob": "aee053e996811ce31197b8d259cf32d4e49f8972",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.RiemannIsolation.endpoint_exists",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/RiemannIsolation.lean",
+      "source_sha256": "b71ae9099e6eacdda8a63733040ae05cd68ee629188d01e66f3babbada4b2af2",
+      "source_blob": "aee053e996811ce31197b8d259cf32d4e49f8972",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.RiemannIsolation.endpoint_not_automatically_valid",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/RiemannIsolation.lean",
+      "source_sha256": "b71ae9099e6eacdda8a63733040ae05cd68ee629188d01e66f3babbada4b2af2",
+      "source_blob": "aee053e996811ce31197b8d259cf32d4e49f8972",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.RiemannIsolation.endpoint_discrete_close",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/RiemannIsolation.lean",
+      "source_sha256": "b71ae9099e6eacdda8a63733040ae05cd68ee629188d01e66f3babbada4b2af2",
+      "source_blob": "aee053e996811ce31197b8d259cf32d4e49f8972",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.RiemannIsolation.positive_requires_proof",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/RiemannIsolation.lean",
+      "source_sha256": "b71ae9099e6eacdda8a63733040ae05cd68ee629188d01e66f3babbada4b2af2",
+      "source_blob": "aee053e996811ce31197b8d259cf32d4e49f8972",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.RiemannIsolation.negative_requires_refutation",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/RiemannIsolation.lean",
+      "source_sha256": "b71ae9099e6eacdda8a63733040ae05cd68ee629188d01e66f3babbada4b2af2",
+      "source_blob": "aee053e996811ce31197b8d259cf32d4e49f8972",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.RiemannIsolation.unknown_does_not_assert",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/RiemannIsolation.lean",
+      "source_sha256": "b71ae9099e6eacdda8a63733040ae05cd68ee629188d01e66f3babbada4b2af2",
+      "source_blob": "aee053e996811ce31197b8d259cf32d4e49f8972",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.RiemannIsolation.finite_limit_distinct",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/RiemannIsolation.lean",
+      "source_sha256": "b71ae9099e6eacdda8a63733040ae05cd68ee629188d01e66f3babbada4b2af2",
+      "source_blob": "aee053e996811ce31197b8d259cf32d4e49f8972",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.RiemannIsolation.division_points_distinct",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/RiemannIsolation.lean",
+      "source_sha256": "b71ae9099e6eacdda8a63733040ae05cd68ee629188d01e66f3babbada4b2af2",
+      "source_blob": "aee053e996811ce31197b8d259cf32d4e49f8972",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.RiemannIsolation.all_points_close",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/RiemannIsolation.lean",
+      "source_sha256": "b71ae9099e6eacdda8a63733040ae05cd68ee629188d01e66f3babbada4b2af2",
+      "source_blob": "aee053e996811ce31197b8d259cf32d4e49f8972",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.RiemannIsolation.EpistemicValue.neg_involutive",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/RiemannIsolation.lean",
+      "source_sha256": "b71ae9099e6eacdda8a63733040ae05cd68ee629188d01e66f3babbada4b2af2",
+      "source_blob": "aee053e996811ce31197b8d259cf32d4e49f8972",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.RiemannIsolation.EpistemicValue.de_morgan",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/RiemannIsolation.lean",
+      "source_sha256": "b71ae9099e6eacdda8a63733040ae05cd68ee629188d01e66f3babbada4b2af2",
+      "source_blob": "aee053e996811ce31197b8d259cf32d4e49f8972",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.RiemannIsolation.EpistemicValue.conj_assoc",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/RiemannIsolation.lean",
+      "source_sha256": "b71ae9099e6eacdda8a63733040ae05cd68ee629188d01e66f3babbada4b2af2",
+      "source_blob": "aee053e996811ce31197b8d259cf32d4e49f8972",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.RiemannIsolation.EpistemicValue.disj_assoc",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/RiemannIsolation.lean",
+      "source_sha256": "b71ae9099e6eacdda8a63733040ae05cd68ee629188d01e66f3babbada4b2af2",
+      "source_blob": "aee053e996811ce31197b8d259cf32d4e49f8972",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.RiemannIsolation.finite_zero_implies_limit_zero",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/RiemannIsolation.lean",
+      "source_sha256": "b71ae9099e6eacdda8a63733040ae05cd68ee629188d01e66f3babbada4b2af2",
+      "source_blob": "aee053e996811ce31197b8d259cf32d4e49f8972",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.ClosureCalculus.transport",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/ClosureCalculus.lean",
+      "source_sha256": "367e3ded357cbc55942d8025ab81bc9bbbde58bf25999b3e91986764894c238f",
+      "source_blob": "ff02996f6385dfc60fdbbf4f54e8e90854c42e68",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.ClosureCalculus.witness",
+      "source_repository": "ShantiDraconis/M-Core",
+      "source_commit": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+      "source_path": "lean/MCore/ClosureCalculus.lean",
+      "source_sha256": "367e3ded357cbc55942d8025ab81bc9bbbde58bf25999b3e91986764894c238f",
+      "source_blob": "ff02996f6385dfc60fdbbf4f54e8e90854c42e68",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [],
+      "status": "LOCAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.RH.NB.Final.FINAL_ROOT_of_logMajorant",
+      "source_repository": "ShantiDraconis/m-core-riemann",
+      "source_commit": "c114452706e06317fbb46a46eda14747cfc0cf2d",
+      "source_path": "lean/MCore/RH/NB/LogMajorantFinalProducer.lean",
+      "source_sha256": "3c44c9c4be9d050aa2c74d67048c22afd546d148969ac3168fbd74e764334684",
+      "source_blob": "b2fe89cbcae8d19858f92465d44cf29b00addd06",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "LOCAL_HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.RH.NB.Final.finalExternal_of_normal_equation_energy",
+      "source_repository": "ShantiDraconis/m-core-riemann",
+      "source_commit": "c114452706e06317fbb46a46eda14747cfc0cf2d",
+      "source_path": "lean/MCore/RH/NB/ExactFinalProducer.lean",
+      "source_sha256": "d22680dfb222477e46929edd39097cdb30e3a59b53ddd0a431433aae356bc96a",
+      "source_blob": "10f396190b1bd60ca4a93bb45ae38703d395f540",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "LOCAL_HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.RH.NB.Final.finalExternal_of_vanishingUpperBound",
+      "source_repository": "ShantiDraconis/m-core-riemann",
+      "source_commit": "c114452706e06317fbb46a46eda14747cfc0cf2d",
+      "source_path": "lean/MCore/RH/NB/ExactFinalProducer.lean",
+      "source_sha256": "d22680dfb222477e46929edd39097cdb30e3a59b53ddd0a431433aae356bc96a",
+      "source_blob": "10f396190b1bd60ca4a93bb45ae38703d395f540",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "LOCAL_HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.RH.NB.Final.logMajorant_tendsto_zero",
+      "source_repository": "ShantiDraconis/m-core-riemann",
+      "source_commit": "c114452706e06317fbb46a46eda14747cfc0cf2d",
+      "source_path": "lean/MCore/RH/NB/LogMajorantFinalProducer.lean",
+      "source_sha256": "3c44c9c4be9d050aa2c74d67048c22afd546d148969ac3168fbd74e764334684",
+      "source_blob": "b2fe89cbcae8d19858f92465d44cf29b00addd06",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "LOCAL_HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
+    },
+    {
+      "declaration": "MCore.RH.R0.concreteCoefficientResidual_to_FINAL_ROOT",
+      "source_repository": "ShantiDraconis/m-core-riemann",
+      "source_commit": "c114452706e06317fbb46a46eda14747cfc0cf2d",
+      "source_path": "lean/MCore/RH/R0/ConcreteFinalProducer.lean",
+      "source_sha256": "5ecd01f26c660e36013475b4f626221499e18c5603daeed54983bf3b6690e628",
+      "source_blob": "5f54498423b3f0e2ccadade00c086ebbbb34ddbb",
+      "evidence": {
+        "repository": "ShantiDraconis/millennium-attack",
+        "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+        "certificate_sha256": "d6ba1a3e0f221e050da111e31e754f7e1967f9a068dc20f4a4051101bf298c39"
+      },
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "status": "LOCAL_HISTORICAL_KERNEL_VERIFIED",
+      "replay": "PASS",
+      "terminal": false
     }
   ],
-  "record_count": 45,
-  "distinct_declarations": 45,
-  "new_certificates": 0,
-  "terminal_certificates": 0
+  "record_count": 89,
+  "distinct_declarations": 89,
+  "new_certificates": 44,
+  "terminal_certificates": 0,
+  "latest_local_replay": {
+    "path": "index/TERMINAL_KERNEL_REPLAY_20261220.json",
+    "certificate_id": "TW-LEAN419-REPLAY-20261220",
+    "audited_commit": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+    "project_build": "PASS",
+    "project_declarations": 39,
+    "historical_candidates_replayed": 5,
+    "total_selected_declarations": 44,
+    "terminal_witnesses_verified": 0,
+    "final_root": "NOT_VERIFIED",
+    "toolchain": "leanprover/lean4:v4.19.0"
+  }
 }
