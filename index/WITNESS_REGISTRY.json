@@ -40,6 +40,15 @@
         "historical_candidate_records_verified": 6,
         "terminal_verified": false,
         "details": "index/TERMINAL_WITNESS_AUDIT_20261220.json"
+      },
+      "kernel_replay": {
+        "status": "PARTIAL_DECLARATION_REPLAY",
+        "candidate_count": 6,
+        "exact_full_source_verified": 5,
+        "qualified_prefix_verified": 0,
+        "blocked": 1,
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "terminal_verified": false
       }
     },
     {
@@ -58,6 +67,15 @@
         "historical_candidate_records_verified": 5,
         "terminal_verified": false,
         "details": "index/TERMINAL_WITNESS_AUDIT_20261220.json"
+      },
+      "kernel_replay": {
+        "status": "PARTIAL_DECLARATION_REPLAY",
+        "candidate_count": 5,
+        "exact_full_source_verified": 3,
+        "qualified_prefix_verified": 0,
+        "blocked": 2,
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "terminal_verified": false
       }
     },
     {
@@ -76,6 +94,15 @@
         "historical_candidate_records_verified": 6,
         "terminal_verified": false,
         "details": "index/TERMINAL_WITNESS_AUDIT_20261220.json"
+      },
+      "kernel_replay": {
+        "status": "PASS_CONDITIONAL_AND_AUXILIARY_DECLARATIONS",
+        "candidate_count": 6,
+        "exact_full_source_verified": 6,
+        "qualified_prefix_verified": 0,
+        "blocked": 0,
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "terminal_verified": false
       }
     },
     {
@@ -95,6 +122,15 @@
         "historical_candidate_records_verified": 6,
         "terminal_verified": false,
         "details": "index/TERMINAL_WITNESS_AUDIT_20261220.json"
+      },
+      "kernel_replay": {
+        "status": "PASS_CONDITIONAL_AND_AUXILIARY_DECLARATIONS",
+        "candidate_count": 6,
+        "exact_full_source_verified": 6,
+        "qualified_prefix_verified": 0,
+        "blocked": 0,
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "terminal_verified": false
       }
     },
     {
@@ -113,6 +149,15 @@
         "historical_candidate_records_verified": 5,
         "terminal_verified": false,
         "details": "index/TERMINAL_WITNESS_AUDIT_20261220.json"
+      },
+      "kernel_replay": {
+        "status": "PASS_WITH_PREFIX_QUALIFICATION",
+        "candidate_count": 5,
+        "exact_full_source_verified": 4,
+        "qualified_prefix_verified": 1,
+        "blocked": 0,
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "terminal_verified": false
       }
     },
     {
@@ -131,6 +176,15 @@
         "historical_candidate_records_verified": 1,
         "terminal_verified": false,
         "details": "index/TERMINAL_WITNESS_AUDIT_20261220.json"
+      },
+      "kernel_replay": {
+        "status": "PASS_CONDITIONAL_AND_AUXILIARY_DECLARATIONS",
+        "candidate_count": 1,
+        "exact_full_source_verified": 1,
+        "qualified_prefix_verified": 0,
+        "blocked": 0,
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "terminal_verified": false
       }
     }
   ],
@@ -154,5 +208,25 @@
     "terminal_witnesses_verified": 0,
     "final_root": "NOT_VERIFIED",
     "toolchain": "leanprover/lean4:v4.19.0"
+  },
+  "historical_replay_progress": {
+    "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+    "certificate_id": "TW-HISTORICAL-REPLAY-20261220-B",
+    "certificate_sha256": "bdde8ca53d675516e23fa867c6dbee252aac6c58bf1bdbb02d6a04e095b1fc13",
+    "audited_commit": "a3618fc20a0e11b7491ec14fd5635570b0cfa411",
+    "candidates_attempted_or_accounted_for": 29,
+    "exact_full_source_verified": 25,
+    "qualified_prefix_verified": 1,
+    "blocked": 3,
+    "earlier_riemann_exact": 5,
+    "all_historical_candidates": 34,
+    "all_exact_full_source_verified": 30,
+    "all_declaration_scope_verified": 31,
+    "terminal_witnesses_verified": 0,
+    "final_root": "NOT_VERIFIED",
+    "toolchains": [
+      "leanprover/lean4:v4.19.0",
+      "leanprover/lean4:v4.33.1"
+    ]
   }
 }

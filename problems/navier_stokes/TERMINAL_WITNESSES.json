@@ -40,7 +40,18 @@
         }
       },
       "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
-      "terminal": false
+      "terminal": false,
+      "local_kernel_replay": {
+        "status": "LOCAL_HISTORICAL_KERNEL_VERIFIED",
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "scope": "EXACT_PINNED_FULL_SOURCE_MODULE",
+        "terminal": false
+      }
     },
     {
       "id": "navier_stokes-MVEI-01-43",
@@ -77,7 +88,18 @@
         }
       },
       "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
-      "terminal": false
+      "terminal": false,
+      "local_kernel_replay": {
+        "status": "LOCAL_HISTORICAL_KERNEL_VERIFIED",
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "scope": "EXACT_PINNED_FULL_SOURCE_MODULE",
+        "terminal": false
+      }
     },
     {
       "id": "navier_stokes-MVEI-01-46",
@@ -114,7 +136,18 @@
         }
       },
       "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
-      "terminal": false
+      "terminal": false,
+      "local_kernel_replay": {
+        "status": "LOCAL_HISTORICAL_KERNEL_VERIFIED",
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "scope": "EXACT_PINNED_FULL_SOURCE_MODULE",
+        "terminal": false
+      }
     },
     {
       "id": "navier_stokes-MVEI-01-47",
@@ -151,7 +184,13 @@
         }
       },
       "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
-      "terminal": false
+      "terminal": false,
+      "local_kernel_replay": {
+        "status": "BLOCKED_BUILD",
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "reason": "Pinned dependency P1_DivCurlIdentity fails compilation and contains an existing unproved declaration.",
+        "terminal": false
+      }
     },
     {
       "id": "navier_stokes-MVEI-01-51",
@@ -188,7 +227,13 @@
         }
       },
       "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
-      "terminal": false
+      "terminal": false,
+      "local_kernel_replay": {
+        "status": "BLOCKED_BUILD",
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "reason": "Pinned source P1_SobolevL6 rejects import placement; separate import-order repair also failed and candidate axiom report included sorryAx.",
+        "terminal": false
+      }
     }
   ],
   "unresolved": [
@@ -202,5 +247,14 @@
     "transitive axioms limited to propext Classical.choice Quot.sound",
     "reproducible kernel execution"
   ],
-  "terminal_verified": false
+  "terminal_verified": false,
+  "kernel_replay": {
+    "status": "PARTIAL_DECLARATION_REPLAY",
+    "candidate_count": 5,
+    "exact_full_source_verified": 3,
+    "qualified_prefix_verified": 0,
+    "blocked": 2,
+    "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+    "terminal_verified": false
+  }
 }

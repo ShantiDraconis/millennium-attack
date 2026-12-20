@@ -39,7 +39,13 @@
         }
       },
       "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
-      "terminal": false
+      "terminal": false,
+      "local_kernel_replay": {
+        "status": "NOT_RUN_MATHLIB_PIN_UNAVAILABLE",
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "reason": "Pinned Mathlib db584cd6d46c92f209a44c0f1c829460d327499d specifies Lean 4.33.0 while project specifies 4.33.1; compatible pinned dependency has not been built.",
+        "terminal": false
+      }
     },
     {
       "id": "beal-MVEI-01-387",
@@ -75,7 +81,14 @@
         }
       },
       "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
-      "terminal": false
+      "terminal": false,
+      "local_kernel_replay": {
+        "status": "LOCAL_HISTORICAL_KERNEL_VERIFIED",
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "axioms": [],
+        "scope": "EXACT_PINNED_FULL_SOURCE_MODULE",
+        "terminal": false
+      }
     },
     {
       "id": "beal-MVEI-01-388",
@@ -111,7 +124,17 @@
         }
       },
       "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
-      "terminal": false
+      "terminal": false,
+      "local_kernel_replay": {
+        "status": "LOCAL_HISTORICAL_KERNEL_VERIFIED",
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "scope": "EXACT_PINNED_FULL_SOURCE_MODULE",
+        "terminal": false
+      }
     },
     {
       "id": "beal-MVEI-01-394",
@@ -147,7 +170,17 @@
         }
       },
       "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
-      "terminal": false
+      "terminal": false,
+      "local_kernel_replay": {
+        "status": "LOCAL_HISTORICAL_KERNEL_VERIFIED",
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "scope": "EXACT_PINNED_FULL_SOURCE_MODULE",
+        "terminal": false
+      }
     },
     {
       "id": "beal-MVEI-01-400",
@@ -183,7 +216,17 @@
         }
       },
       "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
-      "terminal": false
+      "terminal": false,
+      "local_kernel_replay": {
+        "status": "LOCAL_HISTORICAL_KERNEL_VERIFIED",
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "scope": "EXACT_PINNED_FULL_SOURCE_MODULE",
+        "terminal": false
+      }
     },
     {
       "id": "beal-MVEI-01-407",
@@ -219,7 +262,14 @@
         }
       },
       "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
-      "terminal": false
+      "terminal": false,
+      "local_kernel_replay": {
+        "status": "LOCAL_HISTORICAL_KERNEL_VERIFIED",
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "axioms": [],
+        "scope": "EXACT_PINNED_FULL_SOURCE_MODULE",
+        "terminal": false
+      }
     }
   ],
   "unresolved": [
@@ -233,5 +283,14 @@
     "transitive axioms limited to propext Classical.choice Quot.sound",
     "reproducible kernel execution"
   ],
-  "terminal_verified": false
+  "terminal_verified": false,
+  "kernel_replay": {
+    "status": "PARTIAL_DECLARATION_REPLAY",
+    "candidate_count": 6,
+    "exact_full_source_verified": 5,
+    "qualified_prefix_verified": 0,
+    "blocked": 1,
+    "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+    "terminal_verified": false
+  }
 }

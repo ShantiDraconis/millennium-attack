@@ -39,7 +39,14 @@
         }
       },
       "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
-      "terminal": false
+      "terminal": false,
+      "local_kernel_replay": {
+        "status": "LOCAL_HISTORICAL_KERNEL_VERIFIED",
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "axioms": [],
+        "scope": "EXACT_PINNED_FULL_SOURCE_MODULE",
+        "terminal": false
+      }
     },
     {
       "id": "bsd-MVEI-01-16",
@@ -75,7 +82,14 @@
         }
       },
       "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
-      "terminal": false
+      "terminal": false,
+      "local_kernel_replay": {
+        "status": "LOCAL_HISTORICAL_KERNEL_VERIFIED",
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "axioms": [],
+        "scope": "EXACT_PINNED_FULL_SOURCE_MODULE",
+        "terminal": false
+      }
     },
     {
       "id": "bsd-MVEI-01-28",
@@ -111,7 +125,18 @@
         }
       },
       "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
-      "terminal": false
+      "terminal": false,
+      "local_kernel_replay": {
+        "status": "LOCAL_HISTORICAL_KERNEL_VERIFIED",
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "scope": "EXACT_PINNED_FULL_SOURCE_MODULE",
+        "terminal": false
+      }
     },
     {
       "id": "bsd-MVEI-01-30",
@@ -147,7 +172,18 @@
         }
       },
       "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
-      "terminal": false
+      "terminal": false,
+      "local_kernel_replay": {
+        "status": "LOCAL_HISTORICAL_KERNEL_VERIFIED",
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "scope": "EXACT_PINNED_FULL_SOURCE_MODULE",
+        "terminal": false
+      }
     },
     {
       "id": "bsd-MVEI-01-37",
@@ -183,7 +219,14 @@
         }
       },
       "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
-      "terminal": false
+      "terminal": false,
+      "local_kernel_replay": {
+        "status": "LOCAL_HISTORICAL_KERNEL_VERIFIED",
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "axioms": [],
+        "scope": "EXACT_PINNED_FULL_SOURCE_MODULE",
+        "terminal": false
+      }
     },
     {
       "id": "bsd-MVEI-01-75",
@@ -219,7 +262,18 @@
         }
       },
       "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
-      "terminal": false
+      "terminal": false,
+      "local_kernel_replay": {
+        "status": "LOCAL_HISTORICAL_KERNEL_VERIFIED",
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "scope": "EXACT_PINNED_FULL_SOURCE_MODULE",
+        "terminal": false
+      }
     }
   ],
   "unresolved": [
@@ -234,5 +288,14 @@
     "transitive axioms limited to propext Classical.choice Quot.sound",
     "reproducible kernel execution"
   ],
-  "terminal_verified": false
+  "terminal_verified": false,
+  "kernel_replay": {
+    "status": "PASS_CONDITIONAL_AND_AUXILIARY_DECLARATIONS",
+    "candidate_count": 6,
+    "exact_full_source_verified": 6,
+    "qualified_prefix_verified": 0,
+    "blocked": 0,
+    "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+    "terminal_verified": false
+  }
 }

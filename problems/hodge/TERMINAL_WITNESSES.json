@@ -39,7 +39,15 @@
         }
       },
       "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
-      "terminal": false
+      "terminal": false,
+      "local_kernel_replay": {
+        "status": "LOCAL_SOURCE_PREFIX_KERNEL_VERIFIED",
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "axioms": [],
+        "scope": "EXACT_PINNED_SOURCE_PREFIX_LINES_1_360_ONLY",
+        "reason": "Exact first 360 source lines plus closing namespace and axiom probe compiled. Later historical declarations fail or contain sorryAx; full file is not certified.",
+        "terminal": false
+      }
     },
     {
       "id": "hodge-MVEI-01-50",
@@ -75,7 +83,14 @@
         }
       },
       "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
-      "terminal": false
+      "terminal": false,
+      "local_kernel_replay": {
+        "status": "LOCAL_HISTORICAL_KERNEL_VERIFIED",
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "axioms": [],
+        "scope": "EXACT_PINNED_FULL_SOURCE_MODULE",
+        "terminal": false
+      }
     },
     {
       "id": "hodge-MVEI-01-52",
@@ -111,7 +126,14 @@
         }
       },
       "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
-      "terminal": false
+      "terminal": false,
+      "local_kernel_replay": {
+        "status": "LOCAL_HISTORICAL_KERNEL_VERIFIED",
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "axioms": [],
+        "scope": "EXACT_PINNED_FULL_SOURCE_MODULE",
+        "terminal": false
+      }
     },
     {
       "id": "hodge-MVEI-01-58",
@@ -147,7 +169,14 @@
         }
       },
       "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
-      "terminal": false
+      "terminal": false,
+      "local_kernel_replay": {
+        "status": "LOCAL_HISTORICAL_KERNEL_VERIFIED",
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "axioms": [],
+        "scope": "EXACT_PINNED_FULL_SOURCE_MODULE",
+        "terminal": false
+      }
     },
     {
       "id": "hodge-MVEI-01-72",
@@ -183,7 +212,14 @@
         }
       },
       "classification": "SUPPORT_OR_CONDITIONAL_ROUTE_NOT_TERMINAL",
-      "terminal": false
+      "terminal": false,
+      "local_kernel_replay": {
+        "status": "LOCAL_HISTORICAL_KERNEL_VERIFIED",
+        "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+        "axioms": [],
+        "scope": "EXACT_PINNED_FULL_SOURCE_MODULE",
+        "terminal": false
+      }
     }
   ],
   "unresolved": [
@@ -197,5 +233,14 @@
     "transitive axioms limited to propext Classical.choice Quot.sound",
     "reproducible kernel execution"
   ],
-  "terminal_verified": false
+  "terminal_verified": false,
+  "kernel_replay": {
+    "status": "PASS_WITH_PREFIX_QUALIFICATION",
+    "candidate_count": 5,
+    "exact_full_source_verified": 4,
+    "qualified_prefix_verified": 1,
+    "blocked": 0,
+    "path": "index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+    "terminal_verified": false
+  }
 }
