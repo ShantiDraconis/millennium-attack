@@ -1,0 +1,501 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-20",
+  "title": "ShantiDraconis / OpenAI — comparative research and commit provenance",
+  "project": "ShantiDraconis/millennium-attack",
+  "project_base_commit": "78aa949162ab8c15a820f66d86f643d8aa8c89dd",
+  "openai_math_snapshot": {
+    "repository": "openai/math",
+    "commit": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "commit_utc": "2026-12-20T01:19:35Z",
+    "preprints_directory_entries_screened": 787,
+    "method": "Title/metadata screen and targeted primary documents; not an exhaustive proof-by-proof validation."
+  },
+  "scope": "Mathematics and research-method announcements relevant to M-Core, Millennium Attack and Pi-314T.",
+  "attribution": "Research project organized by Tiago Paschoalatto Fagliari (ShantiDraconis), with AI-assisted formalization and auditing. Exact intellectual attribution requires recorded human/model contributions and expert review.",
+  "source_register": {
+    "official_pages": {
+      "ns": "https://openai.com/index/navier-stokes-solution/",
+      "collaboration": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
+      "sharing": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
+      "oversight": "https://openai.com/index/human-oversight-of-ai-research/",
+      "advisory": "https://openai.com/index/advisory-group-on-mathematics-and-ai/",
+      "firstProof": "https://openai.com/index/first-proof-submissions/",
+      "ten": "https://openai.com/index/ten-advances-in-mathematics/",
+      "erdos": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
+      "clay": "https://www.claymath.org/news/millennium-prize-problems-update/",
+      "scienceBlog": "https://openai.com/index/our-new-blog-for-science/",
+      "impact": "https://cdn.openai.com/pdf/c233b87f-8936-438a-b7c9-62cabb0e02f5/openai-public-benefit-corporation-impact-report.pdf"
+    },
+    "openai_preprints": {
+      "beal": {
+        "title": "Beals-conjecture-and-primes-of-order-three-December-14-2026",
+        "path": "preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/README.md",
+        "edition": "December-14-2026",
+        "release_file_commit": {
+          "sha": "b114a055eff859a44125453ac48797b1e16702db",
+          "date": "2026-12-15T07:37:17Z",
+          "message": "Add December 14 mathematics manuscripts and Lean formalizations"
+        },
+        "readme_blob": "074307f71a9ee1f88c674e9ae20361fd208d6b2a",
+        "verified_at_commit": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+        "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/README.md"
+      },
+      "rh": {
+        "title": "The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026",
+        "path": "preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/README.md",
+        "edition": "December-11-2026",
+        "release_file_commit": {
+          "sha": "2c4c41bc28c6b9ea621a8ca587988cfff55c269c",
+          "date": "2026-12-12T16:59:06Z",
+          "message": "Add December 12 mathematics manuscripts and Lean formalizations"
+        },
+        "readme_blob": "10a0a62f8c44ed750c832eab601e294a4b28c2e1",
+        "verified_at_commit": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+        "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/README.md"
+      },
+      "bsd": {
+        "title": "On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026",
+        "path": "preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/README.md",
+        "edition": "December-19-2026",
+        "release_file_commit": {
+          "sha": "da599f2cecbc41da346df8a6f7af76ef37f27771",
+          "date": "2026-12-20T01:14:40Z",
+          "message": "Add December 19 mathematics manuscripts and Lean formalizations"
+        },
+        "readme_blob": "1de37e1f17363342170423a2863dcf59ef80efb1",
+        "verified_at_commit": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+        "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/README.md"
+      },
+      "eth": {
+        "title": "The-Exponential-Time-Hypothesis-is-False-October-25-2026",
+        "path": "preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/README.md",
+        "edition": "October-25-2026",
+        "release_file_commit": {
+          "sha": "42907c9e999cc00d6abe7a50bfc1023250edd1b9",
+          "date": "2026-10-26T20:52:18Z",
+          "message": "Update math/cs papers, formalizations, and verification data"
+        },
+        "readme_blob": "4fed045323c329be85bc53cf46dfaa6efbf3759f",
+        "verified_at_commit": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+        "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/README.md"
+      },
+      "hodge": {
+        "title": "The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026",
+        "path": "preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/README.md",
+        "edition": "October-6-2026",
+        "release_file_commit": {
+          "sha": "301488868beec11bfd897168433b0a64f5258559",
+          "date": "2026-10-08T05:03:50Z",
+          "message": "Update manuscripts and Lean formalizations"
+        },
+        "readme_blob": "64bae604ba32d35fa2ab08b1556659cbc42a1b5c",
+        "verified_at_commit": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+        "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/README.md"
+      },
+      "pi": {
+        "title": "The-irrationality-exponent-of-pi-is-2-September-24-2026",
+        "path": "preprints/The-irrationality-exponent-of-pi-is-2-September-24-2026/README.md",
+        "edition": "September-24-2026",
+        "release_file_commit": {
+          "sha": "adc7f1241b42e322a6451854ab7e4b4c146bf78a",
+          "date": "2026-10-06T21:58:50Z",
+          "message": "Initial commit"
+        },
+        "readme_blob": "f5b171d49b516bc8891745f8b9c847e09be6306a",
+        "verified_at_commit": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+        "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-irrationality-exponent-of-pi-is-2-September-24-2026/README.md"
+      },
+      "elliptic": {
+        "title": "The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026",
+        "path": "preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/README.md",
+        "edition": "December-19-2026",
+        "release_file_commit": {
+          "sha": "da599f2cecbc41da346df8a6f7af76ef37f27771",
+          "date": "2026-12-20T01:14:40Z",
+          "message": "Add December 19 mathematics manuscripts and Lean formalizations"
+        },
+        "readme_blob": "a84655b49f6d3e338bec1f647f4032e9afb29dd9",
+        "verified_at_commit": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+        "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/README.md"
+      },
+      "quasi": {
+        "title": "The-Quasi-Riemann-Hypothesis-October-5-2026",
+        "path": "preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/README.md",
+        "edition": "October-5-2026",
+        "release_file_commit": {
+          "sha": "adc7f1241b42e322a6451854ab7e4b4c146bf78a",
+          "date": "2026-10-06T21:58:50Z",
+          "message": "Initial commit"
+        },
+        "readme_blob": "ab74e085f6b1aaa0ea1ec03095ae77bb65322b15",
+        "verified_at_commit": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+        "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/README.md"
+      }
+    },
+    "lean_guides": [
+      {
+        "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/384.md",
+        "git_blob": "24f6658bd9f95773b93de399c0a75d5659f6093f"
+      },
+      {
+        "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/385.md",
+        "git_blob": "8f7262b832763df46c0aa6fa4ce60bd629d58001"
+      },
+      {
+        "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/386.md",
+        "git_blob": "413018b513cba89e2d555365ed70c4092174e718"
+      }
+    ]
+  },
+  "comparison": [
+    {
+      "lane": "beal",
+      "overlap": "SAME_CLASSICAL_TARGET; STRONGEST_TECHNICAL_COMPARISON",
+      "openai": "OpenAI claims Beal and gives an unconditional positive-integer common-prime theorem in its published Lean source. Its main Lean route groups reduced signatures with spectral height bounds, descent and finite exclusions; its documented four families differ from the M-Core seven-family split. No independent dependency replay of the OpenAI proof performed here.",
+      "ours": "T35 models the chain of Frey/conductor/modularity/level-lowering/residual elimination contracts, T42 composes supplied certificates; Q10 isolates six remaining exponent families after the all-four case. Five of six selected declarations rechecked; Q10 compilation blocked by toolchain/dependency incompatibility. No unconditional common-prime theorem certified.",
+      "source_refs": [
+        "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/README.md",
+        "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/385.md",
+        "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/NumberTheory/Beal/Main.lean",
+        "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/NumberTheory/Beal/Signatures.lean"
+      ],
+      "priority": "Compare actual signature coverage and map independently proven exclusions; compare predicates before any reuse. Earlier conditional source is not priority for solution."
+    },
+    {
+      "lane": "riemann",
+      "overlap": "SAME_CLASSICAL_TARGET_INSIDE_STRONGER_OPENAI_CLAIM",
+      "openai": "OpenAI's Dec 11 manuscript claims extended RH for Dedekind zeta functions, including classical RH for Q; its Lean guide also claims Dirichlet GRH. CMI Dec 4 separately acknowledges Alpöge's Nov 20 proof announcement; do not attribute it to OpenAI.",
+      "ours": "Nyman–Beurling/Hilbert log-majorant and Gram-residual conditional routes; five declarations replayed. Still requires a uniform bound or zero residual producer and faithful transport to classical RH.",
+      "source_refs": [
+        "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/README.md",
+        "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/384.md",
+        "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/README.md",
+        "https://www.claymath.org/news/millennium-prize-problems-update/"
+      ],
+      "priority": "Match exact classical proposition to a genuine proved endpoint; compare analytic assumptions, not just the word Riemann."
+    },
+    {
+      "lane": "bsd",
+      "overlap": "SAME_RANK_EQUALITY_TARGET; DIFFERENT_STRENGTH",
+      "openai": "Dec 19 manuscript claims rank equality for all rational elliptic curves; accompanying guide claims Sha finiteness and Selmer corank results. General leading coefficient over Q explicitly remains undetermined in that manuscript. Higher symmetric powers in the companion paper are not covered by its stated Lean scope.",
+      "ours": "Six historical producer/assembly declarations replayed: rank and refined formula are conditional on realizability, an actual producer and faithful arithmetic/analytic semantics. Private source remains private; earlier indexed snapshot is public metadata.",
+      "source_refs": [
+        "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/README.md",
+        "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/README.md",
+        "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/386.md"
+      ],
+      "priority": "Separate rank equality from refined leading coefficient; validate transport of real elliptic-curve and L-function semantics."
+    },
+    {
+      "lane": "p_vs_np",
+      "overlap": "ADJACENT_COMPLEXITY_QUESTION_NOT_EQUIVALENT",
+      "openai": "ETH disproof announced as related to P vs NP, with natural-language result dated Oct 16 and Lean formalization Oct 17. ETH being false does not settle P vs NP.",
+      "ours": "Six rechecked propositions about verifier/run/time budget and conditional PvsNPProducer/UniversalFailure. Genuine standard NP language realization and universal failure or equality proof remain open.",
+      "source_refs": [
+        "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/README.md",
+        "https://openai.com/index/building-scientific-understanding-with-academic-communities/"
+      ],
+      "priority": "Compare computational models and quantitative runtime bounds; never infer P=NP or P≠NP from ETH's failure."
+    },
+    {
+      "lane": "yang_mills",
+      "overlap": "SAME_EXISTENCE_COMPONENT; MASS_GAP_SEPARATE",
+      "openai": "OpenAI reports natural-language pure Yang–Mills existence Sep 9 and QCD Sep 18, with Yang–Mills formalization Oct 16; physics group would steward release. This statement concerns existence, not by itself a positive mass gap.",
+      "ours": "One B60 conditional field-bundle closure declaration replayed. Nontrivial continuum construction, positive spectral gap and spectral transport remain missing.",
+      "source_refs": [
+        "https://openai.com/index/building-scientific-understanding-with-academic-communities/"
+      ],
+      "priority": "Align continuum construction and spectral definitions, requiring an independently supported mass gap."
+    },
+    {
+      "lane": "navier_stokes",
+      "overlap": "SAME_EQUATIONS_AND_PRIZE_DOMAIN; DIFFERENT_ENDPOINT",
+      "openai": "Sep 8 announcement claims forced finite-time singularity under official C/D formulations. AI proof and Lean shared; CMI monitors the claim. OpenAI says it is not claiming the prize.",
+      "ours": "Three selected declarations rechecked, two blocked (Div-Curl and Sobolev L6). Conditional global-smoothness route and uniform temporal budget are not a singularity construction; verified source snapshots are later than the public announcement.",
+      "source_refs": [
+        "https://openai.com/index/navier-stokes-solution/",
+        "https://www.claymath.org/news/millennium-prize-problems-update/"
+      ],
+      "priority": "Compare official conditions and forcing/regularity hypotheses; global smoothness under stronger assumptions can coexist with forced blowup elsewhere."
+    },
+    {
+      "lane": "hodge",
+      "overlap": "OVERLAPPING_ALGEBRAIC_CYCLE_DOMAIN; SPECIAL_CASES_NOT_GENERAL",
+      "openai": "CM abelian-variety Hodge manuscript (Sep 30/Oct 6) is a restricted domain, not full Hodge. Oct 4 K3 product manuscript was withdrawn Oct 6 because of a gap; withdrawal does not show the conjecture false.",
+      "ours": "Four exact whole-source passes and one exact-source-prefix pass; original H2H3 file fails later. Conditional divisor/correspondence approach requires universal algebraicity and descent.",
+      "source_refs": [
+        "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/README.md",
+        "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-rational-Hodge-conjecture-for-products-of-K3-surfaces-October-4-2026/README.md"
+      ],
+      "priority": "Identify compatible restricted varieties and check independently proven cycle classes/descent; distinguish withdrawn inputs."
+    },
+    {
+      "lane": "pi",
+      "overlap": "SHARED_CONSTANT_ONLY; DISTINCT_CONJECTURES",
+      "openai": "Irrationality exponent of π equals 2 (Sep 24 edition), a rational-approximation claim.",
+      "ours": "M-Core external/pi formal files concern digit differences, parity/sign and energy identities, not the irrationality exponent. No proof of normality or irrationality exponent follows from finite digit mining.",
+      "source_refs": [
+        "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-irrationality-exponent-of-pi-is-2-September-24-2026/README.md"
+      ],
+      "priority": "Keep statistical digit patterns and Diophantine approximation logically separate."
+    }
+  ],
+  "project_evidence": {
+    "public_source_change_commits": [
+      {
+        "lane": "beal",
+        "repo": "ShantiDraconis/m-core-beal",
+        "path": "lean/MCore/T35.lean",
+        "sha": "d9b294c8c77172ba3bab7a7fd077d55f1fcfd302",
+        "committed": "2026-09-20T16:29:54Z",
+        "snapshot": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+        "private": false,
+        "blob": "ef478e16f32676d7dcac19ca3667cc73944dd703",
+        "identical_blob": true,
+        "exact_content": true,
+        "commit_url": "https://github.com/ShantiDraconis/m-core-beal/commit/d9b294c8c77172ba3bab7a7fd077d55f1fcfd302",
+        "file_url": "https://github.com/ShantiDraconis/m-core-beal/blob/d9b294c8c77172ba3bab7a7fd077d55f1fcfd302/lean/MCore/T35.lean"
+      },
+      {
+        "lane": "beal",
+        "repo": "ShantiDraconis/m-core-beal",
+        "path": "lean/MCore/T42.lean",
+        "sha": "5f2e37823d44362415d852eea509c00809499aa3",
+        "committed": "2026-09-20T16:53:21Z",
+        "snapshot": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+        "private": false,
+        "blob": "49e0651c820ccd7017c07d50c67b12fedb589b5c",
+        "identical_blob": true,
+        "exact_content": true,
+        "commit_url": "https://github.com/ShantiDraconis/m-core-beal/commit/5f2e37823d44362415d852eea509c00809499aa3",
+        "file_url": "https://github.com/ShantiDraconis/m-core-beal/blob/5f2e37823d44362415d852eea509c00809499aa3/lean/MCore/T42.lean"
+      },
+      {
+        "lane": "p_vs_np",
+        "repo": "ShantiDraconis/m-core-p-vs-np",
+        "path": "lean/MCore/Real/P01CheckedVerifierGlobalBudget.lean",
+        "sha": "f2031e167f202111bbaa51ea035f9d68cacd4f93",
+        "committed": "2026-09-30T10:13:45Z",
+        "snapshot": "da7569c16f4d06c66ccc308085c613dfa2ee4d91",
+        "private": false,
+        "blob": "9b64f8cf9c2adccba469a124975bbf5e6acf6360",
+        "identical_blob": true,
+        "exact_content": true,
+        "commit_url": "https://github.com/ShantiDraconis/m-core-p-vs-np/commit/f2031e167f202111bbaa51ea035f9d68cacd4f93",
+        "file_url": "https://github.com/ShantiDraconis/m-core-p-vs-np/blob/f2031e167f202111bbaa51ea035f9d68cacd4f93/lean/MCore/Real/P01CheckedVerifierGlobalBudget.lean"
+      },
+      {
+        "lane": "riemann",
+        "repo": "ShantiDraconis/m-core-riemann",
+        "path": "lean/MCore/RH/NB/LogMajorantFinalProducer.lean",
+        "sha": "1682f2b5d83fc45a7ddeedebfed9db9bc674c6bf",
+        "committed": "2026-09-30T20:56:29Z",
+        "snapshot": "c114452706e06317fbb46a46eda14747cfc0cf2d",
+        "private": false,
+        "blob": "b2fe89cbcae8d19858f92465d44cf29b00addd06",
+        "identical_blob": true,
+        "exact_content": true,
+        "commit_url": "https://github.com/ShantiDraconis/m-core-riemann/commit/1682f2b5d83fc45a7ddeedebfed9db9bc674c6bf",
+        "file_url": "https://github.com/ShantiDraconis/m-core-riemann/blob/1682f2b5d83fc45a7ddeedebfed9db9bc674c6bf/lean/MCore/RH/NB/LogMajorantFinalProducer.lean"
+      },
+      {
+        "lane": "p_vs_np",
+        "repo": "ShantiDraconis/m-core-p-vs-np",
+        "path": "lean/MCore/Real/PvsNPTerminalLaw.lean",
+        "sha": "6deb1041d0d6af340b11caa05cf49fdf4811bb31",
+        "committed": "2026-10-03T15:03:42Z",
+        "snapshot": "da7569c16f4d06c66ccc308085c613dfa2ee4d91",
+        "private": false,
+        "blob": "03bab42913d58c395f268c0e914b17696a1f42a2",
+        "identical_blob": true,
+        "exact_content": true,
+        "commit_url": "https://github.com/ShantiDraconis/m-core-p-vs-np/commit/6deb1041d0d6af340b11caa05cf49fdf4811bb31",
+        "file_url": "https://github.com/ShantiDraconis/m-core-p-vs-np/blob/6deb1041d0d6af340b11caa05cf49fdf4811bb31/lean/MCore/Real/PvsNPTerminalLaw.lean"
+      },
+      {
+        "lane": "yang_mills",
+        "repo": "ShantiDraconis/m-core-yang-mills",
+        "path": "lean/MCore/YangMills/A1/B60FieldBundle.lean",
+        "sha": "681acda8bcab2c166790a3a4eca66e3d5bb720ec",
+        "committed": "2026-10-03T22:47:36Z",
+        "snapshot": "a916f6ce03b305f61040fd3dd08e6c6cd98c84f6",
+        "private": false,
+        "blob": "3b63f23d09637be0940a3a6bbae8ded25e588ec2",
+        "identical_blob": true,
+        "exact_content": true,
+        "commit_url": "https://github.com/ShantiDraconis/m-core-yang-mills/commit/681acda8bcab2c166790a3a4eca66e3d5bb720ec",
+        "file_url": "https://github.com/ShantiDraconis/m-core-yang-mills/blob/681acda8bcab2c166790a3a4eca66e3d5bb720ec/lean/MCore/YangMills/A1/B60FieldBundle.lean"
+      },
+      {
+        "lane": "beal",
+        "repo": "ShantiDraconis/m-core-beal",
+        "path": "lean/MCore/OpenMath/BealQ10SixFamilyMinCut.lean",
+        "sha": "fe4266c46512fc1447a637ff2a58f4c7f393fdd8",
+        "committed": "2026-10-06T16:08:57Z",
+        "snapshot": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+        "private": false,
+        "blob": "e1c8d5d28f5c71e7b3cc5905be0ddd0f85479c20",
+        "identical_blob": true,
+        "exact_content": true,
+        "commit_url": "https://github.com/ShantiDraconis/m-core-beal/commit/fe4266c46512fc1447a637ff2a58f4c7f393fdd8",
+        "file_url": "https://github.com/ShantiDraconis/m-core-beal/blob/fe4266c46512fc1447a637ff2a58f4c7f393fdd8/lean/MCore/OpenMath/BealQ10SixFamilyMinCut.lean"
+      }
+    ],
+    "source_snapshots": [
+      {
+        "lane": "beal",
+        "repo": "ShantiDraconis/m-core-beal",
+        "sha": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+        "committed": "2026-10-07T03:46:17Z",
+        "visibility": "PUBLIC",
+        "message": "Disable incompatible mathlib cache during dependency update"
+      },
+      {
+        "lane": "navier_stokes",
+        "repo": "ShantiDraconis/navier-stokes-critical-barrier-audit",
+        "sha": "c406517f22858a51f66ca76a385f8ca97f45bf7e",
+        "committed": "2026-10-07T01:13:56Z",
+        "visibility": "PRIVATE_SOURCE; SNAPSHOT_ID_ALREADY_INDEXED_PUBLICLY"
+      },
+      {
+        "lane": "p_vs_np",
+        "repo": "ShantiDraconis/m-core-p-vs-np",
+        "sha": "da7569c16f4d06c66ccc308085c613dfa2ee4d91",
+        "committed": "2026-10-25T00:37:15Z",
+        "visibility": "PUBLIC",
+        "message": "p03 repair: certify the repaired modules, probe the rest"
+      },
+      {
+        "lane": "bsd",
+        "repo": "ShantiDraconis/m-core-bsd",
+        "sha": "54116374061e1671d1c5605bb4340467224cd699",
+        "committed": "2026-10-07T00:26:45Z",
+        "visibility": "PRIVATE_SOURCE; SNAPSHOT_ID_ALREADY_INDEXED_PUBLICLY"
+      },
+      {
+        "lane": "hodge",
+        "repo": "ShantiDraconis/m-core-hodge",
+        "sha": "59f3ab6bdf3a1b60ec43550660228c2860f639ad",
+        "committed": "2026-10-04T20:56:59Z",
+        "visibility": "PRIVATE_SOURCE; SNAPSHOT_ID_ALREADY_INDEXED_PUBLICLY"
+      },
+      {
+        "lane": "yang_mills",
+        "repo": "ShantiDraconis/m-core-yang-mills",
+        "sha": "a916f6ce03b305f61040fd3dd08e6c6cd98c84f6",
+        "committed": "2026-10-08T09:24:39Z",
+        "visibility": "PUBLIC",
+        "message": "Audit exact V15 conditional mass-gap frontier without endpoint promotion"
+      },
+      {
+        "lane": "riemann",
+        "repo": "ShantiDraconis/m-core-riemann",
+        "sha": "c114452706e06317fbb46a46eda14747cfc0cf2d",
+        "committed": "2026-10-07T18:05:35Z",
+        "visibility": "PUBLIC",
+        "message": "RH: realize residual Fourier L1-L2 compatibility"
+      },
+      {
+        "lane": "mcore",
+        "repo": "ShantiDraconis/M-Core",
+        "sha": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+        "committed": "2026-12-16T16:49:47Z",
+        "visibility": "PUBLIC",
+        "message": "Separate finite baseline from 44-theorem candidate and define reproducible freeze gate"
+      },
+      {
+        "lane": "universal-lake",
+        "repo": "ShantiDraconis/M-Core",
+        "sha": "cd5efc00cc59f670ca3592adccc3e34f69874bcd",
+        "committed": "2026-12-17T15:32:48Z",
+        "visibility": "PUBLIC",
+        "message": "Require all eight Aquarian declarations in axiom audit"
+      }
+    ],
+    "millennium_attack_history": [
+      {
+        "sha": "78aa949162ab8c15a820f66d86f643d8aa8c89dd",
+        "committed": "2026-12-20T09:28:04Z",
+        "message": "Record historical Lean kernel replay: 25 exact, one prefix, three blocked [skip ci]",
+        "url": "https://github.com/ShantiDraconis/millennium-attack/commit/78aa949162ab8c15a820f66d86f643d8aa8c89dd"
+      },
+      {
+        "sha": "a3618fc20a0e11b7491ec14fd5635570b0cfa411",
+        "committed": "2026-12-20T08:54:12Z",
+        "message": "Register successful Lean 4.19 local project build and five historical RH candidate replays [skip ci]",
+        "url": "https://github.com/ShantiDraconis/millennium-attack/commit/a3618fc20a0e11b7491ec14fd5635570b0cfa411"
+      },
+      {
+        "sha": "d2c0f1f312f66abf2da1567f21aedc54a1b51c99",
+        "committed": "2026-12-20T00:36:14Z",
+        "message": "Audit terminal witness provenance: 34 records and 26 pinned Lean sources [skip ci]",
+        "url": "https://github.com/ShantiDraconis/millennium-attack/commit/d2c0f1f312f66abf2da1567f21aedc54a1b51c99"
+      },
+      {
+        "sha": "d1334de29627f30eff17ba7141b3a8d2ac504482",
+        "committed": "2026-12-17T13:55:50Z",
+        "message": "Register exact historical terminal-route candidates and unresolved witness premises across seven problems",
+        "url": "https://github.com/ShantiDraconis/millennium-attack/commit/d1334de29627f30eff17ba7141b3a8d2ac504482"
+      },
+      {
+        "sha": "a577e9563cc79e310eaf89c5c4bd1b7d9d363fed",
+        "committed": "2026-12-17T12:36:34Z",
+        "message": "Extract exact declaration statements and historical axiom evidence from seven major certificates",
+        "url": "https://github.com/ShantiDraconis/millennium-attack/commit/a577e9563cc79e310eaf89c5c4bd1b7d9d363fed"
+      },
+      {
+        "sha": "0a4f32b57d533760501d73463cc21be9a7de8d58",
+        "committed": "2026-12-17T12:35:48Z",
+        "message": "Index seven MVEI historical branch ledgers for exhaustive certificate recovery",
+        "url": "https://github.com/ShantiDraconis/millennium-attack/commit/0a4f32b57d533760501d73463cc21be9a7de8d58"
+      },
+      {
+        "sha": "e2f3f6c45402d6e9c9dec98591a4c8616c4e76d8",
+        "committed": "2026-12-17T00:31:37Z",
+        "message": "Index reproducible mathematical decomposition, pinned historical evidence and independent Lean replay",
+        "url": "https://github.com/ShantiDraconis/millennium-attack/commit/e2f3f6c45402d6e9c9dec98591a4c8616c4e76d8"
+      },
+      {
+        "sha": "41ac4eaa22b52a08e953f244b6082e8491d96f39",
+        "committed": "2026-12-17T00:24:20Z",
+        "message": "Initialize independent Millennium Attack repository",
+        "url": "https://github.com/ShantiDraconis/millennium-attack/commit/41ac4eaa22b52a08e953f244b6082e8491d96f39"
+      }
+    ],
+    "pi_public_examples": [
+      {
+        "path": "external/pi/formal/DifferentialReconvergence.lean",
+        "sha": "805fc531228857d4e5de9f5ed1d244ba5d50d869",
+        "date": "2026-12-15T13:17:47Z"
+      },
+      {
+        "path": "external/pi/formal/PiAsymptoticClosure.lean",
+        "sha": "92ebacaaea7a52fb86f86c6a3b8ecba79acfca87",
+        "date": "2026-12-15T15:19:26Z"
+      }
+    ],
+    "kernel": {
+      "candidates_attempted_or_accounted_for": 29,
+      "exact_full_source_verified": 25,
+      "qualified_prefix_verified": 1,
+      "blocked": 3,
+      "earlier_riemann_exact": 5,
+      "all_historical_candidates": 34,
+      "all_exact_full_source_verified": 30,
+      "all_declaration_scope_verified": 31,
+      "terminal_witnesses_verified": 0,
+      "registry_records": 115,
+      "certificate_url": "https://github.com/ShantiDraconis/millennium-attack/blob/78aa949162ab8c15a820f66d86f643d8aa8c89dd/index/HISTORICAL_KERNEL_REPLAY_20261220_B.json",
+      "certificate_sha256": "bdde8ca53d675516e23fa867c6dbee252aac6c58bf1bdbb02d6a04e095b1fc13",
+      "final_root": "NOT_VERIFIED"
+    }
+  },
+  "limitations": [
+    "Git commit dates and matching blobs document recorded repository history, not immutable independent timestamps, first public disclosure, theorem equivalence, novelty, original discovery, or priority of solution.",
+    "The comparison does not establish access to, use of, copying from, or training on this project by OpenAI.",
+    "OpenAI claims are attributed to official documents and guides; no independent full OpenAI Lean build or mathematical review was run.",
+    "No private repository source or newly collected private file-change identifiers are published. Previously indexed snapshot SHAs are included; independent readers may require authorized access.",
+    "Public Git metadata cannot establish that all proofs were authored by one human. No affiliation, prize eligibility or endorsement is implied."
+  ]
+}
