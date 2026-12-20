@@ -1,0 +1,1141 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-20",
+  "audit_id": "TW-AUDIT-20261220",
+  "audit_scope": "Source integrity and historical certificate cross-reference; not a fresh Lean kernel certificate",
+  "audited_repository": "ShantiDraconis/millennium-attack",
+  "audited_commit": "d1334de29627f30eff17ba7141b3a8d2ac504482",
+  "mcore_pin": "3577c87b1df797c9b30d07dee1df5acfd96fa15b",
+  "mcore_modified": false,
+  "summary": {
+    "historical_certificates_retrieved": 7,
+    "candidate_records_verified": 34,
+    "source_files_verified_sha256_and_git_blob": 26,
+    "source_declaration_names_located": 34,
+    "historical_line_differs_from_declaration_line": 34,
+    "historical_previews_incomplete": 5,
+    "auxiliary": 7,
+    "equivalences_without_inhabitant": 3,
+    "conditional_bridges": 24,
+    "planned_components": 58,
+    "certified_components": 0,
+    "composition_proofs": 0,
+    "terminal_targets": 7,
+    "terminal_witnesses_verified": 0,
+    "exact_remaining_leaf_count": null,
+    "local_index_preflight": "STRUCTURE_PASS; NO_MATHEMATICAL_CERTIFICATION",
+    "integrity_audit": "PASS",
+    "kernel_replay": "NOT_RUN_NO_LEAN_TOOLCHAIN",
+    "final_root": "NOT_VERIFIED"
+  },
+  "ci": {
+    "run_id": 50069304321,
+    "head_commit": "d1334de29627f30eff17ba7141b3a8d2ac504482",
+    "conclusion": "failure",
+    "jobs": [
+      {
+        "name": "index",
+        "id": 154360279279,
+        "conclusion": "failure",
+        "logs": "HTTP_404"
+      },
+      {
+        "name": "lean419",
+        "id": 154360279842,
+        "conclusion": "failure",
+        "logs": "HTTP_404"
+      }
+    ],
+    "failure_cause": "UNKNOWN",
+    "rerun": "NOT_REQUESTED_IN_THIS_AUDIT"
+  },
+  "acceptance": [
+    "Exact official mathematical proposition and faithful model/transport",
+    "Closed proof term without assumed terminal obligations",
+    "Transitive axiom report without unauthorized axioms or sorryAx",
+    "Fresh reproducible Lean kernel execution at pinned source/toolchain"
+  ],
+  "source_files": [
+    {
+      "lane": "riemann",
+      "path": "lean/MCore/RH/NB/LogMajorantFinalProducer.lean",
+      "repository": "ShantiDraconis/m-core-riemann",
+      "commit": "c114452706e06317fbb46a46eda14747cfc0cf2d",
+      "sha256": "3c44c9c4be9d050aa2c74d67048c22afd546d148969ac3168fbd74e764334684",
+      "git_blob": "b2fe89cbcae8d19858f92465d44cf29b00addd06",
+      "status": "SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "lane": "riemann",
+      "path": "lean/MCore/RH/NB/ExactFinalProducer.lean",
+      "repository": "ShantiDraconis/m-core-riemann",
+      "commit": "c114452706e06317fbb46a46eda14747cfc0cf2d",
+      "sha256": "d22680dfb222477e46929edd39097cdb30e3a59b53ddd0a431433aae356bc96a",
+      "git_blob": "10f396190b1bd60ca4a93bb45ae38703d395f540",
+      "status": "SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "lane": "riemann",
+      "path": "lean/MCore/RH/R0/ConcreteFinalProducer.lean",
+      "repository": "ShantiDraconis/m-core-riemann",
+      "commit": "c114452706e06317fbb46a46eda14747cfc0cf2d",
+      "sha256": "5ecd01f26c660e36013475b4f626221499e18c5603daeed54983bf3b6690e628",
+      "git_blob": "5f54498423b3f0e2ccadade00c086ebbbb34ddbb",
+      "status": "SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "lane": "beal",
+      "path": "lean/MCore/OpenMath/BealQ10SixFamilyMinCut.lean",
+      "repository": "ShantiDraconis/m-core-beal",
+      "commit": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+      "sha256": "5e3280a405afbd366f30919be88bed3d566b6be42a4cd471ae71bcc549a2d443",
+      "git_blob": "e1c8d5d28f5c71e7b3cc5905be0ddd0f85479c20",
+      "status": "SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "lane": "beal",
+      "path": "lean/MCore/T35.lean",
+      "repository": "ShantiDraconis/m-core-beal",
+      "commit": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+      "sha256": "6876cb2d19609753152a919ef041f7b35fc1be85007ac142985aca0a40317bf3",
+      "git_blob": "ef478e16f32676d7dcac19ca3667cc73944dd703",
+      "status": "SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "lane": "beal",
+      "path": "lean/MCore/V012.lean",
+      "repository": "ShantiDraconis/m-core-beal",
+      "commit": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+      "sha256": "7a89da38a61abb05bc5c0b774a4e1d7317d4234bedd2bcb005d9d4c34f39a188",
+      "git_blob": "c5b4e61f8f370f7d48373cfd6b5b198c5e31b5a4",
+      "status": "SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "lane": "beal",
+      "path": "lean/MCore/T42.lean",
+      "repository": "ShantiDraconis/m-core-beal",
+      "commit": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+      "sha256": "f3ab16282d5acf7a6b6ec3221ccf966ab35dae8f7bc34c80464a6509b76e0475",
+      "git_blob": "49e0651c820ccd7017c07d50c67b12fedb589b5c",
+      "status": "SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "lane": "beal",
+      "path": "lean/MCore/T44.lean",
+      "repository": "ShantiDraconis/m-core-beal",
+      "commit": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+      "sha256": "7fb59e5bb7f0b3f6b0e77f0b05075a923523e3f1cc30d802eafdfe1b4279edfd",
+      "git_blob": "f78a4867c0d04649591bbfac1c863fbd91041548",
+      "status": "SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "lane": "navier_stokes",
+      "path": "open_math/NS_MaterialPrizeGate.lean",
+      "repository": "ShantiDraconis/navier-stokes-critical-barrier-audit",
+      "commit": "c406517f22858a51f66ca76a385f8ca97f45bf7e",
+      "sha256": "9b9f87ebb28b8381f1a80cddc8cc82bd611384a4c57c622bb88646e61dffe26e",
+      "git_blob": "941d0d489107acdadba14580bb4a8a28440e4898",
+      "status": "SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "lane": "navier_stokes",
+      "path": "open_math/ActualNSToSignedGainCore/P1_SobolevCompactSupport.lean",
+      "repository": "ShantiDraconis/navier-stokes-critical-barrier-audit",
+      "commit": "c406517f22858a51f66ca76a385f8ca97f45bf7e",
+      "sha256": "49311d226d6568358fd2be54d74d69a5de497be43ac0b82170971c3245571fc1",
+      "git_blob": "bb249f3060abe77f5f42966fa66431964705aa76",
+      "status": "SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "lane": "navier_stokes",
+      "path": "open_math/ActualNSToSignedGainCore/P1_StretchingPointwise.lean",
+      "repository": "ShantiDraconis/navier-stokes-critical-barrier-audit",
+      "commit": "c406517f22858a51f66ca76a385f8ca97f45bf7e",
+      "sha256": "76c897d71c92cafafcc79ed2aa204911a242f596ca17c85cead81d59b9a81a8a",
+      "git_blob": "9f0dc977b9b8b8baef2014482eb81b4bad851c13",
+      "status": "SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "lane": "navier_stokes",
+      "path": "open_math/ActualNSToSignedGainCore/P1_NSAnalyticSliceData.lean",
+      "repository": "ShantiDraconis/navier-stokes-critical-barrier-audit",
+      "commit": "c406517f22858a51f66ca76a385f8ca97f45bf7e",
+      "sha256": "7f793e8577a962e4b72880c145fcd16402bc00a5a8159d19b224ba799e9b3ca7",
+      "git_blob": "9d2d10f8ea8adff9326144e647012d825fae8652",
+      "status": "SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "lane": "navier_stokes",
+      "path": "open_math/ActualNSToSignedGainCore/P1_SobolevL6.lean",
+      "repository": "ShantiDraconis/navier-stokes-critical-barrier-audit",
+      "commit": "c406517f22858a51f66ca76a385f8ca97f45bf7e",
+      "sha256": "18ddbae665b6f2ec33cff57edea5f7432c375b7f5b8e8aff3fb528323dd0cf56",
+      "git_blob": "270d4df514f4887f7d8bbf5f7041911999246374",
+      "status": "SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "lane": "p_vs_np",
+      "path": "lean/MCore/Real/PvsNPTerminalLaw.lean",
+      "repository": "ShantiDraconis/m-core-p-vs-np",
+      "commit": "da7569c16f4d06c66ccc308085c613dfa2ee4d91",
+      "sha256": "ba4988f9fbd34980b652c0843f6d84dec04a0a51ceb584c79e8da37859dee8ce",
+      "git_blob": "03bab42913d58c395f268c0e914b17696a1f42a2",
+      "status": "SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "lane": "p_vs_np",
+      "path": "lean/MCore/Real/P01CheckedVerifierGlobalBudget.lean",
+      "repository": "ShantiDraconis/m-core-p-vs-np",
+      "commit": "da7569c16f4d06c66ccc308085c613dfa2ee4d91",
+      "sha256": "91f0ae95ff42b042fc702bb7d4b7d9109d55d704d974bfd74195fa070aa01022",
+      "git_blob": "9b64f8cf9c2adccba469a124975bbf5e6acf6360",
+      "status": "SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "lane": "p_vs_np",
+      "path": "lean/MCore/Real/P01CheckedVerifierGlobalCoreV2.lean",
+      "repository": "ShantiDraconis/m-core-p-vs-np",
+      "commit": "da7569c16f4d06c66ccc308085c613dfa2ee4d91",
+      "sha256": "eddced8268e8ead948ed12c26de8852708c54c76991c3dc5ef8fa227855f2ffe",
+      "git_blob": "faa2e688a37773e6d3fde70cb39f96822bf8e5e6",
+      "status": "SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "lane": "p_vs_np",
+      "path": "lean/MCore/Real/P01CheckedVerifierRun.lean",
+      "repository": "ShantiDraconis/m-core-p-vs-np",
+      "commit": "da7569c16f4d06c66ccc308085c613dfa2ee4d91",
+      "sha256": "e7474cf1fc1af1a5d10011f9a2ac1ed7d224573fde0ebec13cfb29e71ffa3b2d",
+      "git_blob": "ee57d447517ebdc9a3488060c35f20e7e8771a98",
+      "status": "SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "lane": "bsd",
+      "path": "lean/MCore/BSD/RealizableProducer.lean",
+      "repository": "ShantiDraconis/m-core-bsd",
+      "commit": "54116374061e1671d1c5605bb4340467224cd699",
+      "sha256": "feebc1c18cec92303034952df07f8555407ad9c9f1eea675b93c4965333958e9",
+      "git_blob": "b6f03b915de1f7985bf39bada7fc6e381fdb5eda",
+      "status": "SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "lane": "bsd",
+      "path": "lean/MCore/BSD/TerminalKernel.lean",
+      "repository": "ShantiDraconis/m-core-bsd",
+      "commit": "54116374061e1671d1c5605bb4340467224cd699",
+      "sha256": "628b53974aca8afebfbdbfcbd4ec3e812303e00f0d51ff344a4bd345e000bc64",
+      "git_blob": "3b0395594cf62174716301d59c9d009c53fe5ee4",
+      "status": "SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "lane": "bsd",
+      "path": "lean/MCore/BSD/TerminalAssembly.lean",
+      "repository": "ShantiDraconis/m-core-bsd",
+      "commit": "54116374061e1671d1c5605bb4340467224cd699",
+      "sha256": "d1e003abe20d399fc845c5d91a8544e9b9881f889c487863e912f4542aa20f8b",
+      "git_blob": "faf4435d4504292229267d62c91b87a08924779d",
+      "status": "SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "lane": "bsd",
+      "path": "open_math/P06_BSD_P1_P2.lean",
+      "repository": "ShantiDraconis/m-core-bsd",
+      "commit": "54116374061e1671d1c5605bb4340467224cd699",
+      "sha256": "2c3992783fe10a602d17e31faccd4d10b5085e3e01af564caf91e253545075cd",
+      "git_blob": "c327486fb0c38e4c537615224aff0f580b9cbff8",
+      "status": "SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "lane": "hodge",
+      "path": "open_math/Hodge_H2_H3_Forcing.lean",
+      "repository": "ShantiDraconis/m-core-hodge",
+      "commit": "59f3ab6bdf3a1b60ec43550660228c2860f639ad",
+      "sha256": "4656c7b007ac9514502c3811821bc6382a3bc3667ea00dad1053c97419dfa826",
+      "git_blob": "10141f398353f60d8f93bf6f4988f5ac34077b98",
+      "status": "SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "lane": "hodge",
+      "path": "lean/MCore/P05/Hodge/DivisorCorrespondenceKernelPressure.lean",
+      "repository": "ShantiDraconis/m-core-hodge",
+      "commit": "59f3ab6bdf3a1b60ec43550660228c2860f639ad",
+      "sha256": "d8beb42437a0e26a6c813c60284e3163a1724481415894d0be2a773e0b3a1396",
+      "git_blob": "79630ac8c87815fac474b4ab0745b4a8afc6d7ed",
+      "status": "SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "lane": "hodge",
+      "path": "lean/MCore/P05/Hodge/KernelQuestions.lean",
+      "repository": "ShantiDraconis/m-core-hodge",
+      "commit": "59f3ab6bdf3a1b60ec43550660228c2860f639ad",
+      "sha256": "df7c16d7af32fe9bd2aab89910c92f0d91b0ee891f9db1aa3a5efc02be32f848",
+      "git_blob": "7d7aeea9416e83155175cad217a92807c23ad186",
+      "status": "SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "lane": "hodge",
+      "path": "lean/MCore/P05/Hodge/R3SpecializationMincut.lean",
+      "repository": "ShantiDraconis/m-core-hodge",
+      "commit": "59f3ab6bdf3a1b60ec43550660228c2860f639ad",
+      "sha256": "586f9b94da19d20f920278bfce9227d53502f4e7c5c06c14472bd39ba47952ed",
+      "git_blob": "56850dc646f6099a34f3850d8d46b2ca0b90fe3e",
+      "status": "SOURCE_BYTES_VERIFIED"
+    },
+    {
+      "lane": "yang_mills",
+      "path": "lean/MCore/YangMills/A1/B60FieldBundle.lean",
+      "repository": "ShantiDraconis/m-core-yang-mills",
+      "commit": "a916f6ce03b305f61040fd3dd08e6c6cd98c84f6",
+      "sha256": "07491f1dd383891270696ffe449ee6ce6facbbc8b09479e04113ada2c4c783ce",
+      "git_blob": "3b63f23d09637be0940a3a6bbae8ded25e588ec2",
+      "status": "SOURCE_BYTES_VERIFIED"
+    }
+  ],
+  "records": [
+    {
+      "lane": "riemann",
+      "candidate_count": 5,
+      "historical_certificate": {
+        "repository": "ShantiDraconis/atk-riemann-public",
+        "commit": "fe83a2cc3b1106a0f0851c8844ef2e0bf25e29db",
+        "path": "mvei/branches/m-core-riemann/atk_terminal-parameter-law-20261003/certificate.json",
+        "blob": "d4253594421ac8b4ba184e5fc10f265adbf69ddc",
+        "original_commit": "c114452706e06317fbb46a46eda14747cfc0cf2d",
+        "certificate_sha256": "48ae3f0f0eef9cacdb32dff342e81a17e5dd609167c96db036eb2dfeb5b81fb1",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "original_repository": "ShantiDraconis/m-core-riemann",
+      "original_commit": "c114452706e06317fbb46a46eda14747cfc0cf2d",
+      "unresolved": [
+        "Uniform bound for concrete Gram residual or independent zero-residual producer",
+        "Faithful transport to RiemannHypothesis"
+      ],
+      "terminal_verified": false,
+      "candidates": [
+        {
+          "id": "riemann-MVEI-01-36",
+          "declaration": "MCore.RH.NB.Final.FINAL_ROOT_of_logMajorant",
+          "source_file": "lean/MCore/RH/NB/LogMajorantFinalProducer.lean",
+          "historical_line": 53,
+          "exact_source_declaration_line": 54,
+          "source_header_end_line": 58,
+          "source_header_sha256": "607577ded2600261e1fb7c3306e8ea95c2366eb0574be53e4a5d692e7a40a301",
+          "source_file_sha256": "3c44c9c4be9d050aa2c74d67048c22afd546d148969ac3168fbd74e764334684",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "CONDITIONAL_BRIDGE",
+          "reason": "The declared result requires the supplied proof/producer/model/slice; it does not independently establish the official universal target.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        },
+        {
+          "id": "riemann-MVEI-01-39",
+          "declaration": "MCore.RH.NB.Final.finalExternal_of_normal_equation_energy",
+          "source_file": "lean/MCore/RH/NB/ExactFinalProducer.lean",
+          "historical_line": 25,
+          "exact_source_declaration_line": 29,
+          "source_header_end_line": 40,
+          "source_header_sha256": "07caced5edc383ba060ecba321906e3bd1178c2179afcaa156e7520fe5ca3ebb",
+          "source_file_sha256": "d22680dfb222477e46929edd39097cdb30e3a59b53ddd0a431433aae356bc96a",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "CONDITIONAL_BRIDGE",
+          "reason": "The declared result requires the supplied proof/producer/model/slice; it does not independently establish the official universal target.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        },
+        {
+          "id": "riemann-MVEI-01-40",
+          "declaration": "MCore.RH.NB.Final.finalExternal_of_vanishingUpperBound",
+          "source_file": "lean/MCore/RH/NB/ExactFinalProducer.lean",
+          "historical_line": 7,
+          "exact_source_declaration_line": 11,
+          "source_header_end_line": 15,
+          "source_header_sha256": "f5dfb4ab74c8b1c9f0dc808201846c7c063cdee64ccc1f5acce7d19f85977e94",
+          "source_file_sha256": "d22680dfb222477e46929edd39097cdb30e3a59b53ddd0a431433aae356bc96a",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "CONDITIONAL_BRIDGE",
+          "reason": "The declared result requires the supplied proof/producer/model/slice; it does not independently establish the official universal target.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        },
+        {
+          "id": "riemann-MVEI-01-44",
+          "declaration": "MCore.RH.NB.Final.logMajorant_tendsto_zero",
+          "source_file": "lean/MCore/RH/NB/LogMajorantFinalProducer.lean",
+          "historical_line": 19,
+          "exact_source_declaration_line": 20,
+          "source_header_end_line": 22,
+          "source_header_sha256": "b1612a71cf70c34329b91b6fa248553d996f302e6c4689685d34a4b97dc66aaa",
+          "source_file_sha256": "3c44c9c4be9d050aa2c74d67048c22afd546d148969ac3168fbd74e764334684",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "AUXILIARY",
+          "reason": "Convergence of the proposed bound does not prove that it bounds the concrete residual.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        },
+        {
+          "id": "riemann-MVEI-01-221",
+          "declaration": "MCore.RH.R0.concreteCoefficientResidual_to_FINAL_ROOT",
+          "source_file": "lean/MCore/RH/R0/ConcreteFinalProducer.lean",
+          "historical_line": 26,
+          "exact_source_declaration_line": 28,
+          "source_header_end_line": 30,
+          "source_header_sha256": "f9d94e53862a54b55f3ab5659db6f3ed30f65ebfcc810281f2232ab5713db274",
+          "source_file_sha256": "5ecd01f26c660e36013475b4f626221499e18c5603daeed54983bf3b6690e628",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "CONDITIONAL_BRIDGE",
+          "reason": "The declared result requires the supplied proof/producer/model/slice; it does not independently establish the official universal target.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        }
+      ]
+    },
+    {
+      "lane": "beal",
+      "candidate_count": 6,
+      "historical_certificate": {
+        "repository": "ShantiDraconis/atk-beal-public",
+        "commit": null,
+        "path": "mvei/branches/m-core-beal/atk_beal-full-toolchain-20261006/certificate.json",
+        "blob": "596f130afa3405510d69ca8dc8610cd15ed66ccc",
+        "original_commit": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+        "certificate_sha256": "17ca8c6b5590b198972d24b702230e784c312a8f7db6f93081e407624fd8cfca",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.33.1"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "original_repository": "ShantiDraconis/m-core-beal",
+      "original_commit": "ad3da0781b68ccb60696b87f4c016dd5e3808466",
+      "unresolved": [
+        "Inhabitant of primitive exclusion or complete residual elimination bridge",
+        "Coverage of all positive base/exponent tuples"
+      ],
+      "terminal_verified": false,
+      "candidates": [
+        {
+          "id": "beal-MVEI-01-142",
+          "declaration": "MCore.OpenMath.BealQ10.sixFamilyMinCut_closes_Q10",
+          "source_file": "lean/MCore/OpenMath/BealQ10SixFamilyMinCut.lean",
+          "historical_line": 66,
+          "exact_source_declaration_line": 68,
+          "source_header_end_line": 70,
+          "source_header_sha256": "3e71f241a1d69c99622d4f512164c695d9a49d7cb91748cd259d43b0e3404941",
+          "source_file_sha256": "5e3280a405afbd366f30919be88bed3d566b6be42a4cd471ae71bcc549a2d443",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "CONDITIONAL_BRIDGE",
+          "reason": "The declared result requires the supplied proof/producer/model/slice; it does not independently establish the official universal target.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        },
+        {
+          "id": "beal-MVEI-01-387",
+          "declaration": "MCore.T35_all_gaps_to_global_elimination",
+          "source_file": "lean/MCore/T35.lean",
+          "historical_line": 72,
+          "exact_source_declaration_line": 75,
+          "source_header_end_line": 78,
+          "source_header_sha256": "3a8d5fd1a9db38154b0a08541742fb8d04c7747155c0844077deb77967b0fa76",
+          "source_file_sha256": "6876cb2d19609753152a919ef041f7b35fc1be85007ac142985aca0a40317bf3",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "CONDITIONAL_BRIDGE",
+          "reason": "The declared result requires the supplied proof/producer/model/slice; it does not independently establish the official universal target.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        },
+        {
+          "id": "beal-MVEI-01-388",
+          "declaration": "MCore.T35_beal_iff_global_elimination_bridge",
+          "source_file": "lean/MCore/T35.lean",
+          "historical_line": 82,
+          "exact_source_declaration_line": 87,
+          "source_header_end_line": 88,
+          "source_header_sha256": "ec20d588fed69af0a58571d8cfbd49fa5a50fb186ec00c56b5903b5744c84cf4",
+          "source_file_sha256": "6876cb2d19609753152a919ef041f7b35fc1be85007ac142985aca0a40317bf3",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "EQUIVALENCE_WITHOUT_INHABITANT",
+          "reason": "Equivalence does not provide an inhabitant of either side.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        },
+        {
+          "id": "beal-MVEI-01-394",
+          "declaration": "MCore.T3_closes_beal",
+          "source_file": "lean/MCore/V012.lean",
+          "historical_line": 182,
+          "exact_source_declaration_line": 183,
+          "source_header_end_line": 184,
+          "source_header_sha256": "98cc0bd090b2d5f8a2649e0462f45a5e5f68ad5a276e8f74a72dbd75ebb618da",
+          "source_file_sha256": "7a89da38a61abb05bc5c0b774a4e1d7317d4234bedd2bcb005d9d4c34f39a188",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "CONDITIONAL_BRIDGE",
+          "reason": "The declared result requires the supplied proof/producer/model/slice; it does not independently establish the official universal target.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        },
+        {
+          "id": "beal-MVEI-01-400",
+          "declaration": "MCore.T42_final_bundle_exports_beal",
+          "source_file": "lean/MCore/T42.lean",
+          "historical_line": 42,
+          "exact_source_declaration_line": 45,
+          "source_header_end_line": 48,
+          "source_header_sha256": "aafe1e3fccc4c2d339c90d6f4b6fe958acb68a9560e0e6ae0b9692956484483f",
+          "source_file_sha256": "f3ab16282d5acf7a6b6ec3221ccf966ab35dae8f7bc34c80464a6509b76e0475",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "CONDITIONAL_BRIDGE",
+          "reason": "The declared result requires the supplied proof/producer/model/slice; it does not independently establish the official universal target.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        },
+        {
+          "id": "beal-MVEI-01-407",
+          "declaration": "MCore.T44_level_two_endgame_closes_if_coverage_is_proved",
+          "source_file": "lean/MCore/T44.lean",
+          "historical_line": 61,
+          "exact_source_declaration_line": 62,
+          "source_header_end_line": 66,
+          "source_header_sha256": "c59abdd1ab80089b53b038f781d6b194bcd64d87a0089b725235b06e8a537986",
+          "source_file_sha256": "7fb59e5bb7f0b3f6b0e77f0b05075a923523e3f1cc30d802eafdfe1b4279edfd",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "CONDITIONAL_BRIDGE",
+          "reason": "The declared result requires the supplied proof/producer/model/slice; it does not independently establish the official universal target.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        }
+      ]
+    },
+    {
+      "lane": "navier_stokes",
+      "candidate_count": 5,
+      "historical_certificate": {
+        "repository": "ShantiDraconis/atk-navier-stokes-public",
+        "commit": "9bc9e9074a9b6d7a786e2cb28a694e5ad1406257",
+        "path": "mvei/branches/navier-stokes-critical-barrier-audit/atk_ns-forcing-001/certificate.json",
+        "blob": "0634ba974cf0fbe00fb4df3369f34a7f022926c8",
+        "original_commit": "c406517f22858a51f66ca76a385f8ca97f45bf7e",
+        "certificate_sha256": "efef0c79f8709e04380bff81d72ecb2347a799982209cef3308fd030435071a7",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:stable",
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "original_repository": "ShantiDraconis/navier-stokes-critical-barrier-audit",
+      "original_commit": "c406517f22858a51f66ca76a385f8ca97f45bf7e",
+      "unresolved": [
+        "Uniform temporal budget on actual solutions",
+        "Faithful continuation and official statement transport"
+      ],
+      "terminal_verified": false,
+      "candidates": [
+        {
+          "id": "navier_stokes-MVEI-01-29",
+          "declaration": "NSMaterialPrizeGate.finalClosure_implies_smoothness",
+          "source_file": "open_math/NS_MaterialPrizeGate.lean",
+          "historical_line": 72,
+          "exact_source_declaration_line": 74,
+          "source_header_end_line": 81,
+          "source_header_sha256": "5623b076567f7ca8a251f9c3a69877d3fb17a9f1d97d202711cf4df0e360b178",
+          "source_file_sha256": "9b9f87ebb28b8381f1a80cddc8cc82bd611384a4c57c622bb88646e61dffe26e",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "CONDITIONAL_BRIDGE",
+          "reason": "The declared result requires the supplied proof/producer/model/slice; it does not independently establish the official universal target.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        },
+        {
+          "id": "navier_stokes-MVEI-01-43",
+          "declaration": "NSProducerFirst.P1Concrete.CompactSupportSobolevSlice.sobolev",
+          "source_file": "open_math/ActualNSToSignedGainCore/P1_SobolevCompactSupport.lean",
+          "historical_line": 44,
+          "exact_source_declaration_line": 45,
+          "source_header_end_line": 52,
+          "source_header_sha256": "e9abd6297258c4b53b007d758c73f5eda54c31a8a1e460808d27a6881b9dd8fc",
+          "source_file_sha256": "49311d226d6568358fd2be54d74d69a5de497be43ac0b82170971c3245571fc1",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": true,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "AUXILIARY",
+          "reason": "Compact-support Sobolev inequality from given slice data, not time-uniform control.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        },
+        {
+          "id": "navier_stokes-MVEI-01-46",
+          "declaration": "NSProducerFirst.P1Concrete.abs_stretchingDensity_le",
+          "source_file": "open_math/ActualNSToSignedGainCore/P1_StretchingPointwise.lean",
+          "historical_line": 12,
+          "exact_source_declaration_line": 15,
+          "source_header_end_line": 18,
+          "source_header_sha256": "2d81db882425ceb41aaa89fc41593411793f23f1a92081e9caa4043d9c536f05",
+          "source_file_sha256": "76c897d71c92cafafcc79ed2aa204911a242f596ca17c85cead81d59b9a81a8a",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "AUXILIARY",
+          "reason": "Pointwise vortex stretching inequality, not a global evolution estimate.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        },
+        {
+          "id": "navier_stokes-MVEI-01-47",
+          "declaration": "NSProducerFirst.P1Concrete.analyticSlice_exposes_H1_inputs",
+          "source_file": "open_math/ActualNSToSignedGainCore/P1_NSAnalyticSliceData.lean",
+          "historical_line": 56,
+          "exact_source_declaration_line": 59,
+          "source_header_end_line": 64,
+          "source_header_sha256": "de689b3dea9ab12b0308ed898571b117892cf45e9f01850ae67b123361fd38c7",
+          "source_file_sha256": "7f793e8577a962e4b72880c145fcd16402bc00a5a8159d19b224ba799e9b3ca7",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "AUXILIARY",
+          "reason": "Extracts H1 and L3 inputs from already-assumed analytic slice data.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        },
+        {
+          "id": "navier_stokes-MVEI-01-51",
+          "declaration": "NSProducerFirst.P1Concrete.compact_sobolev_L6",
+          "source_file": "open_math/ActualNSToSignedGainCore/P1_SobolevL6.lean",
+          "historical_line": 29,
+          "exact_source_declaration_line": 34,
+          "source_header_end_line": 41,
+          "source_header_sha256": "89144779081593f16b5b879bcc6ae38bc184bdef45788f9eea05bc7997a7ddbb",
+          "source_file_sha256": "18ddbae665b6f2ec33cff57edea5f7432c375b7f5b8e8aff3fb528323dd0cf56",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "AUXILIARY",
+          "reason": "Compact-support Sobolev inequality; no global continuation.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        }
+      ]
+    },
+    {
+      "lane": "p_vs_np",
+      "candidate_count": 6,
+      "historical_certificate": {
+        "repository": "ShantiDraconis/atk-p-vs-np-public",
+        "commit": "d9998d98c7af32ba113765c0093a177473114a4c",
+        "path": "mvei/branches/m-core-p-vs-np/atk_p03-closure-repair-20261025/certificate.json",
+        "blob": "25f975e6b6f088dc7aada350c80f2c93e9c32ecf",
+        "original_commit": "da7569c16f4d06c66ccc308085c613dfa2ee4d91",
+        "certificate_sha256": "8dfe5ac8445310245bdec9a6a7ed3eaf852cf2791300ad30f254a8288f9da519",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "original_repository": "ShantiDraconis/m-core-p-vs-np",
+      "original_commit": "da7569c16f4d06c66ccc308085c613dfa2ee4d91",
+      "unresolved": [
+        "InNP realization in faithful standard machine model",
+        "UniversalFailure for a genuine NP language, or a complete equality proof"
+      ],
+      "terminal_verified": false,
+      "candidates": [
+        {
+          "id": "p_vs_np-MVEI-01-11",
+          "declaration": "MCore.Real.CanonicalFinalProof.pvsnp_producer_certifies_terminal",
+          "source_file": "lean/MCore/Real/PvsNPTerminalLaw.lean",
+          "historical_line": 15,
+          "exact_source_declaration_line": 16,
+          "source_header_end_line": 18,
+          "source_header_sha256": "5bdcdbac1786325d9db75916f3d69b1f9aabbe8ea8c79c89946de9c16306eee7",
+          "source_file_sha256": "ba4988f9fbd34980b652c0843f6d84dec04a0a51ceb584c79e8da37859dee8ce",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "CONDITIONAL_BRIDGE",
+          "reason": "The declared result requires the supplied proof/producer/model/slice; it does not independently establish the official universal target.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        },
+        {
+          "id": "p_vs_np-MVEI-01-13",
+          "declaration": "MCore.Real.CanonicalFinalProof.universalFailure_plus_np_certifies_terminal",
+          "source_file": "lean/MCore/Real/PvsNPTerminalLaw.lean",
+          "historical_line": 30,
+          "exact_source_declaration_line": 31,
+          "source_header_end_line": 35,
+          "source_header_sha256": "e4278c74b6f2d2fd265039ed5aae400098e27ea944da491177c46919ff6815ea",
+          "source_file_sha256": "ba4988f9fbd34980b652c0843f6d84dec04a0a51ceb584c79e8da37859dee8ce",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "CONDITIONAL_BRIDGE",
+          "reason": "The declared result requires the supplied proof/producer/model/slice; it does not independently establish the official universal target.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        },
+        {
+          "id": "p_vs_np-MVEI-01-154",
+          "declaration": "MCore.Real.P01CheckedVerifierGlobalBudget.checkedVerifierGlobalTimeBound_poly",
+          "source_file": "lean/MCore/Real/P01CheckedVerifierGlobalBudget.lean",
+          "historical_line": 29,
+          "exact_source_declaration_line": 30,
+          "source_header_end_line": 31,
+          "source_header_sha256": "b9411bb67708edd8d38603e4b359c0e554bbbde97058e4bf005c31364065d0ae",
+          "source_file_sha256": "91f0ae95ff42b042fc702bb7d4b7d9109d55d704d974bfd74195fa070aa01022",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "AUXILIARY",
+          "reason": "Polynomial bound on the specified budget alone, not global machine correctness or separation.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        },
+        {
+          "id": "p_vs_np-MVEI-01-157",
+          "declaration": "MCore.Real.P01CheckedVerifierGlobalCoreV2.mechanical_gap_closes_p01",
+          "source_file": "lean/MCore/Real/P01CheckedVerifierGlobalCoreV2.lean",
+          "historical_line": 86,
+          "exact_source_declaration_line": 87,
+          "source_header_end_line": 89,
+          "source_header_sha256": "f03fdb715fe54c55d49a79e0d93885b601c2cfe14d28946ad2c74310feb2690f",
+          "source_file_sha256": "eddced8268e8ead948ed12c26de8852708c54c76991c3dc5ef8fa227855f2ffe",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "CONDITIONAL_BRIDGE",
+          "reason": "The declared result requires the supplied proof/producer/model/slice; it does not independently establish the official universal target.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        },
+        {
+          "id": "p_vs_np-MVEI-01-158",
+          "declaration": "MCore.Real.P01CheckedVerifierGlobalCoreV2.p01ConstructionGap_of_core",
+          "source_file": "lean/MCore/Real/P01CheckedVerifierGlobalCoreV2.lean",
+          "historical_line": 77,
+          "exact_source_declaration_line": 79,
+          "source_header_end_line": 81,
+          "source_header_sha256": "4d5afd6d128bce7b0ce7eb41753e992aaac56c88c08670aa5572c317034650ef",
+          "source_file_sha256": "eddced8268e8ead948ed12c26de8852708c54c76991c3dc5ef8fa227855f2ffe",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "CONDITIONAL_BRIDGE",
+          "reason": "The declared result requires the supplied proof/producer/model/slice; it does not independently establish the official universal target.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        },
+        {
+          "id": "p_vs_np-MVEI-01-176",
+          "declaration": "MCore.Real.P01CheckedVerifierRun.canonical_witness_reaches_accepting_iff_eval_true",
+          "source_file": "lean/MCore/Real/P01CheckedVerifierRun.lean",
+          "historical_line": 174,
+          "exact_source_declaration_line": 176,
+          "source_header_end_line": 188,
+          "source_header_sha256": "a238ff8327f317507f2c8dacc88893bfa318e3a6be7b4d74cad28a17ee48766e",
+          "source_file_sha256": "e7474cf1fc1af1a5d10011f9a2ac1ed7d224573fde0ebec13cfb29e71ffa3b2d",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": true,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "AUXILIARY",
+          "reason": "Per-witness acceptance equivalence for valid CNF, not a universal polynomial lower bound.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        }
+      ]
+    },
+    {
+      "lane": "bsd",
+      "candidate_count": 6,
+      "historical_certificate": {
+        "repository": "ShantiDraconis/atk-bsd-public",
+        "commit": "372009b8d981f7193c07a3ec7a3908fd1a79a13b",
+        "path": "mvei/branches/m-core-bsd/atk_bsd-local-order-20261006/certificate.json",
+        "blob": "ac57f73ffe5aa68fe457e29e665402db667e43c2",
+        "original_commit": "54116374061e1671d1c5605bb4340467224cd699",
+        "certificate_sha256": "b88f279ae6458a8e5161ddfb1bfcb50470266eb1d18a1936bc9cae91404eac90",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "original_repository": "ShantiDraconis/m-core-bsd",
+      "original_commit": "54116374061e1671d1c5605bb4340467224cd699",
+      "unresolved": [
+        "Unconditional rank producer on all rational elliptic curves",
+        "Faithful L-function and rational-point semantics",
+        "Refined producer only for extended BSD target"
+      ],
+      "terminal_verified": false,
+      "candidates": [
+        {
+          "id": "bsd-MVEI-01-12",
+          "declaration": "MCore.BSD.RealizableBSDProducer.refined",
+          "source_file": "lean/MCore/BSD/RealizableProducer.lean",
+          "historical_line": 90,
+          "exact_source_declaration_line": 92,
+          "source_header_end_line": 95,
+          "source_header_sha256": "dae1268017e2b3c40a18b91a78b582265949c043835547b3fe7df3a4c3525ec5",
+          "source_file_sha256": "feebc1c18cec92303034952df07f8555407ad9c9f1eea675b93c4965333958e9",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "CONDITIONAL_BRIDGE",
+          "reason": "The declared result requires the supplied proof/producer/model/slice; it does not independently establish the official universal target.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        },
+        {
+          "id": "bsd-MVEI-01-16",
+          "declaration": "MCore.BSD.RealizableBSDProducer.toK8RankEquality",
+          "source_file": "lean/MCore/BSD/RealizableProducer.lean",
+          "historical_line": 50,
+          "exact_source_declaration_line": 52,
+          "source_header_end_line": 55,
+          "source_header_sha256": "64f549a200ec6489dde9637a7b35460e0a2700cb4641d7fe329be61a24c8ec93",
+          "source_file_sha256": "feebc1c18cec92303034952df07f8555407ad9c9f1eea675b93c4965333958e9",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "CONDITIONAL_BRIDGE",
+          "reason": "The declared result requires the supplied proof/producer/model/slice; it does not independently establish the official universal target.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        },
+        {
+          "id": "bsd-MVEI-01-28",
+          "declaration": "MCore.BSD.concrete_terminal_kernel_iff_atomic",
+          "source_file": "lean/MCore/BSD/TerminalKernel.lean",
+          "historical_line": 14,
+          "exact_source_declaration_line": 16,
+          "source_header_end_line": 20,
+          "source_header_sha256": "aee3c81955a23ab8c291e9502fbf0fa246ba5beab6a15ea210c206a0c85e488c",
+          "source_file_sha256": "628b53974aca8afebfbdbfcbd4ec3e812303e00f0d51ff344a4bd345e000bc64",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "EQUIVALENCE_WITHOUT_INHABITANT",
+          "reason": "Equivalence does not provide an inhabitant of either side.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        },
+        {
+          "id": "bsd-MVEI-01-30",
+          "declaration": "MCore.BSD.exhaustive_cover_closes_kernel",
+          "source_file": "lean/MCore/BSD/TerminalKernel.lean",
+          "historical_line": 32,
+          "exact_source_declaration_line": 34,
+          "source_header_end_line": 38,
+          "source_header_sha256": "4537c783e8cca1f928e3f8b62ec8ba0bf246f94226845def2bcc3abf5b2d2e44",
+          "source_file_sha256": "628b53974aca8afebfbdbfcbd4ec3e812303e00f0d51ff344a4bd345e000bc64",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "CONDITIONAL_BRIDGE",
+          "reason": "The declared result requires the supplied proof/producer/model/slice; it does not independently establish the official universal target.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        },
+        {
+          "id": "bsd-MVEI-01-37",
+          "declaration": "MCore.BSD.nonempty_producer_iff_rank_and_refined",
+          "source_file": "lean/MCore/BSD/TerminalAssembly.lean",
+          "historical_line": 63,
+          "exact_source_declaration_line": 66,
+          "source_header_end_line": 70,
+          "source_header_sha256": "0557c36ccb157af6b1c53b866f0828f6c091762aef98aacea82a8d4b4a6530e1",
+          "source_file_sha256": "d1e003abe20d399fc845c5d91a8544e9b9881f889c487863e912f4542aa20f8b",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "EQUIVALENCE_WITHOUT_INHABITANT",
+          "reason": "Equivalence does not provide an inhabitant of either side.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        },
+        {
+          "id": "bsd-MVEI-01-75",
+          "declaration": "P06.BSD.OpenMath.bsd_terminal_from_open_math",
+          "source_file": "open_math/P06_BSD_P1_P2.lean",
+          "historical_line": 20,
+          "exact_source_declaration_line": 22,
+          "source_header_end_line": 25,
+          "source_header_sha256": "65595e8b7bb374b36e87f00bb2adc5dea233876c9f64b800bd15bf2236e159f2",
+          "source_file_sha256": "2c3992783fe10a602d17e31faccd4d10b5085e3e01af564caf91e253545075cd",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "CONDITIONAL_BRIDGE",
+          "reason": "The declared result requires the supplied proof/producer/model/slice; it does not independently establish the official universal target.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        }
+      ]
+    },
+    {
+      "lane": "hodge",
+      "candidate_count": 5,
+      "historical_certificate": {
+        "repository": "ShantiDraconis/atk-hodge-public",
+        "commit": "40809145b2203f12027d92167894c0752a04c28a",
+        "path": "mvei/branches/m-core-hodge/open-math_hodge-gap-20261004/certificate.json",
+        "blob": "b7392f6e9eb17fc067a3940c1787211fc86c5d9c",
+        "original_commit": "59f3ab6bdf3a1b60ec43550660228c2860f639ad",
+        "certificate_sha256": "c612474a5d7325d7ed4882c08231d636f206669a717e9cffaed23b475c2d3a14",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "original_repository": "ShantiDraconis/m-core-hodge",
+      "original_commit": "59f3ab6bdf3a1b60ec43550660228c2860f639ad",
+      "unresolved": [
+        "Faithful cohomology and cycle construction",
+        "Independent universal fiber algebraicity and descent producer"
+      ],
+      "terminal_verified": false,
+      "candidates": [
+        {
+          "id": "hodge-MVEI-01-8",
+          "declaration": "P05.Hodge.OpenMath.H2H3HilbertProducer.closesR2",
+          "source_file": "open_math/Hodge_H2_H3_Forcing.lean",
+          "historical_line": 346,
+          "exact_source_declaration_line": 348,
+          "source_header_end_line": 358,
+          "source_header_sha256": "910b8381062034b1aca09739e6d0a84d621f4467063e970de2d2ce427110f410",
+          "source_file_sha256": "4656c7b007ac9514502c3811821bc6382a3bc3667ea00dad1053c97419dfa826",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "CONDITIONAL_BRIDGE",
+          "reason": "The declared result requires the supplied proof/producer/model/slice; it does not independently establish the official universal target.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        },
+        {
+          "id": "hodge-MVEI-01-50",
+          "declaration": "P05.Hodge.divisorCorrespondenceKernelProducer_closes_R2_target",
+          "source_file": "lean/MCore/P05/Hodge/DivisorCorrespondenceKernelPressure.lean",
+          "historical_line": 50,
+          "exact_source_declaration_line": 52,
+          "source_header_end_line": 63,
+          "source_header_sha256": "4c5f4c3fb44f6f6ec749451ae490db1b97bf62d943dacea4e2cc963f88500457",
+          "source_file_sha256": "d8beb42437a0e26a6c813c60284e3163a1724481415894d0be2a773e0b3a1396",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "CONDITIONAL_BRIDGE",
+          "reason": "The declared result requires the supplied proof/producer/model/slice; it does not independently establish the official universal target.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        },
+        {
+          "id": "hodge-MVEI-01-52",
+          "declaration": "P05.Hodge.divisorCorrespondenceKernelProducer_source_algebraic",
+          "source_file": "lean/MCore/P05/Hodge/DivisorCorrespondenceKernelPressure.lean",
+          "historical_line": 116,
+          "exact_source_declaration_line": 121,
+          "source_header_end_line": 135,
+          "source_header_sha256": "f923e3f2f6e8706ac9ecd55ba8280a405dc8da2f46ee0a9c48c24f4f5e8cd5fc",
+          "source_file_sha256": "d8beb42437a0e26a6c813c60284e3163a1724481415894d0be2a773e0b3a1396",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": true,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "CONDITIONAL_BRIDGE",
+          "reason": "The declared result requires the supplied proof/producer/model/slice; it does not independently establish the official universal target.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        },
+        {
+          "id": "hodge-MVEI-01-58",
+          "declaration": "P05.Hodge.hodgeKernelQ3_closes_R2",
+          "source_file": "lean/MCore/P05/Hodge/KernelQuestions.lean",
+          "historical_line": 93,
+          "exact_source_declaration_line": 95,
+          "source_header_end_line": 107,
+          "source_header_sha256": "b783c775ae786ff8e47b8a402448a874ea09eecfd9defe7b903ffce0149be708",
+          "source_file_sha256": "df7c16d7af32fe9bd2aab89910c92f0d91b0ee891f9db1aa3a5efc02be32f848",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": true,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "CONDITIONAL_BRIDGE",
+          "reason": "The declared result requires the supplied proof/producer/model/slice; it does not independently establish the official universal target.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        },
+        {
+          "id": "hodge-MVEI-01-72",
+          "declaration": "P05.Hodge.r3_action_closes_original_span",
+          "source_file": "lean/MCore/P05/Hodge/R3SpecializationMincut.lean",
+          "historical_line": 118,
+          "exact_source_declaration_line": 119,
+          "source_header_end_line": 136,
+          "source_header_sha256": "6d3ef437815d9239394738e00d2acfb0592aa0a07139c5dd9696769cbc5ef7c1",
+          "source_file_sha256": "586f9b94da19d20f920278bfce9227d53502f4e7c5c06c14472bd39ba47952ed",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": true,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "CONDITIONAL_BRIDGE",
+          "reason": "The declared result requires the supplied proof/producer/model/slice; it does not independently establish the official universal target.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        }
+      ]
+    },
+    {
+      "lane": "yang_mills",
+      "candidate_count": 1,
+      "historical_certificate": {
+        "repository": "ShantiDraconis/atk-yang-mills-public",
+        "commit": null,
+        "path": "mvei/branches/m-core-yang-mills/atk_ym-material-promotion-v13-20261007/certificate.json",
+        "blob": "74c5de58e1fcd7385fee32e00de90e4b8ca1d120",
+        "original_commit": "a916f6ce03b305f61040fd3dd08e6c6cd98c84f6",
+        "certificate_sha256": "de077dd800308f0100aadb0321f9bbe098649d8395df171e0fd1072a0925cc21",
+        "verification": {
+          "generated_at": "2026-11-10T04:38:10+00:00",
+          "lean": [
+            "leanprover/lean4:v4.19.0"
+          ],
+          "checker": "Lean 4 kernel; axioms read with Lean.collectAxioms (#print axioms)",
+          "standard_axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "original_repository": "ShantiDraconis/m-core-yang-mills",
+      "original_commit": "a916f6ce03b305f61040fd3dd08e6c6cd98c84f6",
+      "unresolved": [
+        "Nontrivial continuum construction",
+        "Independent positive spectral gap and spectral transfer"
+      ],
+      "terminal_verified": false,
+      "candidates": [
+        {
+          "id": "yang_mills-MVEI-01-9",
+          "declaration": "MCore.YangMills.A1.Final.B60FieldBundle.closes_FINAL_ROOT",
+          "source_file": "lean/MCore/YangMills/A1/B60FieldBundle.lean",
+          "historical_line": 90,
+          "exact_source_declaration_line": 92,
+          "source_header_end_line": 100,
+          "source_header_sha256": "73246b91f596bde3f12cea41838dc7d267077cc115b51556b7fa7a4a93097da4",
+          "source_file_sha256": "07491f1dd383891270696ffe449ee6ce6facbbc8b09479e04113ada2c4c783ce",
+          "historical_statement_exact_match": true,
+          "historical_preview_incomplete": false,
+          "historical_certificate_state": "fechado",
+          "reported_axioms_beyond_standard": [],
+          "classification": "CONDITIONAL_BRIDGE",
+          "reason": "The declared result requires the supplied proof/producer/model/slice; it does not independently establish the official universal target.",
+          "kernel_replay_this_audit": "NOT_RUN",
+          "terminal_verified": false
+        }
+      ]
+    }
+  ]
+}

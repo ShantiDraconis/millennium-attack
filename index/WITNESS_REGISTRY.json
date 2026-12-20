@@ -10,7 +10,13 @@
       "unresolved": [
         "Uniform bound for concrete Gram residual or independent zero-residual producer",
         "Faithful transport to RiemannHypothesis"
-      ]
+      ],
+      "integrity_audit": {
+        "status": "PASS",
+        "historical_candidate_records_verified": 5,
+        "terminal_verified": false,
+        "details": "index/TERMINAL_WITNESS_AUDIT_20261220.json"
+      }
     },
     {
       "lane": "beal",
@@ -22,7 +28,13 @@
       "unresolved": [
         "Inhabitant of primitive exclusion or complete residual elimination bridge",
         "Coverage of all positive base/exponent tuples"
-      ]
+      ],
+      "integrity_audit": {
+        "status": "PASS",
+        "historical_candidate_records_verified": 6,
+        "terminal_verified": false,
+        "details": "index/TERMINAL_WITNESS_AUDIT_20261220.json"
+      }
     },
     {
       "lane": "navier_stokes",
@@ -34,7 +46,13 @@
       "unresolved": [
         "Uniform temporal budget on actual solutions",
         "Faithful continuation and official statement transport"
-      ]
+      ],
+      "integrity_audit": {
+        "status": "PASS",
+        "historical_candidate_records_verified": 5,
+        "terminal_verified": false,
+        "details": "index/TERMINAL_WITNESS_AUDIT_20261220.json"
+      }
     },
     {
       "lane": "p_vs_np",
@@ -46,7 +64,13 @@
       "unresolved": [
         "InNP realization in faithful standard machine model",
         "UniversalFailure for a genuine NP language, or a complete equality proof"
-      ]
+      ],
+      "integrity_audit": {
+        "status": "PASS",
+        "historical_candidate_records_verified": 6,
+        "terminal_verified": false,
+        "details": "index/TERMINAL_WITNESS_AUDIT_20261220.json"
+      }
     },
     {
       "lane": "bsd",
@@ -59,7 +83,13 @@
         "Unconditional rank producer on all rational elliptic curves",
         "Faithful L-function and rational-point semantics",
         "Refined producer only for extended BSD target"
-      ]
+      ],
+      "integrity_audit": {
+        "status": "PASS",
+        "historical_candidate_records_verified": 6,
+        "terminal_verified": false,
+        "details": "index/TERMINAL_WITNESS_AUDIT_20261220.json"
+      }
     },
     {
       "lane": "hodge",
@@ -71,7 +101,13 @@
       "unresolved": [
         "Faithful cohomology and cycle construction",
         "Independent universal fiber algebraicity and descent producer"
-      ]
+      ],
+      "integrity_audit": {
+        "status": "PASS",
+        "historical_candidate_records_verified": 5,
+        "terminal_verified": false,
+        "details": "index/TERMINAL_WITNESS_AUDIT_20261220.json"
+      }
     },
     {
       "lane": "yang_mills",
@@ -83,8 +119,22 @@
       "unresolved": [
         "Nontrivial continuum construction",
         "Independent positive spectral gap and spectral transfer"
-      ]
+      ],
+      "integrity_audit": {
+        "status": "PASS",
+        "historical_candidate_records_verified": 1,
+        "terminal_verified": false,
+        "details": "index/TERMINAL_WITNESS_AUDIT_20261220.json"
+      }
     }
   ],
-  "verified": 0
+  "verified": 0,
+  "audit": {
+    "path": "index/TERMINAL_WITNESS_AUDIT_20261220.json",
+    "audited_commit": "d1334de29627f30eff17ba7141b3a8d2ac504482",
+    "integrity": "PASS",
+    "candidate_records_verified": 34,
+    "terminal_witnesses_verified": 0,
+    "kernel_replay": "NOT_RUN"
+  }
 }

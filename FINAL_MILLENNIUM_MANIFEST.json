@@ -35,7 +35,8 @@
     "index/WITNESS_REGISTRY.json",
     "index/COMPOSITION_REGISTRY.json",
     "index/OPERATOR_LAW_INDEX.json",
-    "index/REPOSITORY_COVERAGE.json"
+    "index/REPOSITORY_COVERAGE.json",
+    "index/TERMINAL_WITNESS_AUDIT_20261220.json"
   ],
   "kernel": "NOT_RUN",
   "terminal_candidate_recovery": {
@@ -51,5 +52,14 @@
     },
     "verified": 0,
     "source": "index/WITNESS_REGISTRY.json"
+  },
+  "terminal_witness_audit": {
+    "path": "index/TERMINAL_WITNESS_AUDIT_20261220.json",
+    "audited_commit": "d1334de29627f30eff17ba7141b3a8d2ac504482",
+    "integrity": "PASS",
+    "candidate_records_verified": 34,
+    "source_files_verified": 26,
+    "kernel_replay": "NOT_RUN",
+    "terminal_witnesses_verified": 0
   }
 }
